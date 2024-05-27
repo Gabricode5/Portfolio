@@ -11,6 +11,7 @@ header{
     flex-direction: row;
     justify-content: space-between;
     z-index: 3;
+    backdrop-filter: blur(3px);
 }
 .Logo{
     margin-left: 1rem;
@@ -113,7 +114,14 @@ header{
     font-size: 2rem;
     font-weight: 500;
     color: #4CCCE6;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     text-align: center;
+}
+.Projet{
+    text-decoration: none;
 }
 
 
@@ -212,21 +220,22 @@ header{
     border-top: 3px solid #101B20;
 }
 .DCompetence{
-    background-color: #00A2C7;
+
     margin-top: 2rem;
     text-align: center;
     padding: 1rem;
-    margin-left: auto;
-    margin-right: auto;
 }
 .DC-text{
+    text-align: center;
     color: #101B20;
+    background-color: #00A2C7;
     text-decoration: none;
-    font-size: 2rem;
-    font-weight: 400;
+    font-size: 1.4em;
+    margin-top: 2rem;
+    padding: 1em;
 }
 .CD-image{
-text-align: center;
+justify-content: center;
 padding-left: 2rem;
 }
 
@@ -302,11 +311,16 @@ margin-left: 3rem;
     font-size: 2rem;
     border: 5px solid #101B20;
  }
+ .CV1{
+text-align: center;
+margin-top: 3rem;
+ }
  .CV{
     text-align: center;
-    color: #B6ECF7;
+    color: #101B20;
     background-color: #00A2C7;
-    padding-top: auto;
-    padding-bottom: auto;
     text-decoration: none;
+    font-size: 1.4em;
+    margin-top: 2rem;
+    padding: 1em;
  }
