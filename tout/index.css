@@ -302,3 +302,11 @@ margin-left: 3rem;
     font-size: 2rem;
     border: 5px solid #101B20;
  }
+ .CV{
+    text-align: center;
+    color: #B6ECF7;
+    background-color: #00A2C7;
+    padding-top: auto;
+    padding-bottom: auto;
+    text-decoration: none;
+ }
