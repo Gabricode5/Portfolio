@@ -3,14 +3,6 @@ body{
     margin-left: 1rem;
     margin-right: 1rem;
 }
-header{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    z-index: 3;
-    backdrop-filter: blur(3px);
-}
-
 .tout-header{
     display: flex;
     flex-direction: column;
@@ -27,7 +19,7 @@ header{
 .NOM-projet{
     font-size: 1.2em;
     color: #4CCCE6;
-    text-align: center;
+    place-content: center;
 }
 .Img{
 
@@ -35,6 +27,7 @@ header{
 .droit{
     display: flex;
     flex-direction: column;
+    justify-content: space-around;
 }
 .Raison{
     font-size: 1rem;
