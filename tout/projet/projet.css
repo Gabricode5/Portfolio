@@ -121,6 +121,20 @@ body {
     overflow: hidden;
     word-wrap: break-word;
 }
+.schgend{
+    color: #4CCCE6;
+    font-size: 1.5rem;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    word-wrap: break-word;
+    place-content: center;
+    place-items: center;
+}
+.schem{
+    width: 50%;
+}
 
 /*OBJECTIFS*/
 .Objectifs {
