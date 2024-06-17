@@ -47,6 +47,7 @@ body {
     align-items: center;
     text-align: center;
     margin: auto;
+    filter: blur(3px);
 }
 
 .droit {
