@@ -87,6 +87,10 @@ header {
     justify-content: space-around;
     text-decoration: none;
 }
+.Contact:hover{
+    color: #003848;
+    text-decoration: #003848;
+}
 
 .moi {
     background-color: #101B20;
