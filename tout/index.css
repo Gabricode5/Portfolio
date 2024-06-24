@@ -77,12 +77,6 @@ header {
     font-size: 10rem;
     font-weight: bold;
 }
-@media screen and (max-width: 768px) {
-    .Grand-Titre {
-        font-size: 5rem;
-        font-weight: bold;
-    } 
-    }
 
 .Contact {
     display: flex;
@@ -96,6 +90,14 @@ header {
 .Contact:hover{
     color: #003848;
     text-decoration: #003848;
+}
+
+@media (max-width: 700px) {
+   
+    .Grand-Titre {
+        font-size: 8rem;
+        font-weight: bold;
+    } 
 }
 
 .moi {
@@ -115,7 +117,24 @@ header {
     transform: translate(-50%, -50%);
     z-index: 1;
 }
-
+@media screen and (max-width: 768px) {
+    .moi {
+        background-color: #101B20;
+        border-radius: 50%;
+        width: 450px;
+        height: 450px;
+        margin-top: 6rem;
+    }
+    .photo {
+        border-radius: 50%;
+        width: 350px;
+        position: relative;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 1;
+    }
+}
 
 
 
