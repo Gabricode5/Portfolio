@@ -47,7 +47,6 @@ body {
     align-items: center;
     text-align: center;
     margin: auto;
-    filter: blur(3px);
 }
 
 .droit {
@@ -59,6 +58,7 @@ body {
 .Raison {
     font-size: 2.5rem;
     color: #4CCCE6;
+    margin-bottom: 2rem;
 }
 
 .Date {
@@ -77,7 +77,7 @@ body {
 
 .Details {
     grid-column-start: 1;
-    grid-column-end: 4;
+    grid-column-end: 3;
     font-size: 2rem;
     color: #4CCCE6;
     border-top: 3px solid #101B20;
@@ -173,7 +173,7 @@ body {
 }
 .resultat:hover{
     text-decoration: none;
-    color: #003848;
+    color: #ffffff;
 }
 
 /*DESIGN*/

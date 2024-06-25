@@ -1,0 +1,245 @@
+body {
+    background-color: #0B161A;
+    margin-left: 6rem;
+    margin-right: 6rem;
+    font-family: "Quicksand", sans-serif;
+}
+
+.Titre {
+    color: #4CCCE6;
+    font-size: 3rem;
+    font-weight: 900;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    font-family: "Comfortaa", sans-serif;
+}
+
+
+/*ENTETE*/
+.tout-header {
+    display: flex;
+    flex-direction: column;
+}
+
+.Logo {
+    text-align: center;
+}
+
+.Groupe-titre {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: #101B20;
+}
+
+.NOM-projet {
+    color: #4CCCE6;
+    place-content: center;
+    font-size: 2.5rem;
+}
+
+.Img {
+    width: 25%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    filter: blur(3px);
+}
+
+.droit {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.Raison {
+    font-size: 2.5rem;
+    color: #4CCCE6;
+}
+
+.Date {
+    font-size: 2.5rem;
+    color: #4CCCE6;
+}
+
+
+
+/*DETAILS - STACK*/
+.DET_STA {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 1rem;
+}
+
+.Details {
+    grid-column-start: 1;
+    grid-column-end: 4;
+    font-size: 2rem;
+    color: #4CCCE6;
+    border-top: 3px solid #101B20;
+    border-bottom: 3px solid #101B20;
+    text-align: justify;
+    padding-bottom: 2rem;
+}
+
+.Stack {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    font-size: 2rem;
+    color: #4CCCE6;
+    border-top: 3px solid #101B20;
+    border-bottom: 3px solid #101B20;
+    border-left: 3px solid #101B20;
+    text-align: justify;
+}
+
+.RGH1 {
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.RGH {
+    text-align: center;
+    color: #101B20;
+    background-color: #00A2C7;
+    text-decoration: none;
+    font-size: 1em;
+    margin-bottom: 1rem;
+}
+
+/*CONTEXTE*/
+.Contexte {
+    color: #4CCCE6;
+    font-size: 1.5rem;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    word-wrap: break-word;
+}
+.schgend{
+    color: #4CCCE6;
+    font-size: 1.5rem;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    word-wrap: break-word;
+    place-content: center;
+    place-items: center;
+}
+.schem{
+    width: 50%;
+}
+
+/*OBJECTIFS*/
+.Objectifs {
+    color: #4CCCE6;
+    font-size: 1.5rem;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    word-wrap: break-word;
+}
+
+.Besoin_Contraintes {
+    color: #4CCCE6;
+    font-size: 1.5rem;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    word-wrap: break-word;
+}
+
+/*RESULTAT OBTENU*/
+.Ratt {
+    color: #4CCCE6;
+    font-size: 2rem;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    word-wrap: break-word;
+}
+.resultat{
+    text-decoration: none;
+    color: #B6ECF7;
+}
+.resultat:hover{
+    text-decoration: none;
+    color: #003848;
+}
+
+/*DESIGN*/
+.Design {
+    color: #4CCCE6;
+    font-size: 2rem;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    word-wrap: break-word;
+    place-items: center;
+    margin-bottom: 10rem;
+}
+
+.Dparti {
+    text-align: center;
+}
+
+.img {
+    display: flex;
+    flex-direction: column;
+    background-color: #101B20;
+    text-align: center;
+    margin-top: 1rem;
+    width: 40%;
+}
+
+
+/*FOOTER*/
+footer {
+    border-top: 3px solid #101B20;
+    padding-bottom: 5rem;
+}
+
+.tout_carte {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.carte {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #082C36;
+    width: 400px;
+    height: 300px;
+    margin-top: 2rem;
+}
+
+.carte:hover {
+    opacity: 0.5;
+}
+
+.Titre-Projet {
+    font-size: 2rem;
+    font-weight: 500;
+    color: #4CCCE6;
+    text-align: center;
+}
+
+.Projet {
+    text-decoration: none;
+}
+
+.Projet:hover {
+    text-decoration: none;
+}

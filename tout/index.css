@@ -51,7 +51,7 @@ header {
     color: #4CCCE6;
     font-size: 5rem;
     font-weight: 900;
-    margin-top: 15rem;
+    margin-top: 20rem;
     margin-bottom: 10rem;
     text-align: center;
     font-family: "Comfortaa", sans-serif;
@@ -64,7 +64,7 @@ header {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
-    margin-top: 6rem;
+    margin-top: 5rem;
 
 }
 
@@ -75,8 +75,9 @@ header {
 }
 
 .Grand-Titre {
-    font-size: 10rem;
+    font-size: 9rem;
     font-weight: bold;
+    margin-top: 11rem;
 }
 
 .Contact {
