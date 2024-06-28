@@ -22,7 +22,7 @@ header {
 }
 
 .Ancre {
-    font-size: 2rem;
+    font-size: 1.5rem;
     margin-top: auto;
     margin-bottom: auto;
 }
@@ -49,7 +49,7 @@ header {
 
 .Titre {
     color: #4CCCE6;
-    font-size: 4rem;
+    font-size: 3rem;
     font-weight: 900;
     margin-top: 20rem;
     margin-bottom: 10rem;
@@ -64,7 +64,7 @@ header {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
-    margin-top: 5rem;
+    margin-top: 10rem;
 
 }
 
@@ -170,7 +170,7 @@ header {
     grid-row-start: 1;
     grid-row-end: 1;
     color: #4CCCE6;
-    font-size: 3rem;
+    font-size: 2.5rem;
     font-weight: 800;
     text-align: center;
     place-content: center;
@@ -184,7 +184,7 @@ header {
     grid-row-start: 1;
     grid-row-end: 1;
     color: #4CCCE6;
-    font-size: 3rem;
+    font-size: 2.5rem;
     font-weight: 800;
     text-align: center;
     place-content: center;
@@ -199,7 +199,7 @@ header {
     grid-row-start: 1;
     grid-row-end: 1;
     color: #4CCCE6;
-    font-size: 3rem;
+    font-size: 2.5rem;
     font-weight: 800;
     text-align: center;
     place-content: center;
@@ -326,7 +326,7 @@ header {
     grid-row-start: 1;
     grid-row-end: 1;
     color: #B6ECF7;
-    font-size: 2rem;
+    font-size: 1.5rem;
     border: 5px solid #101B20;
 }
 
@@ -336,7 +336,7 @@ header {
     grid-row-start: 1;
     grid-row-end: 1;
     color: #B6ECF7;
-    font-size: 2rem;
+    font-size: 1.5rem;
     border: 5px solid #101B20;
 }
 
@@ -346,7 +346,7 @@ header {
     grid-row-start: 2;
     grid-row-end: 2;
     color: #B6ECF7;
-    font-size: 2rem;
+    font-size: 1.5rem;
     border: 5px solid #101B20;
 }
 
@@ -356,7 +356,7 @@ header {
     grid-row-start: 2;
     grid-row-end: 2;
     color: #B6ECF7;
-    font-size: 2rem;
+    font-size: 1.5rem;
     border: 5px solid #101B20;
 }
 
