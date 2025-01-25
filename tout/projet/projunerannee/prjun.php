@@ -1,10 +1,13 @@
+<?php 
+include '../../../lib/common.php';
+?>
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../projet.css">
+    <link rel="stylesheet" href="../../../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
@@ -16,10 +19,9 @@
     <title>Projet 1ère année</title>
 </head>
 
-<body>
+<body class="light-theme">
     <header>
-        <div class="tout-header">
-            <div class="Logo"><a href="../../../index.html"><img src="../../img/logo.png"></a></div>
+        <div class="gg"><a class="gg" href="../../../index.php">G</a></div>
             <div class="Groupe-titre">
                 <div class="NOM-projet">Projets 1ère année</div>
                 <div class="droit">
@@ -27,8 +29,9 @@
                     <div class="Date">année BTS SIO</div>
                 </div>
             </div>
-        </div>
+            <?php include '../../../inc/barre.php'; ?>
     </header>
+    <div class="mainfoot">
     <main>
         <div class="DET_STA">
             <div class="Details">
@@ -102,11 +105,11 @@
 
                     <div id="1.3">
                         <h3>1.3) Les résultats obtenus</h3>
-                            <a class="resultat" href="https://docs.google.com/document/d/1SuHqzFXisUGfFR9UzPLuW7abqsRTJP6flEBFWFBYnoc/edit">- Devis matériel</a>
-                            <a class="resultat" href="https://docs.google.com/document/d/1RGn-GnkzhIpCnajE-8SNTanU3dScppR6lKnweTAIcN0/edit">- Feuille de route</a>
-                            <a class="resultat" href="https://docs.google.com/document/d/1M8_eYAEj7Mam35ZQ_FP0C2jXpV2d7bEolzCKZkdbvEQ/edit">- Guide installation ordinateur</a>
-                            <a class="resultat" href="https://docs.google.com/document/d/14tvGtLqfxDn6i-3OcDeim2JTj4s-2X4QkCahkPPdqaA/edit">- Création serveur </a>
-                            <a class="resultat" href="https://docs.google.com/document/d/1Owapq1aWa8TnVZGMdav6thQb8yGV2qAxfUODfpQuFJo/edit">- Installation partage photo</a>
+                            <a class="resultat" href="https://docs.google.com/document/d/1SuHqzFXisUGfFR9UzPLuW7abqsRTJP6flEBFWFBYnoc/edit">- Devis matériel</a><br>
+                            <a class="resultat" href="https://docs.google.com/document/d/1RGn-GnkzhIpCnajE-8SNTanU3dScppR6lKnweTAIcN0/edit">- Feuille de route</a><br>
+                            <a class="resultat" href="https://docs.google.com/document/d/1M8_eYAEj7Mam35ZQ_FP0C2jXpV2d7bEolzCKZkdbvEQ/edit">- Guide installation ordinateur</a><br>
+                            <a class="resultat" href="https://docs.google.com/document/d/14tvGtLqfxDn6i-3OcDeim2JTj4s-2X4QkCahkPPdqaA/edit">- Création serveur </a><br>
+                            <a class="resultat" href="https://docs.google.com/document/d/1Owapq1aWa8TnVZGMdav6thQb8yGV2qAxfUODfpQuFJo/edit">- Installation partage photo</a><br>
                             <a class="resultat" href="https://docs.google.com/document/d/1IT4qIH0Cj5rSn7dvIH48nbjo0axBoCMQQ2iV0DNJ29I/edit">- Rendu final</a>
                     </div>
 
@@ -176,7 +179,7 @@
 
                     <div id="2.4">
                         <h3>2.4) Les résultats obtenus</h3>
-                        <a class="resultat" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=Qqv5f1tdQcxrWCJ4-0">- maquette du site web</a>
+                        <a class="resultat" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=Qqv5f1tdQcxrWCJ4-0">- maquette du site web</a><br>
                         <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/aspin/">- Site web</a>
                     </div>
 
@@ -210,14 +213,24 @@
             <h1 class="Titre">OTHER PROJECTS</h1>
             <div class="tout_carte">
                 <div class="carte">
-                    <h1 class="Titre-Projet"><a class="resultat" href="../portefolio/PF.html">portfolio</a></h1>
+                    <h1 class="Titre-Projet">
+                        <a class="Projet" href="../portefolio/alternance.php">
+                            portfolio
+                        </a>
+                    </h1>
                 </div>
                 <div class="carte">
-                    <h1 class="Titre-Projet"><a class="resultat" href="../projunerannée/prjun.html">stage 1ère année BTS</a></h1>
+                    <h1 class="Titre-Projet">
+                        <a class="Projet" href="../stage1erann/stagun.php">
+                            stage 1ère année BTS
+                        </a>
+                    </h1>
                 </div>
             </div>
         </div>
     </footer>
+    </div>
+    <script src="../../../main.js"></script>
 </body>
 
 </html>

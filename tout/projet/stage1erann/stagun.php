@@ -1,10 +1,13 @@
+<?php  
+include '../../../lib/common.php';
+?>
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../projet.css">
+    <link rel="stylesheet" href="../../../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
@@ -16,22 +19,22 @@
     <title>Stage 1ère année de BTS</title>
 </head>
 
-<body>
+<body class="light-theme">
     <header>
-        <div class="tout-header">
-            <div class="Logo"><a href="../../../index.html"><img src="../../img/logo.png"></a></div>
+        <div class="gg"><a class="gg" href="../../../index.php">G</a></div>
             <div class="Groupe-titre">
                 <div class="NOM-projet">Stage 1ère année de BTS</div>
-                <img class="Img" src="img/2.png">
+                <!--<img class="Img" src="img/2.png">-->
                 <div class="droit">
                     <div class="Raison">Stage</div>
                     <div class="Date">21 Mai - 21 Juin 2024</div>
                 </div>
             </div>
-        </div>
+        <?php include '../../../inc/barre.php'; ?>
     </header>
+    <div class="mainfoot">
     <main>
-        <div class="DET_STA">
+        <!--<div class="DET_STA">-->
             <div class="Details">
                 <div class="Titre">DETAILS</div>
                 <a class="resultat" href="#pres"><h3>1) PRESENTATION</h3></a>
@@ -46,7 +49,7 @@
                 <a class="resultat" href="#2.6">2.6) Les apports professionnels et personnels<br></a>
                 <a class="resultat" href="#cv"><h3>3) COMPETENCES VALIDEES</h3></a>
             </div>
-        </div>
+        <!--</div>-->
         <div class="Contexte">
             <div id="pres">
                 <div class="Titre">1) PRESENTATION</div>
@@ -210,7 +213,6 @@
                         <strong>B1.4.1 Analyser les objectifs et les modalités d’organisation d'un projet</strong>
                         <a class="resultat" href="https://docs.google.com/document/d/1QZnf6i0D85NBdS_WcYYjgQ9IUJmnt4_8D3trF5kMj_c/edit">Réécriture du cahier des charges.</a><br><br>
                 </div>
-
         </div>
     </main>
     <footer>
@@ -218,18 +220,24 @@
             <h1 class="Titre">AUTRES PROJETS</h1>
             <div class="tout_carte">
                 <div class="carte">
-                    <a class="Projet" href="../portefolio/PF.html">
-                        <h1 class="Titre-Projet">Portfolio</h1>
-                    </a>
+                    <h1 class="Titre-Projet">
+                        <a class="Projet" href="../portefolio/alternance.php">
+                            portfolio
+                        </a>
+                    </h1>
                 </div>
                 <div class="carte">
-                    <a class="Projet" href="../projunerannée/prjun.html">
-                        <h1 class="Titre-Projet">projet 1ère année BTS</h1>
-                    </a>
+                    <h1 class="Titre-Projet">
+                        <a class="Projet" href="../projunerannee/prjun.php">
+                            projet 1ère année BTS
+                        </a>
+                    </h1>
                 </div>
             </div>
         </div>
     </footer>
+    </div>
+    <script src="../../../main.js"></script>
 </body>
 
 </html>
