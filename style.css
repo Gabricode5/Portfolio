@@ -219,7 +219,7 @@ body.light-theme .theme-toggle {
 .Titre-a  {
     font-size: 2.5rem;
     font-weight: 900;
-    margin-bottom: 4rem;
+    margin-bottom: 5rem;
     text-align: center;
     font-family: "Comfortaa", sans-serif;
 }
@@ -1093,7 +1093,7 @@ body.dark-theme footer {
     color: #082c36;
     text-align: center;
     padding: 20px 0;
-    margin-top: 100px; /* Ajustez selon vos besoins */
+    margin-top: 130px; /* Ajustez selon vos besoins */
     width: 100%;
 }
 body.light-theme footer {
@@ -1101,7 +1101,7 @@ body.light-theme footer {
     color: #B6ECF7;
     text-align: center;
     padding: 20px 0;
-    margin-top: 100px; /* Ajustez selon vos besoins */
+    margin-top: 130px; /* Ajustez selon vos besoins */
     width: 100%;
 }
 

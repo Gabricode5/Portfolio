@@ -43,9 +43,9 @@
             </div>
             <div class="moy-a">
                 <!--<img src="tout/img/moi.png" alt="Ma photo" class="photo-a">-->
-                "Fascinée par les nouvelles technologies et leur capacité à transformer le monde, je prépare actuellement un BTS SIO option SLAM (Solutions Logicielles et Applications Métiers).<br>
-                Mon objectif est d’intégrer une école d’ingénieur pour me spécialiser en intelligence artificielle et en cybersécurité.<br>
-                À travers ces domaines, je souhaite contribuer à des projets innovants et relever les défis technologiques de demain."
+                "Actuellement en BTS SIO SLAM, je me forme aux métiers du développement et de la conception logicielle.<br>
+                Mon projet professionnel s'articule autour de l'intelligence artificielle et de la sécurité informatique, deux domaines qui me passionnent particulièrement.<br>
+                Déterminée à poursuivre en école d'ingénieur, je souhaite mettre mes compétences au service de projets innovants et impactants."
             </div>
         </section> 
 

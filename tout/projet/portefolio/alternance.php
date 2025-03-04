@@ -44,15 +44,17 @@
                 <ul>
                     <li>MySql</li>
                     <li>XML</li>
+                    <li>PHP</li>
                 </ul>
             </div>
         </div>
         <div class="Contexte">
             <div id="1.1">
                 <h3>1.1) Contexte & Objectifs</h3>
-                J'effectue mon alternance au seins de l'entreprise PMB qui édite et développe PMB, un outil de référence de gestion documentaire 100 % libre<br><br>
+                J'effectue mon alternance au seins de l'entreprise PMB Services qui édite et développe PMB, un outil de référence de gestion documentaire 100 % libre<br><br>
 
-                En tant que membre du Pôle SAV, je suis chargé de répondre aux demandes des clients concernant les services qu'ils ont acquis. Cela inclut la gestion des demandes, des questions techniques ou des besoins d’assistance.
+                <strong>15 juillet - début janvier :</strong><br>
+                En tant que membre du Pôle SAV, je suis chargé de répondre aux demandes des clients concernant les services qu'ils ont acquis. Cela inclut la gestion des demandes, des questions techniques ou des besoins d’assistance.<br><br>
             </div>
 
 
