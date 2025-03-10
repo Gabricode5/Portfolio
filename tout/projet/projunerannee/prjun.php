@@ -2,7 +2,7 @@
 include '../../../lib/common.php';
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -13,224 +13,407 @@ include '../../../lib/common.php';
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Quicksand:wght@300..700&display=swap"
-        rel="stylesheet">
-    <title>Projet 1ère année</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <title>Projets 1ère année | Gabriel Guery</title>
+    <style>
+        .projet-section {
+            padding: 3rem 0;
+        }
+        
+        .projet-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+        }
+        
+        .light-theme .projet-container {
+            background-color: var(--light-card);
+            box-shadow: var(--shadow);
+        }
+        
+        .dark-theme .projet-container {
+            background-color: var(--dark-card);
+            box-shadow: var(--shadow);
+        }
+        
+        .projet-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .projet-title {
+            font-family: "Comfortaa", sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .projet-subtitle {
+            font-family: "Comfortaa", sans-serif;
+            font-size: 1.8rem;
+            margin: 2.5rem 0 1.5rem;
+            position: relative;
+            padding-left: 1rem;
+        }
+        
+        .projet-subtitle::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 4px;
+            transition: var(--transition);
+        }
+        
+        .light-theme .projet-subtitle::before {
+            background-color: var(--light-accent);
+        }
+        
+        .dark-theme .projet-subtitle::before {
+            background-color: var(--dark-accent);
+        }
+        
+        .projet-section-title {
+            font-family: "Comfortaa", sans-serif;
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem;
+        }
+        
+        .projet-content {
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        .projet-link-list {
+            margin: 1rem 0;
+        }
+        
+        .projet-link {
+            display: block;
+            margin: 0.5rem 0;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .light-theme .projet-link {
+            color: var(--light-accent);
+        }
+        
+        .dark-theme .projet-link {
+            color: var(--dark-accent);
+        }
+        
+        .projet-link:hover {
+            text-decoration: underline;
+        }
+        
+        .competences-box {
+            margin: 1.5rem 0;
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+        
+        .light-theme .competences-box {
+            background-color: rgba(59, 130, 246, 0.1);
+            border-left: 4px solid var(--light-accent);
+        }
+        
+        .dark-theme .competences-box {
+            background-color: rgba(96, 165, 250, 0.1);
+            border-left: 4px solid var(--dark-accent);
+        }
+        
+        .stack-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .stack-item {
+            padding: 0.5rem 1rem;
+            border-radius: var(--border-radius);
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        
+        .light-theme .stack-item {
+            background-color: var(--light-accent);
+            color: white;
+        }
+        
+        .dark-theme .stack-item {
+            background-color: var(--dark-accent);
+            color: var(--dark-bg);
+        }
+        
+        .other-projects {
+            margin-top: 3rem;
+            text-align: center;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .project-card {
+            text-decoration: none;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .light-theme .project-card {
+            background-color: var(--light-card);
+            box-shadow: var(--shadow);
+        }
+        
+        .dark-theme .project-card {
+            background-color: var(--dark-card);
+            box-shadow: var(--shadow);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project-card h3 {
+            font-family: "Comfortaa", sans-serif;
+            margin-bottom: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .projet-title {
+                font-size: 2rem;
+            }
+            
+            .projet-subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .projet-section-title {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
 </head>
 
 <body class="light-theme">
     <header>
         <div class="gg"><a class="gg" href="../../../index.php">G</a></div>
-            <div class="Groupe-titre">
-                <div class="NOM-projet">Projets 1ère année</div>
-                <div class="droit">
-                    <div class="Raison">Cours</div>
-                    <div class="Date">année BTS SIO</div>
-                </div>
+        <div class="Groupe-titre">
+            <div class="NOM-projet">Projets 1ère année</div>
+            <div class="droit">
+                <div class="Raison">Cours</div>
+                <div class="Date">année BTS SIO</div>
             </div>
-            <?php include '../../../inc/barre.php'; ?>
+        </div>
+        <?php include '../../../inc/barre.php'; ?>
     </header>
-    <div class="mainfoot">
-    <main>
-        <div class="DET_STA">
-            <div class="Details">
-                <div class="Titre">DETAILS</div>
-                <a class="resultat" href="#sem1">1) Informatisation Maison des ligues de Lorraine (semestre 1)</h5></a><h5>
-                <a class="resultat" href="#1.1">1.1) Contexte & Objectifs<br></a>
-                <a class="resultat" href="#1.2">1.2) Les étapes de réalisation<br></a>
-                <a class="resultat" href="#1.3">1.3) Les résultats obtenus<br></a>
-                <a class="resultat" href="#1.4">1.4) Les difficultés rencontrées<br></a>
-                <a class="resultat" href="#1.5">1.5) Les apports professionnels et personnels<br></a>
-                <a class="resultat" href="#1.6">1.6) Les compétences validées<br><br></a>
-                <a class="resultat" href="#sem2"><h5>2) Toiles solidaires (semestre 2)</h5></a>
-                <a class="resultat" href="#2.1">2.1) Contexte & Objectifs<br></a>
-                <a class="resultat" href="#2.2">2.2) Les étapes de réalisation<br></a>
-                <a class="resultat" href="#2.3">2.3) Les outils utilisés<br></a>
-                <a class="resultat" href="#2.4">2.4) Les résultats obtenus<br></a>
-                <a class="resultat" href="#2.5">2.5) Les difficultés rencontrées<br></a>
-                <a class="resultat" href="#2.6">2.6) Les apports professionnels et personnels<br></a>
-                <a class="resultat" href="#2.7">2.7) Les compétences validées</a>
-
-                <div class="RGH1"><a class="RGH" href="https://github.com/Gabricode5/Porte-Folio-V1">Repository GitHub
-                    -></a></div>
-            </div>
-            <div class="Stack">
-                <div class="Titre">STACK</div>
-                <h5>1) Informatisation Maison des ligues de Lorraine (semestre 1)</h5>
-                <ul>
-                    <li>VMbase</li>
-                    <li>windows</li>
-                </ul>
-                <h5>2) Toiles solidaires (semestre 2)</h5>
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>PHP</li>
-                    <li>SQL</li>
-                </ul>
-            </div>
-        </div>
-
-
-
-
-
-        <div class="Contexte">
-            <div id="sem1">
-                <div class="Titre">1) Informatisation Maison des ligues de Lorraine (semestre 1)</div>
-                    <div id="1.1">
-                        <h3>1.1) Contexte & Objectifs</h3>
-                            La Maison des Ligues de Lorraine (M2L) a pour mission de fournir des espaces et des services aux différentes<br>
-                            ligues sportives régionales et à d’autres structures hébergées. La M2L est une structure financée par le Conseil<br>
-                            Régional de Lorraine dont l'administration est déléguée au Comité Régional Olympique et Sportif de Lorraine (CROSL).<br><br>
-
-                            Nous étions trois à réaliser ce projet :<br>
-                            - Thaisa Rousseau<br>
-                            - Nicolas Vilain-Van Compernolle<br>
-                            - Gabriel Guery<br><br>
-                    </div>
-
-                    <div id="1.2">
-                        <h3>1.2) Les étapes de réalisation</h3>
-                            Mission 1 - Développement de l'équipe en place<br>
-                            Mission 2 - Partage de document<br>
-                            Mission 3 - GLPI<br>
-                            Mission 4 - Mise en place d'un ERP<br>
-                            Mission 5 - Mise en place d'une solution d'affichage dynamique<br>
-                            Mission 6 - Mise en place d'une solution de sauvegarde<br>
-                            Mission 7 - Mise en place d'un antivirus centralisé<br>
-                            Mission 8 - Outils de gestion de matériels et/ou salles<br><br>
-                    </div>
-
-                    <div id="1.3">
-                        <h3>1.3) Les résultats obtenus</h3>
-                            <a class="resultat" href="https://docs.google.com/document/d/1SuHqzFXisUGfFR9UzPLuW7abqsRTJP6flEBFWFBYnoc/edit">- Devis matériel</a><br>
-                            <a class="resultat" href="https://docs.google.com/document/d/1RGn-GnkzhIpCnajE-8SNTanU3dScppR6lKnweTAIcN0/edit">- Feuille de route</a><br>
-                            <a class="resultat" href="https://docs.google.com/document/d/1M8_eYAEj7Mam35ZQ_FP0C2jXpV2d7bEolzCKZkdbvEQ/edit">- Guide installation ordinateur</a><br>
-                            <a class="resultat" href="https://docs.google.com/document/d/14tvGtLqfxDn6i-3OcDeim2JTj4s-2X4QkCahkPPdqaA/edit">- Création serveur </a><br>
-                            <a class="resultat" href="https://docs.google.com/document/d/1Owapq1aWa8TnVZGMdav6thQb8yGV2qAxfUODfpQuFJo/edit">- Installation partage photo</a><br>
-                            <a class="resultat" href="https://docs.google.com/document/d/1IT4qIH0Cj5rSn7dvIH48nbjo0axBoCMQQ2iV0DNJ29I/edit">- Rendu final</a>
-                    </div>
-
-
-                    <div id="1.4">
-                        <h3>1.4) Les difficultés rencontrées</h3>
-                                - je n'avais jamais réaliser de missions comme celles-ci<br>
-                                - L'utilisation d'un GLPI était nouveau
-                    </div>
-
-                    <div id="1.5">
-                        <h3>1.5) Les apports professionnels et personnels</h3>
-                                - Réalisation d'un travaille en équipe<br>
-                                - Utilisations de nouveaux outils<br>
-                                - Acquerir de nouvelles compétences
-                    </div>
-
-                    <div id="1.6">
-                        <h3>1.6) Les compétences validées</h3>
-                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135">
-                                <strong>B1.1.* Gérer le patrimoine informatique<br></strong>
-                                - Recenser et identifier les ressources numériques<br>
-                                - Exploiter des référentiels, normes et standards adoptés par le prestataire informatique<br>
-                                - Mettre en place et vérifier les niveaux d’habilitation associés à un service<br>
-                                - Vérifier les conditions de la continuité d’un service informatique<br>
-                                - Gérer des sauvegardes<br>
-                                - Vérifier le respect des règles d’utilisation des ressources numériques
-                            </a><br><br><br><br><br><br>
-                    </div>
-            </div>
-
-
-            <div id="sem2">
-                <div class="Titre">2) Toiles solidaires (semestre 2)</div>
-                    <div id="2.1">
-                        <h3>2.1) Contexte & Objectifs</h3>
-                        Nous avons obtenus un contrat de réalisation pour une association qui souhaite publier une plateforme web pour mettre en relation des<br>
-                        artistes et des acheteurs/collectionneurs d'art. Le but principal est de promouvoir d'oeuvres associées à des évenements ou des causes à<br>
-                        défendre et de récolter des fonds grâce à vente des oeuvres d'art.<br><br>
-
-                        La plateforme permet à des artistes de décrire les oeuvres qu'ils souhaitent vendre et aux curieux ou acheteurs de consulter des description et<br>
-                        de réserver les oeuvres qu'ils souhaitent acquérir. Le site n'offre pas de transaction en ligne mais simplement une réservation.
-                    </div>
-
-                    <div id="2.2">
-                        <h3>2.2) Les étapes de réalisation</h3>
-                        <a class="resultat" href="https://docs.google.com/document/d/1iOL_7CZa_-4ux5EHl9pLqIuhgQq56Hk7/edit#heading=h.gjdgxs">1) Prise de connaissance du sujet<br></a>
-                        <a class="resultat" href="img/equipe.png">2) Constitution des équipes<br></a>
-                        <a class="resultat" href="img/membres.png">3) Création du dépôt GitLab<br></a>
-                        <a class="resultat" href="https://docs.google.com/document/d/1uJ8t48UDWsXrP8VcKZHxZsvFYOsCpJuv/edit">4) Edition de la première version de documentation<br></a>
-                        <a class="resultat" href="img/membres.png">5) Intégration des autres membres au projet GitHub<br></a>
-                        <a class="resultat" href="img/tickets.png">6) Création du suivi de projet<br></a>
-                        <a class="resultat" href="img/palette.png">7) Charte graphique dans Figma puis dans le projet<br></a>
-                        <a class="resultat" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=u9Hn3AXZZgWa2Lun-0">8) Composants<br></a>
-                        <a class="resultat" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=u9Hn3AXZZgWa2Lun-0">9) Arborescence du site<br></a>
-                        <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/aspin/">10) Maquette de la page d'accueil<br></a>
-                        <a class="resultat" href="https://gitlab.bts-malraux72.net/gabriel.guery/ap-slam-aspin">11) Fichiers et documentation</a>
-                    </div>
-
-                    <div id="2.3">
-                        <h3>2.3) Les outils utilisés</h3>
-                        <a class="resultat" href="https://www.figma.com/">- Figma<br></a>
-                        <a class="resultat" href="https://code.visualstudio.com/">- Visual studio code<br></a>
-                        <a class="resultat" href="https://about.gitlab.com/fr-fr/">- GitLab<br></a>
-                        - Serveur du lycée
-                    </div>
-
-                    <div id="2.4">
-                        <h3>2.4) Les résultats obtenus</h3>
-                        <a class="resultat" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=Qqv5f1tdQcxrWCJ4-0">- maquette du site web</a><br>
-                        <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/aspin/">- Site web</a>
-                    </div>
-
-                    <div id="2.5">
-                        <h3>2.5) Les difficultés rencontrées</h3>
-                        - La récupération des données en PHP pour les mettres dans la base de données<br>
-                        - La connexion au site web avec les mots de passe de la base de données<br>
-                    </div>
-
-                    <div id="2.6">
-                        <h3>2.6) Les apports professionnels et personnels</h3>
-                        - Réalisation d'un projet en groupe<br>
-                        - utilisation d'une base de données dans un site web<br>
-                        - Coordination des étapes entre coéquipiers avec GitLab
-                    </div>
-
-                    <div id="2.7">
-                        <h3>2.7) Les compétences validées</h3>
-                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135">
-                            <strong>B1.3.1 Participer à la valorisation de l’image de l’organisation sur les médias numériques en tenant compte du cadre juridique et des enjeux économiques<br></strong>
-                            <strong>B1.3.3 Participer à l’évolution d’un site Web exploitant les données de l’organisation<br></strong>
-                            <strong>B1.4.1 Analyser les objectifs et les modalités d’organisation d'un projet<br></strong>
-                            <strong>B1.5.2 Réaliser les tests d’intégration et d’acceptation d’un service</strong>
-                            </a>
-                    </div>
-            </div>
-        </div>
-    </main>
-    <footer>
-        <div id="projets">
-            <h1 class="Titre">OTHER PROJECTS</h1>
-            <div class="tout_carte">
-                <div class="carte">
-                    <h1 class="Titre-Projet">
-                        <a class="Projet" href="../portefolio/alternance.php">
-                            portfolio
-                        </a>
-                    </h1>
+    
+    <div class="mainfoot" style="margin-top: 100px;">
+        <main>
+            <div class="projet-container">
+                <div class="projet-header">
+                    <h1 class="projet-title">Projets de première année BTS SIO</h1>
                 </div>
-                <div class="carte">
-                    <h1 class="Titre-Projet">
-                        <a class="Projet" href="../stage1erann/stagun.php">
-                            stage 1ère année BTS
+                
+                <!-- Projet 1 -->
+                <section id="sem1" class="projet-section">
+                    <h2 class="projet-subtitle">Informatisation Maison des ligues de Lorraine (semestre 1)</h2>
+                    
+                    <h3 class="projet-section-title">Contexte & Objectifs</h3>
+                    <div class="projet-content">
+                        <p>La Maison des Ligues de Lorraine (M2L) a pour mission de fournir des espaces et des services aux différentes
+                        ligues sportives régionales et à d'autres structures hébergées. La M2L est une structure financée par le Conseil
+                        Régional de Lorraine dont l'administration est déléguée au Comité Régional Olympique et Sportif de Lorraine (CROSL).</p>
+                        
+                        <p>Nous étions trois à réaliser ce projet :</p>
+                        <ul>
+                            <li>Thaisa Rousseau</li>
+                            <li>Nicolas Vilain-Van Compernolle</li>
+                            <li>Gabriel Guery</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les étapes de réalisation</h3>
+                    <div class="projet-content">
+                        <ul>
+                            <li>Mission 1 - Développement de l'équipe en place</li>
+                            <li>Mission 2 - Partage de document</li>
+                            <li>Mission 3 - GLPI</li>
+                            <li>Mission 4 - Mise en place d'un ERP</li>
+                            <li>Mission 5 - Mise en place d'une solution d'affichage dynamique</li>
+                            <li>Mission 6 - Mise en place d'une solution de sauvegarde</li>
+                            <li>Mission 7 - Mise en place d'un antivirus centralisé</li>
+                            <li>Mission 8 - Outils de gestion de matériels et/ou salles</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les résultats obtenus</h3>
+                    <div class="projet-link-list">
+                        <a class="projet-link" href="https://docs.google.com/document/d/1SuHqzFXisUGfFR9UzPLuW7abqsRTJP6flEBFWFBYnoc/edit">- Devis matériel</a>
+                        <a class="projet-link" href="https://docs.google.com/document/d/1RGn-GnkzhIpCnajE-8SNTanU3dScppR6lKnweTAIcN0/edit">- Feuille de route</a>
+                        <a class="projet-link" href="https://docs.google.com/document/d/1M8_eYAEj7Mam35ZQ_FP0C2jXpV2d7bEolzCKZkdbvEQ/edit">- Guide installation ordinateur</a>
+                        <a class="projet-link" href="https://docs.google.com/document/d/14tvGtLqfxDn6i-3OcDeim2JTj4s-2X4QkCahkPPdqaA/edit">- Création serveur</a>
+                        <a class="projet-link" href="https://docs.google.com/document/d/1Owapq1aWa8TnVZGMdav6thQb8yGV2qAxfUODfpQuFJo/edit">- Installation partage photo</a>
+                        <a class="projet-link" href="https://docs.google.com/document/d/1IT4qIH0Cj5rSn7dvIH48nbjo0axBoCMQQ2iV0DNJ29I/edit">- Rendu final</a>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les difficultés rencontrées</h3>
+                    <div class="projet-content">
+                        <ul>
+                            <li>Je n'avais jamais réalisé de missions comme celles-ci</li>
+                            <li>L'utilisation d'un GLPI était nouveau</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les apports professionnels et personnels</h3>
+                    <div class="projet-content">
+                        <ul>
+                            <li>Réalisation d'un travail en équipe</li>
+                            <li>Utilisations de nouveaux outils</li>
+                            <li>Acquisition de nouvelles compétences</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Stack technique</h3>
+                    <div class="stack-list">
+                        <span class="stack-item">VMbase</span>
+                        <span class="stack-item">Windows</span>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les compétences validées</h3>
+                    <div class="competences-box">
+                        <strong>B1.1.* Gérer le patrimoine informatique</strong>
+                        <ul>
+                            <li>Recenser et identifier les ressources numériques</li>
+                            <li>Exploiter des référentiels, normes et standards adoptés par le prestataire informatique</li>
+                            <li>Mettre en place et vérifier les niveaux d'habilitation associés à un service</li>
+                            <li>Vérifier les conditions de la continuité d'un service informatique</li>
+                            <li>Gérer des sauvegardes</li>
+                            <li>Vérifier le respect des règles d'utilisation des ressources numériques</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- Projet 2 -->
+                <section id="sem2" class="projet-section">
+                    <h2 class="projet-subtitle">Toiles solidaires (semestre 2)</h2>
+                    
+                    <h3 class="projet-section-title">Contexte & Objectifs</h3>
+                    <div class="projet-content">
+                        <p>Nous avons obtenu un contrat de réalisation pour une association qui souhaite publier une plateforme web pour mettre en relation des
+                        artistes et des acheteurs/collectionneurs d'art. Le but principal est de promouvoir des œuvres associées à des événements ou des causes à
+                        défendre et de récolter des fonds grâce à la vente des œuvres d'art.</p>
+                        
+                        <p>La plateforme permet à des artistes de décrire les œuvres qu'ils souhaitent vendre et aux curieux ou acheteurs de consulter des descriptions et
+                        de réserver les œuvres qu'ils souhaitent acquérir. Le site n'offre pas de transaction en ligne mais simplement une réservation.</p>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les étapes de réalisation</h3>
+                    <div class="projet-link-list">
+                        <a class="projet-link" href="https://docs.google.com/document/d/1iOL_7CZa_-4ux5EHl9pLqIuhgQq56Hk7/edit#heading=h.gjdgxs">1) Prise de connaissance du sujet</a>
+                        <a class="projet-link" href="img/equipe.png">2) Constitution des équipes</a>
+                        <a class="projet-link" href="img/membres.png">3) Création du dépôt GitLab</a>
+                        <a class="projet-link" href="https://docs.google.com/document/d/1uJ8t48UDWsXrP8VcKZHxZsvFYOsCpJuv/edit">4) Édition de la première version de documentation</a>
+                        <a class="projet-link" href="img/membres.png">5) Intégration des autres membres au projet GitHub</a>
+                        <a class="projet-link" href="img/tickets.png">6) Création du suivi de projet</a>
+                        <a class="projet-link" href="img/palette.png">7) Charte graphique dans Figma puis dans le projet</a>
+                        <a class="projet-link" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=u9Hn3AXZZgWa2Lun-0">8) Composants</a>
+                        <a class="projet-link" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=u9Hn3AXZZgWa2Lun-0">9) Arborescence du site</a>
+                        <a class="projet-link" href="http://etu.bts-malraux72.net/~g.guery/aspin/">10) Maquette de la page d'accueil</a>
+                        <a class="projet-link" href="https://gitlab.bts-malraux72.net/gabriel.guery/ap-slam-aspin">11) Fichiers et documentation</a>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les outils utilisés</h3>
+                    <div class="projet-link-list">
+                        <a class="projet-link" href="https://www.figma.com/">- Figma</a>
+                        <a class="projet-link" href="https://code.visualstudio.com/">- Visual Studio Code</a>
+                        <a class="projet-link" href="https://about.gitlab.com/fr-fr/">- GitLab</a>
+                        <span class="projet-link">- Serveur du lycée</span>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les résultats obtenus</h3>
+                    <div class="projet-link-list">
+                        <a class="projet-link" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN?node-id=0-1&t=Qqv5f1tdQcxrWCJ4-0">- Maquette du site web</a>
+                        <a class="projet-link" href="http://etu.bts-malraux72.net/~g.guery/aspin/">- Site web</a>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les difficultés rencontrées</h3>
+                    <div class="projet-content">
+                        <ul>
+                            <li>La récupération des données en PHP pour les mettre dans la base de données</li>
+                            <li>La connexion au site web avec les mots de passe de la base de données</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les apports professionnels et personnels</h3>
+                    <div class="projet-content">
+                        <ul>
+                            <li>Réalisation d'un projet en groupe</li>
+                            <li>Utilisation d'une base de données dans un site web</li>
+                            <li>Coordination des étapes entre coéquipiers avec GitLab</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Stack technique</h3>
+                    <div class="stack-list">
+                        <span class="stack-item">HTML</span>
+                        <span class="stack-item">CSS</span>
+                        <span class="stack-item">PHP</span>
+                        <span class="stack-item">SQL</span>
+                    </div>
+                    
+                    <h3 class="projet-section-title">Les compétences validées</h3>
+                    <div class="competences-box">
+                        <strong>B1.3.1 Participer à la valorisation de l'image de l'organisation sur les médias numériques en tenant compte du cadre juridique et des enjeux économiques</strong><br>
+                        <strong>B1.3.3 Participer à l'évolution d'un site Web exploitant les données de l'organisation</strong><br>
+                        <strong>B1.4.1 Analyser les objectifs et les modalités d'organisation d'un projet</strong><br>
+                        <strong>B1.5.2 Réaliser les tests d'intégration et d'acceptation d'un service</strong>
+                    </div>
+                </section>
+                
+                <div class="other-projects">
+                    <h2 class="projet-section-title">Autres projets</h2>
+                    <div class="projects-grid">
+                        <a class="project-card" href="../portefolio/alternance.php">
+                            <h3>Portfolio</h3>
+                            <p>Mon portfolio personnel</p>
                         </a>
-                    </h1>
+                        <a class="project-card" href="../stage1erann/stagun.php">
+                            <h3>Stage 1ère année BTS</h3>
+                            <p>Expérience en entreprise</p>
+                        </a>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="https://github.com/Gabricode5/Porte-Folio-V1" class="projet-link" style="display: inline-block; padding: 0.75rem 1.5rem; border-radius: var(--border-radius); background-color: var(--light-accent); color: white; text-decoration: none; font-weight: 600;">
+                        Repository GitHub
+                    </a>
                 </div>
             </div>
-        </div>
-    </footer>
+        </main>
+        
+        <footer>
+            <div class="footer-wave">
+                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+                </svg>
+            </div>
+            <div class="footer-content">
+                © 2025 Gabriel Guery
+            </div>
+        </footer>
     </div>
+    
     <script src="../../../main.js"></script>
 </body>
-
 </html>
