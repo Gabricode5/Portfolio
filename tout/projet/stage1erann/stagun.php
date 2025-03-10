@@ -23,7 +23,7 @@
         <?php include '../../../inc/barre.php'; ?>
     </header>
 
-    <main class="container">
+    <main class="container project-page">
         <section class="project-details">
             <h1 class="section-title">Stage à la Gendarmerie Nationale</h1>
             <div class="project-meta">
@@ -85,15 +85,30 @@
                             <a href="img/NEOvide.sql" class="link-item">Base de données</a>
                         </div>
                     </div>
-
                     <div class="subsection">
-                        <h3>Outils utilisés</h3>
-                        <ul>
-                            <li>Draw.io pour le schéma de la base de données</li>
-                            <li>Figma pour le design de l'interface</li>
-                            <li>MariaDB 2.4.52</li>
-                            <li>phpMyAdmin 5.1.1</li>
-                        </ul>
+                        <h3>Réalisations</h3>
+                        <div class="skills-cards">
+                            <div class="skill-card">
+                                <a class="resultat" href="https://drive.google.com/file/d/1zQu4xGPbSKwSJJgLMYT6faqPpZdiDB49/view">
+                                    <strong>Cahier des charges</strong>
+                                </a>
+                            </div>
+                            <div class="skill-card">
+                                <a class="resultat" href="https://app.diagrams.net/#G1EnU8gp7HHksnpzKOUTH7iv-5CZJtiGGm">
+                                    <strong>Schéma base de données</strong>
+                                </a>
+                            </div>
+                            <div class="skill-card">
+                                <a class="resultat" href="https://www.figma.com/design/FEpGxyRIdFHq1TsUi1zaQQ/Maquette-Gendarmerie">
+                                    <strong>Maquette Figma</strong>
+                                </a>
+                            </div>
+                            <div class="skill-card">
+                                <a class="resultat" href="img/NEOvide.sql">
+                                    <strong>Base de données</strong>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -121,14 +136,14 @@
             <div class="card-container">
                 <a class="project-card" href="../portefolio/alternance.php">
                     <div class="card-inner">
-                        <h3>Portfolio</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <h3>PMB Services</h3>
+                        <div class="card-hover">Alternance</div>
                     </div>
                 </a>
                 <a class="project-card" href="../projunerannee/prjun.php">
                     <div class="card-inner">
-                        <h3>Projet 1ère année BTS</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <h3>Toiles Solidaires</h3>
+                        <div class="card-hover">Projet BTS</div>
                     </div>
                 </a>
             </div>

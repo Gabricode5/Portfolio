@@ -23,7 +23,7 @@
         <?php include '../../../inc/barre.php'; ?>
     </header>
 
-    <main class="container">
+    <main class="container project-page">
         <section class="project-details">
             <h1 class="section-title">PMB Services - Alternance</h1>
             <div class="project-meta">
@@ -64,14 +64,14 @@
             <div class="card-container">
                 <a class="project-card" href="../projunerannee/prjun.php">
                     <div class="card-inner">
-                        <h3>Projet 1er année BTS</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <h3>Toiles Solidaires</h3>
+                        <div class="card-hover">Projet BTS</div>
                     </div>
                 </a>
                 <a class="project-card" href="../stage1erann/stagun.php">
                     <div class="card-inner">
-                        <h3>Stage 1er année BTS</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <h3>Gendarmerie Départementale de la Sarthe</h3>
+                        <div class="card-hover">Stage 1ère année BTS</div>
                     </div>
                 </a>
             </div>

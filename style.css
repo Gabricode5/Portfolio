@@ -65,19 +65,65 @@
   }
   
   /* ===== HEADER ===== */
-  header {
-    position: fixed;
-    width: 100%;
-    top: 0;
-    left: 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    z-index: 1000;
-    backdrop-filter: blur(10px);
-    transition: var(--transition);
-  }
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+  transition: var(--transition);
+}
+
+/* ===== GLOBAL STYLES ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px 0; /* Modifié ici : ajout du padding-top */
+  width: 100%;
+}
+/* Style de base pour tous les containers */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+/* Style spécifique pour les containers des pages de projets et veilles */
+.project-details .container,
+.veille-details .container {
+  padding-top: 80px;
+}
+
+/* OU une autre approche possible */
+main.container {
+  padding: 0 20px;
+}
+
+/* Ajouter une classe spécifique pour les pages de projets */
+main.project-page {
+  padding-top: 80px;
+}
+
+/* ===== SECTION STYLES ===== */
+section {
+  padding: 5rem 0;
+  scroll-margin-top: 80px; /* Ajouté ici */
+}
+
+.section-title {
+  font-family: "Comfortaa", sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  margin: 20px 0 3rem; /* Modifié ici : ajout de margin-top */
+  position: relative;
+}
+
   
   .light-theme header {
     background-color: rgba(248, 250, 252, 0.8);
@@ -603,4 +649,16 @@
 
 .dark-theme .skill-card a {
   color: var(--dark-text);
+}
+.resultat {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+
+.resultat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }

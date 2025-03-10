@@ -47,19 +47,19 @@
                 <a class="project-card" href="tout/projet/portefolio/alternance.php">
                     <div class="card-inner">
                         <h3>PMB Services</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <div class="card-hover">Alternance</div>
                     </div>
                 </a>
                 <a class="project-card" href="tout/projet/projunerannee/prjun.php">
                     <div class="card-inner">
                         <h3>Toiles Solidaires</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <div class="card-hover">Projet BTS</div>
                     </div>
                 </a>
                 <a class="project-card" href="tout/projet/stage1erann/stagun.php">
                     <div class="card-inner">
                         <h3>Gendarmerie Départementale de la Sarthe</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <div class="card-hover">Stage 1ère année BTS</div>
                     </div>
                 </a>
             </div>
