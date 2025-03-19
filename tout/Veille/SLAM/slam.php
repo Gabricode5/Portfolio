@@ -1,100 +1,124 @@
-<?php include '../../lib/common.php';?>
+<?php include '../../../lib/common.php'; ?>
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../../../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
-    <title>Veille SLAM</title>
+    <title>Veille SLAM | Gabriel Guery</title>
 </head>
 
 <body class="light-theme">
     <header>
-        <div class="logo"><a href="../../index.php">G</a></div>
+        <div class="logo"><a href="../../../index.php">G</a></div>
         <nav class="main-nav">
             <a href="../../index.php#projets-a">Projets</a>
             <a href="../../index.php#about-a">Compétences</a>
             <a href="../../index.php#Veille-a">Veilles</a>
         </nav>
-        <?php include '../../inc/barre.php'; ?>
+        <?php include '../../../inc/barre.php'; ?>
     </header>
 
     <main class="container project-page">
-        <section class="project-details">
-            <h1 class="section-title">Veille Technologique - SLAM</h1>
-            <div class="project-meta">
-                <div class="project-role">Veille</div>
-                <div class="project-date">2023-2025</div>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="visually-hidden">Veille Technologique - SLAM</h1>
+                <h2 class="hero-title">Veille<br>SLAM</h2>
+                <div class="social-links">
+                    <a href="https://www.pearltrees.com/gabrielguery/artificial-general-inteligence/id87790323" target="_blank">Pearltrees</a>
+                    <a href="../../index.php#Veille-a">Autres Veilles</a>
+                    <a href="../../index.php">Accueil</a>
+                </div>
             </div>
-
-            <div class="project-content">
-                <!-- Section Outils -->
-                <div class="project-section">
-                    <h2>Les outils de veille</h2>
-                    <div class="skills-cards">
-                        <div class="skill-card">
-                            <a class="resultat" href="https://www.pearltrees.com">
-                                <strong>Pearltrees</strong>
-                                <p>Organisation et partage de contenu</p>
-                            </a>
-                        </div>
-                        <div class="skill-card">
-                            <a class="resultat" href="https://www.google.fr/alerts">
-                                <strong>Google Alerts</strong>
-                                <p>Alertes sur mots-clés</p>
-                            </a>
-                        </div>
-                        <div class="skill-card">
-                            <a class="resultat" href="https://feedly.com/">
-                                <strong>Feedly</strong>
-                                <p>Agrégateur de flux RSS</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Section Thème -->
-                <div class="project-section">
-                    <h2>Mon thème : Les AGI et leurs avancées</h2>
-                    <div class="skills-cards">
-                        <div class="skill-card">
-                            <a class="resultat" href="https://www.pearltrees.com/gabrielguery/artificial-general-inteligence/id87790323">
-                                <strong>Accéder à ma veille SLAM</strong>
-                                <p>Collection Pearltrees dédiée aux AGI (Intelligence Artificielle Générale)</p>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Section Explications -->
-                <div class="project-section">
-                    <h2>Qu'est-ce qu'une AGI ?</h2>
-                    <p>Une Intelligence Artificielle Générale (AGI) est un type d'intelligence artificielle hypothétique qui aurait la capacité d'apprendre et de comprendre n'importe quelle tâche intellectuelle qu'un être humain peut accomplir. Contrairement aux IA actuelles qui sont spécialisées dans des domaines spécifiques, une AGI pourrait :</p>
-                    <ul>
-                        <li>Apprendre de manière autonome</li>
-                        <li>S'adapter à de nouvelles situations</li>
-                        <li>Comprendre des concepts abstraits</li>
-                        <li>Résoudre des problèmes complexes</li>
-                        <li>Avoir une conscience de soi</li>
-                    </ul>
-                </div>
+            <div class="hero-description">
+                <p>Cette veille technologique est dédiée aux <strong>Intelligences Artificielles Générales (AGI)</strong>, un domaine fascinant et en pleine évolution.</p>
+                <p>À travers cette veille, je surveille les avancées technologiques, les défis éthiques et les implications sociétales des AGI.</p>
+                <p>Mon objectif est de comprendre comment ces technologies pourraient transformer notre monde et d'acquérir une expertise dans ce domaine alignée avec mon projet professionnel.</p>
             </div>
         </section>
 
-        <!-- Section Autres Veilles -->
-        <section class="related-projects">
-            <h2 class="section-title">Autres Veilles</h2>
+        <section id="methodo-a" class="skills-section">
+            <h2 class="section-title">Ma méthodologie</h2>
+            <div class="skills-grid">
+                <div class="skills-category">
+                    <h3>Outils de veille</h3>
+                    <ul>
+                        <li>Pearltrees (organisation)</li>
+                        <li>Google Alerts (notifications)</li>
+                        <li>Feedly (agrégateur RSS)</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3>Sources d'information</h3>
+                    <ul>
+                        <li>Articles scientifiques</li>
+                        <li>Conférences IA</li>
+                        <li>Blogs spécialisés</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h3>Fréquence d'analyse</h3>
+                    <ul>
+                        <li>Suivi hebdomadaire</li>
+                        <li>Synthèse mensuelle</li>
+                        <li>Mise à jour trimestrielle</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="comp-link">
+                <a href="https://www.pearltrees.com/gabrielguery/artificial-general-inteligence/id87790323" target="_blank">Accéder à ma collection Pearltrees</a>
+            </div>
+        </section>
+
+        <section id="articles-a" class="projects-section">
+            <h2 class="section-title">Articles clés</h2>
             <div class="card-container">
-                <a class="project-card" href="cyber.php">
+                <a class="project-card" href="#">
                     <div class="card-inner">
-                        <h3>Veille Cyber</h3>
-                        <div class="card-hover">En savoir plus</div>
+                        <h3>Les défis éthiques des AGI</h3>
+                        <div class="card-hover">Lire l'article</div>
                     </div>
                 </a>
+                <a class="project-card" href="#">
+                    <div class="card-inner">
+                        <h3>Les avancées technologiques en 2025</h3>
+                        <div class="card-hover">Lire l'article</div>
+                    </div>
+                </a>
+                <a class="project-card" href="#">
+                    <div class="card-inner">
+                        <h3>Impact des AGI sur l'emploi</h3>
+                        <div class="card-hover">Lire l'article</div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section id="ressources-a" class="veille-section">
+            <h2 class="section-title">Ressources complémentaires</h2>
+            <div class="skills-cards">
+                <div class="skill-card">
+                    <a class="resultat" href="https://www.pearltrees.com" target="_blank">
+                        <strong>Pearltrees</strong>
+                        <p>Organisation et partage de contenu</p>
+                    </a>
+                </div>
+                <div class="skill-card">
+                    <a class="resultat" href="https://feedly.com/" target="_blank">
+                        <strong>Feedly</strong>
+                        <p>Agrégateur de flux RSS</p>
+                    </a>
+                </div>
+                <div class="skill-card">
+                    <a class="resultat" href="https://www.google.fr/alerts" target="_blank">
+                        <strong>Google Alerts</strong>
+                        <p>Alertes sur mots-clés</p>
+                    </a>
+                </div>
             </div>
         </section>
     </main>
@@ -110,6 +134,7 @@
         </div>
     </footer>
 
-    <script src="../../main.js"></script>
+    <script src="../../../main.js"></script>
 </body>
+
 </html>
