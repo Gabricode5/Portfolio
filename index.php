@@ -101,13 +101,13 @@
         <section id="Veille-a" class="veille-section">
             <h2 class="section-title">Mes veilles</h2>
             <div class="card-container">
-                <a class="veille-card" href="tout/Veille/cyber.php">
+                <a class="veille-card" href="tout\Veille\Cyber\cyber.php">
                     <div class="card-inner">
                         <h3>Veille cyber</h3>
                         <div class="card-hover">Découvrir</div>
                     </div>
                 </a>
-                <a class="veille-card" href="tout/Veille/slam.php">
+                <a class="veille-card" href="tout\Veille\SLAM\slam.php">
                     <div class="card-inner">
                         <h3>Veille SLAM</h3>
                         <div class="card-hover">Découvrir</div>
