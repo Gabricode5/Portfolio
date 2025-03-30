@@ -25,9 +25,9 @@
 
     <main class="container project-page">
         <section class="project-details">
-            <h1 class="section-title">PMB Services - Alternance</h1>
+            <h1 class="section-title">PMB Services - SAV</h1>
             <div class="project-meta">
-                <div class="project-role">Alternance</div>
+                <div class="project-role">Alternance : </div>
                 <div class="project-date">2ème année BTS SIO</div>
             </div>
             <div class="project-content">
@@ -45,6 +45,89 @@
                     </ul>
                     <p>Tous les matins, après une réunion avec le pôle SAV où l'on se répartit les demandes créées la veille par les clients, je traite les demandes par ordre de priorité en fonction de leur urgence. Ensuite, je fixe, si nécessaire, un rendez-vous téléphonique avec le client si sa demande manque de précision. Enfin, je réponds à la demande du client ou je l'oriente vers le service compétent, comme le pôle commercial, le pôle programmation ou le pôle webdesign.</p>
                 </div>
+                <div class="project-section">
+                    <h2 id="1.3">Les compétences validées</h2>
+                    <div class="skills-cards">
+                        <div class="skill-card">
+                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135"><strong>B1.2.2 Traiter les demandes concernant les applications</strong></a>
+                        </div>
+                        <div class="skill-card">
+                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135"><strong>B1.2.3 Collecter, suivre et orienter des demandes</strong></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><br>
+
+        <section class="project-details">
+            <h1 class="section-title">PMB Services - DEV</h1>
+            <div class="project-meta">
+                <div class="project-role">Alternance : </div>
+                <div class="project-date">2ème année BTS SIO</div>
+            </div>
+            <div class="project-content">
+                <h2>SAV</h2>
+                <div class="project-section">
+        <h2 id="1.1">Développement d'une Application Web Intégrant l'IA pour l'Exploitation des Bases de Connaissances Internes</h2>
+        <p><strong>Objectif :</strong></p>
+        <p>L'objectif principal de ce projet est de créer un outil d'aide au diagnostic et de recherche d'information, destiné à soutenir l'assistance technique et à faciliter l'accès aux connaissances pour tous les collaborateurs au sein de la structure.</p><br>
+        
+        <p><strong>Contexte :</strong></p>
+        <p>L'objectif principal de ce projet est de développer une application web intégrant l'intelligence artificielle (IA) pour exploiter les informations de la bases de connaissances MyPMB, l'outil de gestion des tickets de l'entreprise PMB Services. En centralisant et en analysant les informations stockées, telles que les résolutions de problèmes et les données clients, cette application vise à fournir un outil d'aide au diagnostic et de recherche d'information. Cela permettra d'améliorer l'efficacité de l'assistance technique et de faciliter l'accès aux connaissances pour tous les collaborateurs, contribuant ainsi à une meilleure prise de décision et à une résolution plus rapide des incidents.</p><br>
+        
+        <p><strong>Fonctionnalités Clés :</strong></p>
+        <ul>
+            <li><strong>Aide au Diagnostic :</strong> pour analyser les symptômes ou les descriptions de problèmes et proposer des diagnostics possibles.</li>
+            <li><strong>Recherche d'Information :</strong> une recherche rapide et efficace dans les bases de connaissances internes. "plus rapide que la recherche dans MyPMB"</li>
+            <li><strong>Aide à la Rédaction :</strong> Aide à la rédaction d'une réponse permettant de présenter le fonctionnement d'un outil à un client, Correction de message.</li>
+        </ul><br>
+        
+        <p><strong>Compétences Mobilisées :</strong></p>
+        <ul>
+            <li><strong>Manipulation et Intégration de l'IA via des APIs:</strong>
+                <ul>
+                    <li>Intégration de Mistral Embedding : pour enrichir les capacités d'analyse sémantique et de traitement des données textuelles</li>
+                    <li>Intégration de Mistral GenText pour automatiser la génération de contenu textuel cohérent et pertinent</li>
+                </ul>
+            </li>
+            <li><strong>Gestion de Bases de Données :</strong>
+                <ul>
+                    <li>Conception et mise en place d'une bases de données relationnelles avec MySQL.</li>
+                </ul>
+            </li>
+            <li><strong>Développement Logiciel :</strong>
+                <ul>
+                    <li>Back-End : il a été programmé en PHP et JSON.</li>
+                    <li>Front-end : il a été programmé en PHP et laravel</li>
+                </ul>
+            </li>
+        </ul><br>
+        
+        <p><strong>Avantages Attendus :</strong></p>
+        <ul>
+            <li><strong>Amélioration de l'Efficacité :</strong>
+                <ul>
+                    <li>Réduction du temps pour diagnostiquer les problèmes et trouver des informations pertinentes.</li>
+                    <li>Augmentation de la productivité des collaborateurs grâce à un accès facilité aux connaissances internes.</li>
+                </ul>
+            </li>
+            <li><strong>Accessibilité :</strong>
+                <ul>
+                    <li>Accessibilité de outil à tous les collaborateurs via une application web.</li>
+                    <li>Interface utilisateur conviviale pour une adoption rapide et facile, quel que soit leur niveau de compétence technique.</li>
+                </ul>
+            </li>
+        </ul>
+    </div><br>
+                <div class="project-section">
+                    <h2 id="1.2">Les outils utilisés</h2>
+                    <ul>
+                        <li>MyPMB : C'est la plateforme de gestion des demandes sous forme de tickets de PMB Services.</li>
+                        <li>Visual Studio Code : logiciel pour développer l'application web</li>
+                        <li>PhpMyAdmin : cela m'est utile pour créer des requêtes préparées pour les clients.</li>
+                        <li>Beesbusy : Outil de gestion de tâches et de collaboration.</li>
+                    </ul>
+                </div><br>
                 <div class="project-section">
                     <h2 id="1.3">Les compétences validées</h2>
                     <div class="skills-cards">

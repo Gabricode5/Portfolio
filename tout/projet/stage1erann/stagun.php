@@ -59,6 +59,7 @@
                             <li>Radio</li>
                             <li>Informatique</li>
                         </ul>
+                        <img src="tout\projet\stage1erann\img\schemasii.png" alt="Gendarmerie" class="resultat">Schéma du SII</p>
                     </div>
                 </div>
 
@@ -76,15 +77,6 @@
                         </ul>
                     </div>
 
-                    <div class="subsection">
-                        <h3>Réalisations</h3>
-                        <div class="links-grid">
-                            <a href="https://drive.google.com/file/d/1zQu4xGPbSKwSJJgLMYT6faqPpZdiDB49/view" class="link-item">Cahier des charges</a>
-                            <a href="https://app.diagrams.net/#G1EnU8gp7HHksnpzKOUTH7iv-5CZJtiGGm" class="link-item">Schéma base de données</a>
-                            <a href="https://www.figma.com/design/FEpGxyRIdFHq1TsUi1zaQQ/Maquette-Gendarmerie" class="link-item">Maquette Figma</a>
-                            <a href="img/NEOvide.sql" class="link-item">Base de données</a>
-                        </div>
-                    </div>
                     <div class="subsection">
                         <h3>Réalisations</h3>
                         <div class="skills-cards">

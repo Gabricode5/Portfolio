@@ -28,7 +28,7 @@
         <section class="project-details">
             <h1 class="section-title">Informatisation Maison des ligues de Lorraine</h1>
             <div class="project-meta">
-                <div class="project-role">Projet</div>
+                <div class="project-role">Projet : </div>
                 <div class="project-date">Semestre 1</div>
             </div>
             <div class="project-content">
@@ -36,7 +36,7 @@
                     <h2>Contexte & Objectifs</h2>
                     <p>La Maison des Ligues de Lorraine (M2L) a pour mission de fournir des espaces et des services aux différentes
                     ligues sportives régionales et à d'autres structures hébergées. La M2L est une structure financée par le Conseil
-                    Régional de Lorraine dont l'administration est déléguée au CROSL.</p>
+                    Régional de Lorraine dont l'administration est déléguée au CROSL.</p><br>
                     
                     <p>Équipe projet :</p>
                     <ul>
@@ -46,12 +46,24 @@
                     </ul>
                 </div>
 
-                <div class="project-section">
-                    <h2>Résultats & Documentation</h2>
-                    <div class="links-grid">
-                        <a href="https://docs.google.com/document/d/1SuHqzFXisUGfFR9UzPLuW7abqsRTJP6flEBFWFBYnoc/edit" class="link-item">Devis matériel</a>
-                        <a href="https://docs.google.com/document/d/1RGn-GnkzhIpCnajE-8SNTanU3dScppR6lKnweTAIcN0/edit" class="link-item">Feuille de route</a>
-                        <a href="https://docs.google.com/document/d/1IT4qIH0Cj5rSn7dvIH48nbjo0axBoCMQQ2iV0DNJ29I/edit" class="link-item">Rendu final</a>
+                <div class="subsection">
+                    <h3>Réalisations</h3>
+                    <div class="skills-cards">
+                        <div class="skill-card">
+                            <a class="resultat" href="https://docs.google.com/document/d/1SuHqzFXisUGfFR9UzPLuW7abqsRTJP6flEBFWFBYnoc/edit">
+                                <strong>Devis matériel</strong>
+                            </a>
+                        </div>
+                        <div class="skill-card">
+                            <a class="resultat" href="https://docs.google.com/document/d/1RGn-GnkzhIpCnajE-8SNTanU3dScppR6lKnweTAIcN0/edit">
+                                <strong>Feuille de route</strong>
+                            </a>
+                        </div>
+                        <div class="skill-card">
+                            <a class="resultat" href="https://docs.google.com/document/d/1IT4qIH0Cj5rSn7dvIH48nbjo0axBoCMQQ2iV0DNJ29I/edit">
+                                <strong>Rendu final</strong>
+                            </a>
+                        </div>
                     </div>
                 </div>
 
@@ -59,12 +71,14 @@
                     <h2>Compétences validées</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
-                            <strong>B1.1 Gérer le patrimoine informatique</strong>
-                            <ul>
-                                <li>Recenser et identifier les ressources numériques</li>
-                                <li>Exploiter des référentiels et normes</li>
-                                <li>Gérer des sauvegardes</li>
-                            </ul>
+                            <a href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit">
+                                <strong>B1.1 Gérer le patrimoine informatique</strong>
+                                <ul>
+                                    <li>Recenser et identifier les ressources numériques</li>
+                                    <li>Exploiter des référentiels et normes</li>
+                                    <li>Gérer des sauvegardes</li>
+                                </ul>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -81,15 +95,34 @@
             <div class="project-content">
                 <div class="project-section">
                     <h2>Contexte & Objectifs</h2>
-                    <p>Plateforme web de mise en relation d'artistes et d'acheteurs/collectionneurs d'art, permettant de promouvoir des œuvres associées à des causes à défendre.</p>
+                    <p>Plateforme web de mise en relation d'artistes et d'acheteurs/collectionneurs d'art, permettant de promouvoir des œuvres associées à des causes à défendre.</p><br>
+                    
+                    <p>Équipe projet :</p>
+                    <ul>
+                        <li>Camille Choplain</li>
+                        <li>Clement Riviere</li>
+                        <li>Gabriel Guery</li>
+                    </ul>               
                 </div>
 
-                <div class="project-section">
-                    <h2>Résultats & Documentation</h2>
-                    <div class="links-grid">
-                        <a href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN" class="link-item">Maquette Figma</a>
-                        <a href="http://etu.bts-malraux72.net/~g.guery/aspin/" class="link-item">Site web</a>
-                        <a href="https://gitlab.bts-malraux72.net/gabriel.guery/ap-slam-aspin" class="link-item">Repository GitLab</a>
+                <div class="subsection">
+                    <h3>Réalisations</h3>
+                    <div class="skills-cards">
+                        <div class="skill-card">
+                            <a class="resultat" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN">
+                                <strong>Maquette Figma</strong>
+                            </a>
+                        </div>
+                        <div class="skill-card">
+                            <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/aspin/">
+                                <strong>Site web</strong>
+                            </a>
+                        </div>
+                        <div class="skill-card">
+                            <a class="resultat" href="https://gitlab.bts-malraux72.net/gabriel.guery/ap-slam-aspin">
+                                <strong>Repository GitLab</strong>
+                            </a>
+                        </div>
                     </div>
                 </div>
 
@@ -97,11 +130,13 @@
                     <h2>Compétences validées</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
-                            <strong>B1.3.1 Valorisation de l'image de l'organisation</strong>
-                        </div>
-                        <div class="skill-card">
-                            <strong>B1.3.3 Évolution d'un site Web</strong>
-                        </div>
+                        <a href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit">
+                            <strong>B1.3 Développement de la présence en ligne de l’organisation</strong>
+                            <ul>
+                                <li>Valorisation de l'image de l'organisation</li>
+                                <li>Évolution d'un site Web</li>
+                            </ul>
+                        </a>
                     </div>
                 </div>
             </div>
