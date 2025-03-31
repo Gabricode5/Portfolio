@@ -36,6 +36,8 @@
                     <p>J'effectue mon alternance au sein de l'entreprise PMB Services qui édite et développe PMB, un outil de référence de gestion documentaire 100 % libre.</p>
                     <p><strong>15 juillet - début janvier :</strong> En tant que membre du Pôle SAV, je suis chargé de répondre aux demandes des clients concernant les services qu'ils ont acquis. Cela inclut la gestion des demandes, des questions techniques ou des besoins d’assistance.</p>
                 </div>
+                <img src="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/internPmbService.png" width="1100" height="500" style="border: none;">Schéma structure interne de l'entreprise</img>
+                <img src="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/bddpmb.png" width="1100" height="500" style="border: none;">Schéma relationnelles base de données PMB</img>
                 <div class="project-section">
                     <h2 id="1.2">Les outils utilisés</h2>
                     <ul>
@@ -49,10 +51,13 @@
                     <h2 id="1.3">Les compétences validées</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
-                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135"><strong>B1.2.2 Traiter les demandes concernant les applications</strong></a>
-                        </div>
-                        <div class="skill-card">
-                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135"><strong>B1.2.3 Collecter, suivre et orienter des demandes</strong></a>
+                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135">
+                                <strong>B1.2 Réponse aux incidents et aux demandes d’assistance et d’évolution</strong>
+                                    <ul>
+                                        <li>Traiter les demandes concernant les applications</li>
+                                        <li>Collecter, suivre et orienter des demandes</li>
+                                    </ul>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -97,7 +102,6 @@
             </li>
             <li><strong>Développement Logiciel :</strong>
                 <ul>
-                <iframe src="tout\projet\portefolio\img\diagramclass.png" width="600" height="400" style="border: none;"></iframe>
                     <li>Back-End : il a été programmé en PHP et JSON.</li>
                     <li>Front-end : il a été programmé en PHP et laravel</li>
                 </ul>
@@ -120,6 +124,23 @@
             </li>
         </ul>
     </div><br>
+    <img src="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/ApplicationwebIa.png" width="1100" height="500" style="border: none;">Schéma architecture de l'application web</img>
+    <div class="subsection">
+        <h3>Réalisations</h3>
+        <div class="skills-cards">
+            <div class="skill-card">
+                <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/cahier%20des%20charges%20fonctionnel.pdf">
+                    <strong>Cahier des charges fonctionnel</strong>
+                </a>
+            </div>
+            <div class="skill-card">
+                <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/diagramclass.png">
+                    <strong>Diagram de class</strong>
+                </a> 
+            </div>
+        </div>
+    </div>
+
                 <div class="project-section">
                     <h2 id="1.2">Les outils utilisés</h2>
                     <ul>
@@ -133,10 +154,26 @@
                     <h2 id="1.3">Les compétences validées</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
-                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135"><strong>B1.2.2 Traiter les demandes concernant les applications</strong></a>
+                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135"><strong>B1.3.3 Participer à l’évolution d’un site Web exploitant les données de l’organisation</strong></a>
                         </div>
                         <div class="skill-card">
-                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135"><strong>B1.2.3 Collecter, suivre et orienter des demandes</strong></a>
+                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135">
+                                <strong>B1.4 Travail en mode projet</strong>
+                                        <ul>
+                                            <li>Analyser les objectifs et les modalités d’organisation d'un projet</li>
+                                            <li>Planifier les activités</li>
+                                        </ul>
+                            </a>
+                        </div>
+                        <div class="skill-card">
+                            <a class="resultat" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit?gid=356957135#gid=356957135">
+                                <strong>B1.5 Mettre à disposition des utilisateurs un service informatique</strong>
+                                        <ul>
+                                            <li>Déployer un service</li>
+                                            <li>Réaliser les tests d’intégration et d’acceptation d’un service</li>
+                                            <li>Accompagner les utilisateurs dans la mise en place d’un service</li>
+                                        </ul>
+                            </a>
                         </div>
                     </div>
                 </div>
