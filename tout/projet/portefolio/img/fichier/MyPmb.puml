@@ -1,0 +1,733 @@
+@startuml MyPMB
+
+entity ar_internal_metadata {
+  {static} PK key
+  value
+  created_at
+  updated_at
+}
+
+entity attachments {
+  {static} PK id
+  container_id
+  container_type
+  filename
+  disk_filename
+  filesize
+  content_type
+  digest
+  downloads
+  author_id
+  created_on
+  description
+  disk_directory
+}
+
+entity auth_sources {
+  {static} PK id
+  type
+  name
+  host
+  port
+  account
+  account_password
+  base_dn
+  attr_login
+  attr_firstname
+  attr_lastname
+  attr_mail
+  onthefly_register
+  tls
+  filter
+  timeout
+  verify_peer
+}
+
+entity boards {
+  {static} PK id
+  project_id
+  name
+  description
+  position
+  topics_count
+  messages_count
+  last_message_id
+  parent_id
+}
+
+entity changes {
+  {static} PK id
+  changeset_id
+  action
+  path
+  from_path
+  from_revision
+  revision
+  branch
+}
+
+entity changeset_parents {
+  {static} PK changeset_id
+  parent_id
+}
+
+entity changesets {
+  {static} PK id
+  repository_id
+  revision
+  committer
+  committed_on
+  comments
+  commit_date
+  scmid
+  user_id
+}
+
+entity changesets_issues {
+  {static} PK changeset_id
+  issue_id
+}
+
+entity comments {
+  {static} PK id
+  commented_type
+  commented_id
+  author_id
+  content
+  created_on
+  updated_on
+}
+
+entity custom_field_enumerations {
+  {static} PK id
+  custom_field_id
+  name
+  active
+  position
+}
+
+entity custom_fields {
+  {static} PK id
+  type
+  name
+  field_format
+  possible_values
+  regexp
+  min_length
+  max_length
+  is_required
+  is_for_all
+  is_filter
+  position
+  searchable
+  default_value
+  editable
+  visible
+  multiple
+  format_store
+  description
+}
+
+entity custom_fields_projects {
+  {static} PK custom_field_id
+  project_id
+}
+
+entity custom_fields_roles {
+  {static} PK custom_field_id
+  role_id
+}
+
+entity custom_fields_trackers {
+  {static} PK custom_field_id
+  tracker_id
+}
+
+entity custom_values {
+  {static} PK id
+  customized_type
+  customized_id
+  custom_field_id
+  value
+}
+
+entity documents {
+  {static} PK id
+  project_id
+  category_id
+  title
+  description
+  created_on
+}
+
+entity drafts {
+  {static} PK id
+  element_type
+  element_id
+  user_id
+  content
+  created_at
+  updated_at
+}
+
+entity email_addresses {
+  {static} PK id
+  user_id
+  address
+  is_default
+  notify
+  created_on
+  updated_on
+}
+
+entity enabled_modules {
+  {static} PK id
+  project_id
+  name
+}
+
+entity enumerations {
+  {static} PK id
+  name
+  position
+  is_default
+  type
+  active
+  project_id
+  parent_id
+  position_name
+}
+
+entity groups_users {
+  {static} PK group_id
+  user_id
+}
+
+entity holidays {
+  {static} PK id
+  start
+  end
+  user_id
+}
+
+entity import_items {
+  {static} PK id
+  import_id
+  position
+  obj_id
+  message
+  unique_id
+}
+
+entity imports {
+  {static} PK id
+  type
+  user_id
+  filename
+  settings
+  total_items
+  finished
+  created_at
+  updated_at
+}
+
+entity issue_categories {
+  {static} PK id
+  project_id
+  name
+  assigned_to_id
+}
+
+entity issue_relations {
+  {static} PK id
+  issue_from_id
+  issue_to_id
+  relation_type
+  delay
+}
+
+entity issue_statuses {
+  {static} PK id
+  name
+  description
+  is_closed
+  position
+  default_done_ratio
+}
+
+entity issues {
+  {static} PK id
+  tracker_id
+  project_id
+  subject
+  description
+  due_date
+  category_id
+  status_id
+  assigned_to_id
+  priority_id
+  fixed_version_id
+  author_id
+  lock_version
+  created_on
+  updated_on
+  start_date
+  done_ratio
+  estimated_hours
+  parent_id
+  root_id
+  lft
+  rgt
+  is_private
+  closed_on
+  sprint_id
+  position
+}
+
+entity journal_details {
+  {static} PK id
+  journal_id
+  property
+  prop_key
+  old_value
+  value
+}
+
+entity journals {
+  {static} PK id
+  journalized_id
+  journalized_type
+  user_id
+  notes
+  created_on
+  updated_on
+  updated_by_id
+  private_notes
+}
+
+entity mb_select_test {
+  {static} PK ID Projet
+  URL Dolibar
+  ID User
+  Adresse mail
+}
+
+entity member_roles {
+  {static} PK id
+  member_id
+  role_id
+  inherited_from
+}
+
+entity members {
+  {static} PK id
+  user_id
+  project_id
+  created_on
+  mail_notification
+}
+
+entity messages {
+  {static} PK id
+  board_id
+  parent_id
+  subject
+  content
+  author_id
+  replies_count
+  last_reply_id
+  created_on
+  updated_on
+  locked
+  sticky
+}
+
+entity news {
+  {static} PK id
+  project_id
+  title
+  summary
+  description
+  author_id
+  created_on
+  comments_count
+}
+
+entity pending_efforts {
+  {static} PK id
+  issue_id
+  date
+  effort
+}
+
+entity projects {
+  {static} PK id
+  name
+  description
+  homepage
+  is_public
+  parent_id
+  created_on
+  updated_on
+  identifier
+  status
+  lft
+  rgt
+  inherit_members
+  default_assignee_id
+  product_backlog_id
+  default_version_id
+  default_assigned_to_id
+  default_issue_query_id
+}
+
+entity projects_trackers {
+  {static} PK project_id
+  tracker_id
+}
+
+entity queries {
+  {static} PK id
+  project_id
+  name
+  filters
+  user_id
+  column_names
+  sort_criteria
+  group_by
+  type
+  visibility
+  options
+}
+
+entity queries_roles {
+  {static} PK query_id
+  role_id
+}
+
+entity repositories {
+  {static} PK id
+  project_id
+  url
+  login
+  password
+  root_url
+  type
+  path_encoding
+  log_encoding
+  extra_info
+  identifier
+  is_default
+  created_on
+}
+
+entity roles {
+  {static} PK id
+  name
+  position
+  assignable
+  builtin
+  permissions
+  issues_visibility
+  users_visibility
+  time_entries_visibility
+  all_roles_managed
+  settings
+  default_time_entry_activity_id
+}
+
+entity roles_managed_roles {
+  {static} PK role_id
+  managed_role_id
+}
+
+entity schema_migrations {
+  {static} PK version
+}
+
+entity settings {
+  {static} PK id
+  name
+  value
+  updated_on
+}
+
+entity sprint_efforts {
+  {static} PK id
+  sprint_id
+  user_id
+  date
+  effort
+}
+
+entity sprints {
+  {static} PK id
+  name
+  description
+  sprint_start_date
+  sprint_end_date
+  user_id
+  project_id
+  created_on
+  updated_on
+  is_product_backlog
+  status
+  shared
+}
+
+entity ticket_times {
+  {static} PK id
+  time_begin
+  time_end
+  issue_id
+}
+
+entity time_entries {
+  {static} PK id
+  project_id
+  author_id
+  user_id
+  issue_id
+  hours
+  comments
+  activity_id
+  spent_on
+  tyear
+  tmonth
+  tweek
+  created_on
+  updated_on
+}
+
+entity tokens {
+  {static} PK id
+  user_id
+  action
+  value
+  created_on
+  updated_on
+}
+
+entity trackers {
+  {static} PK id
+  name
+  description
+  position
+  is_in_roadmap
+  fields_bits
+  default_status_id
+}
+
+entity user_colors {
+  {static} PK id
+  color_code
+  user_id
+  text_color_code
+}
+
+entity user_filters {
+  {static} PK id
+  user_id
+  filter_name
+  filter_code
+}
+
+entity user_preferences {
+  {static} PK id
+  user_id
+  others
+  hide_mail
+  time_zone
+}
+
+entity users {
+  {static} PK id
+  login
+  hashed_password
+  firstname
+  lastname
+  admin
+  status
+  last_login_on
+  language
+  auth_source_id
+  created_on
+  updated_on
+  type
+  mail_notification
+  salt
+  must_change_passwd
+  passwd_changed_on
+  user_signature
+  twofa_scheme
+  twofa_totp_key
+  twofa_totp_last_used_at
+  twofa_required
+}
+
+entity versions {
+  {static} PK id
+  project_id
+  name
+  description
+  effective_date
+  created_on
+  updated_on
+  wiki_page_title
+  status
+  sharing
+}
+
+entity watchers {
+  {static} PK id
+  watchable_type
+  watchable_id
+  user_id
+}
+
+entity wiki_content_versions {
+  {static} PK id
+  wiki_content_id
+  page_id
+  author_id
+  data
+  compression
+  comments
+  updated_on
+  version
+}
+
+entity wiki_contents {
+  {static} PK id
+  page_id
+  author_id
+  text
+  comments
+  updated_on
+  version
+}
+
+entity wiki_pages {
+  {static} PK id
+  wiki_id
+  title
+  created_on
+  protected
+  parent_id
+}
+
+entity wiki_redirects {
+  {static} PK id
+  wiki_id
+  title
+  redirects_to
+  created_on
+  redirects_to_wiki_id
+}
+
+entity wikis {
+  {static} PK id
+  project_id
+  start_page
+  status
+}
+
+entity workflows {
+  {static} PK id
+  tracker_id
+  old_status_id
+  new_status_id
+  role_id
+  assignee
+  author
+  type
+  field_name
+  rule
+}
+
+attachments --|> users : "author_id"
+auth_sources --|> users : "account"
+boards --|> projects : "project_id"
+changes --|> changesets : "changeset_id"
+changeset_parents --|> changesets : "changeset_id"
+changesets --|> repositories : "repository_id"
+changesets_issues --|> changesets : "changeset_id"
+changesets_issues --|> issues : "issue_id"
+comments --|> users : "author_id"
+custom_field_enumerations --|> custom_fields : "custom_field_id"
+custom_fields_projects --|> custom_fields : "custom_field_id"
+custom_fields_projects --|> projects : "project_id"
+custom_fields_roles --|> custom_fields : "custom_field_id"
+custom_fields_roles --|> roles : "role_id"
+custom_fields_trackers --|> custom_fields : "custom_field_id"
+custom_fields_trackers --|> trackers : "tracker_id"
+custom_values --|> custom_fields : "custom_field_id"
+documents --|> projects : "project_id"
+drafts --|> users : "user_id"
+email_addresses --|> users : "user_id"
+enabled_modules --|> projects : "project_id"
+enumerations --|> projects : "project_id"
+groups_users --|> groups : "group_id"
+groups_users --|> users : "user_id"
+holidays --|> users : "user_id"
+import_items --|> imports : "import_id"
+imports --|> users : "user_id"
+issue_categories --|> projects : "project_id"
+issue_relations --|> issues : "issue_from_id"
+issue_relations --|> issues : "issue_to_id"
+issue_statuses --|> issues : "status_id"
+issues --|> trackers : "tracker_id"
+issues --|> projects : "project_id"
+issues --|> issue_statuses : "status_id"
+issues --|> users : "assigned_to_id"
+issues --|> users : "author_id"
+journal_details --|> journals : "journal_id"
+journals --|> users : "user_id"
+member_roles --|> members : "member_id"
+member_roles --|> roles : "role_id"
+members --|> users : "user_id"
+members --|> projects : "project_id"
+messages --|> boards : "board_id"
+messages --|> users : "author_id"
+news --|> projects : "project_id"
+news --|> users : "author_id"
+pending_efforts --|> issues : "issue_id"
+projects --|> users : "default_assignee_id"
+projects_trackers --|> projects : "project_id"
+projects_trackers --|> trackers : "tracker_id"
+queries --|> projects : "project_id"
+queries --|> users : "user_id"
+queries_roles --|> queries : "query_id"
+queries_roles --|> roles : "role_id"
+repositories --|> projects : "project_id"
+roles_managed_roles --|> roles : "role_id"
+roles_managed_roles --|> roles : "managed_role_id"
+sprint_efforts --|> sprints : "sprint_id"
+sprint_efforts --|> users : "user_id"
+sprints --|> projects : "project_id"
+sprints --|> users : "user_id"
+ticket_times --|> issues : "issue_id"
+time_entries --|> projects : "project_id"
+time_entries --|> users : "user_id"
+time_entries --|> issues : "issue_id"
+tokens --|> users : "user_id"
+trackers --|> issue_statuses : "default_status_id"
+user_colors --|> users : "user_id"
+user_filters --|> users : "user_id"
+user_preferences --|> users : "user_id"
+users --|> auth_sources : "auth_source_id"
+versions --|> projects : "project_id"
+watchers --|> users : "user_id"
+wiki_content_versions --|> wiki_contents : "wiki_content_id"
+wiki_content_versions --|> users : "author_id"
+wiki_contents --|> wiki_pages : "page_id"
+wiki_contents --|> users : "author_id"
+wiki_pages --|> wikis : "wiki_id"
+wiki_redirects --|> wikis : "wiki_id"
+wikis --|> projects : "project_id"
+workflows --|> trackers : "tracker_id"
+workflows --|> issue_statuses : "old_status_id"
+workflows --|> issue_statuses : "new_status_id"
+workflows --|> roles : "role_id"
+
+@enduml

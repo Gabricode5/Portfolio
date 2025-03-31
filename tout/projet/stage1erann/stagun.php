@@ -59,7 +59,7 @@
                             <li>Radio</li>
                             <li>Informatique</li>
                         </ul>
-                        <img src="tout\projet\stage1erann\img\schemasii.png" alt="Gendarmerie" class="resultat">Schéma du SII</p>
+                        <img src="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/sch%c3%a9ma_sii.png" alt="Gendarmerie" class="resultat">Schéma du SII</p>
                     </div>
                 </div>
 

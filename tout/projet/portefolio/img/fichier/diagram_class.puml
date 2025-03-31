@@ -1,0 +1,224 @@
+@startuml 
+interface Chunker{
+	{static} chunk(string text) string[]
+}
+
+class ChunkTokenOverLap implements Chunker{
+	{static} chunk(string text,int nbToken,int nbOverlap) string[]
+}
+
+class ChunkUnit implements Chunker{
+	{static} chunk(string text) string[]
+}
+
+class ChunkLineOverlap implements Chunker{
+	{static} chunk(string text) string[]
+}
+
+interface Entity{
+	+ updateDate string
+	+ createDate string
+	+ id int
+	+ fromJson(string json) Entity
+	+ getID() int
+	+ getJson() string
+	+ getText() string
+	+ getUpdateDate() string
+}
+note right: type de donnée
+
+class Demande implements Entity{
+	+ updateDate string
+	+ createDate string
+	+ id int
+	- tracker int
+	- project int
+	- status int
+	- description string
+	- priority int
+	- assigned int
+	+ __construct(string updateDate, string createDate, int id, int tracker, int project, int status, string description, int priority, int assigned)
+	+ fromJson(string json) Demande
+	+ getID() int
+	+ getJson() string
+	+ getText() string
+	+ getUpdateDate() string
+	- normalizeText(string text) string
+}
+
+interface IaService {
+	+ systemPromptTemplate string
+	+ __construct(string systemPromptTemplate)
+	+ getEmbedding(string question): float[]|bool
+	+ response(Reference[] references,string question) : Response
+	+ vectorize(Extract[] extraits) Extract[]
+}
+
+class AiServiceMistral implements IaService{
+	+ systemPromptTemplate string
+	- mistralKey string
+	+ __construct(string systemPromptTemplate, string apiKey)
+	+ getEmbedding(string question): float[]|bool
+	+ response(Reference[] references,string question) : Response
+	+ vectorize(Extract[] extraits) Extract[]
+	- getEmbeddings(Extract[] extracts): Extract[]
+}
+
+interface Source{
+	+ source string
+	+ entities SourceEntity[]
+	+ __construct(string source)
+	+ countAllEntities(string type): int
+	+ countDateAllEntities(string type, SyncDate lastSyncDate): int
+	+ getAllEntities(string type, SyncDate lastSyncDate): Entity[]
+	+ getChunker(string type): string
+	+ getDateLimitEntities(string type, SyncDate lastSyncDate, int offset, int limit): Entity[]
+	+ getEntity(string type, int id): bool|Entity
+	+ getIdLimitEntities(string type, int offset, int limit): int[]
+	+ getLimitEntities(string type, int offset, int limit): Entity[]
+	+ getTypes(): string[]
+	+ getExtractsForResponse(string type): bool
+	+ hasType(type): string
+}
+note left : base externe
+
+class MyPmb implements Source{
+	+ source string
+	+ entities SourceEntity[]
+	- db PDO
+	+ __construct(string source, SourceEntity[] entities)
+	+ countAllEntities(string type): int
+	+ countDateAllEntities(string type, SyncDate lastSyncDate): int
+	+ getAllEntities(string type, SyncDate lastSyncDate): Entity[]
+	+ getChunker(string type): string
+	+ getDateLimitEntities(string type, SyncDate lastSyncDate, int offset, int limit): Entity[]
+	+ getEntity(string type, int id): bool|Entity
+	+ getIdLimitEntities(string type, int offset, int limit): int[]
+	+ getLimitEntities(string type, int offset, int limit): Entity[]
+	+ getTypes(): string[]
+	+ getExtractsForResponse(string type): bool
+	+ hasType(type): string
+}
+
+class Config{
+	- data []
+	+ __construct(string path)
+	+ getDbParam(): []
+	+ getIaService(): IaService|bool
+	+ getLastSyncDates(): SyncDate[]
+	+ getSources(): Source[]
+	+ setLastSyncDates(SyncDate[] syncDates): bool
+}
+note bottom : lire le fichier de config en json
+
+class Extract{
+	- updateDate string
+	- source string
+	- type string
+	- idEntity int
+	- rank int
+	- extract string
+	- embedding float[]
+	+ __construct(string updateDate, string source, string type, int idEntity, int rank, string extract, float[]embedding)
+	+ getUpdateDate(): string
+	+ getSource(): string
+	+ getType(): string
+	+ getIdEntity(): int
+	+ getRank(): int
+	+ getExtract(): string
+	+ getEmbedding(): float[]
+	+ setEmbedding(float[] embedding): void
+}
+
+class Reference{
+	- source string
+	- type string
+	- idEntity int
+	- rankExtract int
+	+ __construct(string source, string type, int idEntity, int rankExtract)
+	+ getText():string
+	- getEntityText():string|bool
+	- getExtractText():string|bool
+}
+
+class Response{
+	- answer string
+	- references Reference[]
+	+ __construct(string answer, Reference[] references)
+	+ getAnswer(): string
+}
+
+class SourceEntity{
+	- source string
+	- type string
+	- properties string[]
+	- links string[]
+	- chunker string
+	- extractsForResponse bool
+	- chunkParameters []
+	+ __construct(string source, string type, string baseType, string[] properties, string[] links, string chunker, bool extractsForResponse, [] chunkParameters)
+	+ getBaseType(): string
+	+ getChunker(): string
+	+ getExtractsForResponse(): bool
+	+ getProperties(): string[]
+	+ getType(): string
+}
+note left: description type de donnée
+
+class SyncDate{
+	- source string
+	- type string
+	- lastSyncDate string
+	+ __construct(string source, string type, string lastSyncDate)
+	+ getDate(): string
+	+ getSource(): string
+	+ getType(): string
+}
+
+class Store{
+	__Constantes__
+	+ {static} {final} LIMIT_SOURCE = 50
+	+ {static} {final} LIMIT_INTELLIGATOR = 50
+	+ {static} {final} LIMIT_DELETE = 50
+	__Variables__
+	- {static} instance Store
+	- iaService IaService
+	- db PDO
+	__
+	- __construct(string configPath)
+	+ getInstance(string configPath)
+	+ getStoreEntity(string source, string type, int id): Entity|bool
+	+ getStoreExtractText(string source, string type, int idEntity, int rank): string|bool
+	+ shouldGetExtract(string source, string type): bool
+	__Synchronisation__
+	+ chunkAll(): bool
+	+ syncAll(): bool
+	+ syncDateAll(): bool
+	+ syncDate(string source, string type): bool
+	+ sync(string source, string type): bool
+	- chunk(string source, string type, Entity[] entities): bool
+	- deleteEntities(Entity[] entities, string source, string type)
+	- deleteLimitEntities(Entity[] entities, string source, string type): bool
+	- insertExtracts(Extract[] extracts): bool
+	- insertLimitExtracts(Extract[] extracts): bool
+	- replaceEntities(Entity[] entities, string source, string type): bool
+	- replaceLimitEntities(Entity[] entities, string source, string type): bool
+	- synchDelete(string source, string type): bool
+	__Recherche__
+	+ search(string question): string
+	- calculeCosim(string requete, array extractsEntree): array
+	- cosineSimilarity(array vectorA, array vectorB): float
+	- creerExtraits(): array
+	- getExtraits(): array
+}
+note top : gere la base de données
+
+SourceEntity o-- Source : privided by
+Store *-- SyncDate : synchronised at
+Store *-- Config : has
+Store *-- IaService : uses
+Store --> Response : spawn
+Chunker *-- Entity
+Chunker *-- Extract
+Response *-- Reference : consist of
+@enduml

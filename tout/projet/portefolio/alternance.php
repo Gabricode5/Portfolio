@@ -97,6 +97,7 @@
             </li>
             <li><strong>Développement Logiciel :</strong>
                 <ul>
+                <iframe src="tout\projet\portefolio\img\diagramclass.png" width="600" height="400" style="border: none;"></iframe>
                     <li>Back-End : il a été programmé en PHP et JSON.</li>
                     <li>Front-end : il a été programmé en PHP et laravel</li>
                 </ul>
