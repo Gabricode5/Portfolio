@@ -78,7 +78,7 @@
         <p>L'objectif principal de ce projet est de créer un outil d'aide au diagnostic et de recherche d'information, destiné à soutenir l'assistance technique et à faciliter l'accès aux connaissances pour tous les collaborateurs au sein de la structure.</p><br>
         
         <p><strong>Contexte :</strong></p>
-        <p>L'objectif principal de ce projet est de développer une application web intégrant l'intelligence artificielle (IA) pour exploiter les informations de la bases de connaissances MyPMB, l'outil de gestion des tickets de l'entreprise PMB Services. En centralisant et en analysant les informations stockées, telles que les résolutions de problèmes et les données clients, cette application vise à fournir un outil d'aide au diagnostic et de recherche d'information. Cela permettra d'améliorer l'efficacité de l'assistance technique et de faciliter l'accès aux connaissances pour tous les collaborateurs, contribuant ainsi à une meilleure prise de décision et à une résolution plus rapide des incidents.</p><br>
+        <p>Actuellement, les informations sont stockées de manière désorganisée dans la base de données MyPMB, l'outil de gestion des tickets utilisé par l'entreprise PMB Services. Cette situation entraîne des recherches lentes et peu fluides, rendant difficile l'accès rapide et efficace aux données nécessaires.</p><br>
         
         <p><strong>Fonctionnalités Clés :</strong></p>
         <ul>
