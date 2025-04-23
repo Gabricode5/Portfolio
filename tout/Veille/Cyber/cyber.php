@@ -14,7 +14,7 @@
 
 <body class="light-theme">
     <header>
-        <div class="logo"><a href="../../index.php">G</a></div>
+        <div class="logo"><a href="../../../index.php">G</a></div>
         <nav class="main-nav">
             <a href="../../index.php#projets-a">Projets</a>
             <a href="../../index.php#about-a">Compétences</a>

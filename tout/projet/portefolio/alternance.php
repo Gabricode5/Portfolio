@@ -71,9 +71,8 @@
                 <div class="project-date">2ème année BTS SIO</div>
             </div>
             <div class="project-content">
-                <h2>SAV</h2>
                 <div class="project-section">
-        <h2 id="1.1">Développement d'une Application Web Intégrant l'IA pour l'Exploitation des Bases de Connaissances Internes</h2>
+        <h2 id="1.1">Développement d'une Application Web Intégrant l'IA pour l'Exploitation des Bases de Connaissances Internes</h2><br>
         <p><strong>Objectif :</strong></p>
         <p>L'objectif principal de ce projet est de créer un outil d'aide au diagnostic et de recherche d'information, destiné à soutenir l'assistance technique et à faciliter l'accès aux connaissances pour tous les collaborateurs au sein de la structure.</p><br>
         
@@ -103,8 +102,8 @@
             <li><strong>Développement Logiciel :</strong>
                 <ul>
                     <li>Back-End : il a été programmé en PHP et JSON.</li>
-                    <li>Front-end : il a été programmé en PHP et laravel</li>
-                </ul>
+                    <li>Front-end : il est en cours de programmation, en PHP et laravel</li>
+                </ul> 
             </li>
         </ul><br>
         
@@ -129,7 +128,7 @@
         <h3>Réalisations</h3>
         <div class="skills-cards">
             <div class="skill-card">
-                <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/cahier%20des%20charges%20fonctionnel.pdf">
+                <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/cahier%20des%20charges%20fonctionnel.pdf"><br>
                     <strong>Cahier des charges fonctionnel</strong>
                 </a>
             </div>
