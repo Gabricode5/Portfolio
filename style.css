@@ -669,3 +669,75 @@ section {
   justify-content: center;
   align-items: center;
 }
+
+.certifications-section {
+  margin-top: 3rem;
+}
+.dark-theme .certifications-section {
+  margin-top: 3rem;
+}
+
+.certifications-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.dark-theme .certifications-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.certification-card {
+  background-color: var(--light-card);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+.dark-theme .certification-card {
+  background-color: var(--dark-card);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.certification-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+.dark-theme .certification-card h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: var(--dark-text);
+}
+
+.certification-card p {
+  margin: 0.5rem 0;
+  color: var(--text-color);
+}
+.dark-theme .certification-card p {
+  margin: 0.5rem 0;
+  color: var(--dark-text);
+}
+
+.certification-card a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: bold;
+}
+.dark-theme .certification-card a {
+  color: var(--dark-accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.certification-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.dark-theme .certification-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
