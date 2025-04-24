@@ -37,38 +37,61 @@
                     <p>La Maison des Ligues de Lorraine (M2L) a pour mission de fournir des espaces et des services aux différentes
                     ligues sportives régionales et à d'autres structures hébergées. La M2L est une structure financée par le Conseil
                     Régional de Lorraine dont l'administration est déléguée au CROSL.</p><br>
-                    
-                    <p>Équipe projet :</p>
+                </div><br>
+
+                <div class="project-section">
+                    <h2>Équipe projet :</h2>
+                        <ul>
+                            <li>Thaisa Rousseau</li>
+                            <li>Nicolas Vilain-Van Compernolle</li>
+                            <li>Gabriel Guery</li>
+                        </ul>
+                </div><br>
+
+                <div class="project-section">
+                    <h2>Outils utilisés :</h2>
                     <ul>
-                        <li>Thaisa Rousseau</li>
-                        <li>Nicolas Vilain-Van Compernolle</li>
-                        <li>Gabriel Guery</li>
+                        <li><strong>Google :</strong> Pour effectuer des recherches sur les ordinateurs adaptés au devis matériel.</li>
+                        <li><strong>Google Drive :</strong> Pour le stockage et le partage de documents.</li>
+                        <li><strong>Google Docs :</strong> Pour la rédaction de documents collaboratifs.</li>
                     </ul>
-                </div>
+                </div><br>
 
                 <div class="subsection">
-                    <h3>Réalisations</h3>
+                    <h2>Réalisations :</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
-                            <a class="resultat" href="https://docs.google.com/document/d/1SuHqzFXisUGfFR9UzPLuW7abqsRTJP6flEBFWFBYnoc/edit">
+                            <a class="resultat" href="https://docs.google.com/document/d/1gRn0DwwoTRtgSut9531JmwVI9qwX-Dt1/edit">
                                 <strong>Devis matériel</strong>
                             </a>
                         </div>
                         <div class="skill-card">
-                            <a class="resultat" href="https://docs.google.com/document/d/1RGn-GnkzhIpCnajE-8SNTanU3dScppR6lKnweTAIcN0/edit">
+                            <a class="resultat" href="https://docs.google.com/document/d/1NA7lz-r_LTmpKD5G43cNLgj3uClhFH_a/edit">
                                 <strong>Feuille de route</strong>
                             </a>
                         </div>
                         <div class="skill-card">
-                            <a class="resultat" href="https://docs.google.com/document/d/1IT4qIH0Cj5rSn7dvIH48nbjo0axBoCMQQ2iV0DNJ29I/edit">
+                            <a class="resultat" href="https://docs.google.com/document/d/17E98uR0ReY2JtATKQoStwSDeZ49-FHsk/edit">
                                 <strong>Rendu final</strong>
                             </a>
                         </div>
                     </div>
-                </div>
+                </div><br>
 
                 <div class="project-section">
-                    <h2>Compétences validées</h2>
+                    <h2>Ressenti Personnel :</h2>
+                    <p>Ce projet a été une expérience très enrichissante, tant sur le plan technique que personnel. Travailler sur l'informatisation de la Maison des Ligues de Lorraine m'a permis de mieux comprendre les besoins d'une organisation et de proposer des solutions adaptées.</p>
+                    <p><strong>Ce que cela m'a apporté :</strong></p>
+                    <ul>
+                        <li>Une meilleure compréhension des enjeux liés à la gestion des ressources numériques dans une organisation.</li>
+                        <li>Le renforcement de mes compétences en gestion de projet, notamment dans la planification, la coordination des tâches au sein de l'équipe.</li>
+                        <li>Une prise de conscience de l'importance de la documentation et des référentiels pour garantir la pérennité des solutions mises en place.</li>
+                    </ul>
+                    <p>En résumé, ce projet m'a permis de développer mes compétences techniques et organisationnelles, tout en renforçant ma capacité à travailler en équipe et à répondre aux attentes d'une organisation.</p>
+                </div><br>
+
+                <div class="project-section">
+                    <h2>Compétences validées :</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
                             <a href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit">
@@ -95,39 +118,70 @@
             <div class="project-content">
                 <div class="project-section">
                     <h2>Contexte & Objectifs</h2>
-                    <p>Plateforme web de mise en relation d'artistes et d'acheteurs/collectionneurs d'art, permettant de promouvoir des œuvres associées à des causes à défendre.</p><br>
-                    
-                    <p>Équipe projet :</p>
-                    <ul>
-                        <li>Camille Choplain</li>
-                        <li>Clement Riviere</li>
-                        <li>Gabriel Guery</li>
-                    </ul>               
-                </div>
+                    <p>Plateforme web de mise en relation d'artistes et d'acheteurs/collectionneurs d'art, permettant de promouvoir des œuvres associées à des causes à défendre.</p>
+                </div><br>
+
+                <div class="project-section">
+                    <h2>Équipe projet :</h2>
+                        <ul>
+                            <li>Camille Choplain</li>
+                            <li>Clement Riviere</li>
+                            <li>Gabriel Guery</li>
+                        </ul>
+                </div><br>
+
+                <div class="project-section">
+                    <h2>Outils utilisés :</h2>
+                        <ul>
+                            <li><strong>Visual Studio Code :</strong> Utilisé comme IDE pour le développement.</li>
+                            <li><strong>HTML et CSS :</strong> Pour la partie graphique et la mise en page du site.</li>
+                            <li><strong>PHP :</strong> Pour le développement côté serveur et la gestion des fonctionnalités dynamiques.</li>
+                            <li><strong>PgAdmin :</strong> Pour gérer les utilisateurs et les événements dans la base de données PostgreSQL.</li>
+                            <li><strong>Figma :</strong> Utilisé pour la conception et la réalisation de la maquette du site.</li>
+                            <li><strong>GitLab :</strong> Utilisé pour la gestion des tâches, le suivi des versions et la collaboration entre les membres de l'équipe.</li>
+                        </ul>
+                </div><br>
 
                 <div class="subsection">
-                    <h3>Réalisations</h3>
+                    <h2>Réalisations :</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
-                            <a class="resultat" href="https://www.figma.com/design/HPpjCvubqfj74PJLE2wWSC/site-ASPIN">
+                            <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/accueil.png">
                                 <strong>Maquette Figma</strong>
                             </a>
                         </div>
                         <div class="skill-card">
-                            <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/">
-                                <strong>Site web</strong>
+                            <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/charte_graphique.png">
+                                <strong>Charte graphique</strong>
                             </a>
                         </div>
                         <div class="skill-card">
-                            <a class="resultat" href="https://gitlab.bts-malraux72.net/gabriel.guery/ap-slam-aspin">
-                                <strong>Repository GitLab</strong>
+                            <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/src/">
+                                <strong>Site web</strong>
                             </a>
                         </div>
+                        <!--<div class="skill-card">
+                            <a class="resultat" href="https://gitlab.bts-malraux72.net/sts2/ap-slam/projets-web/projets-web-gabriel">
+                                <strong>Repository GitLab</strong>
+                            </a>
+                        </div>-->
                     </div>
-                </div>
+                </div><br>
 
                 <div class="project-section">
-                    <h2>Compétences validées</h2>
+                    <h2>Ressenti Personnel :</h2>
+                    <p>Ce projet a été une expérience enrichissante à plusieurs niveaux. Travailler sur "Toiles Solidaires" m'a permis de développer mes compétences techniques tout en collaborant avec une équipe dynamique et motivée, tout en prenant en charge la gestion du projet et la coordination de l'équipe.</p>
+                    <p><strong>Ce que cela m'a apporté :</strong></p>
+                    <ul>
+                        <li>Le renforcement de mes compétences en développement web, notamment en PHP et en gestion de bases de données avec PostgreSQL.</li>
+                        <li>Une expérience concrète de travail en équipe, avec une répartition claire des tâches et une communication efficace.</li>
+                        <li>Une prise de conscience de l'importance de l'ergonomie et du design dans la création d'une interface utilisateur intuitive.</li>
+                    </ul>
+                    <p>En résumé, ce projet m'a permis de grandir en tant que développeur et de mieux comprendre les attentes des utilisateurs finaux, tout en renforçant ma capacité à travailler en équipe sur des projets concrets.</p>
+                </div><br>
+
+                <div class="project-section">
+                    <h2>Compétences validées :</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
                         <a href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit">
