@@ -36,9 +36,9 @@
                 <div class="project-section">
                     <h2>Présentation</h2>
                     <div class="subsection">
-                        <h3>L'entreprise</h3>
+                        <h3>L'entreprise :</h3>
                         <p>Stage effectué au sein du Groupement de la Gendarmerie Départementale de la Sarthe, dans la Section Opérationnelle de Lutte Contre les Cybermenaces (SOLC).</p>
-                        <p>Missions principales de la gendarmerie :</p>
+                        <p><strong>Missions principales de la gendarmerie :</strong></p>
                         <ul>
                             <li>Maintien de l'ordre public</li>
                             <li>Sécurité routière</li>
@@ -46,28 +46,33 @@
                             <li>Surveillance et protection des zones rurales</li>
                             <li>Opérations de secours et d'assistance</li>
                         </ul>
-                    </div>
+                    </div><br>
 
                     <div class="subsection">
-                        <h3>Le service</h3>
+                        <h3>Le service :</h3>
                         <p>Intégration à la SOLC au sein de l'équipe SIC (Systèmes d'Information et de Communication), composée de 8 personnes.</p>
-                        <p>Les techniciens assurent la maintenance des systèmes de :</p>
+                        <p>Les techniciens assurent la <strong>maintenance des systèmes de :</strong></p>
                         <ul>
                             <li>Communication</li>
                             <li>Réseau</li>
                             <li>Téléphonie</li>
                             <li>Radio</li>
                             <li>Informatique</li>
-                        </ul>
-                        <img src="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/sch%c3%a9ma_sii.png" alt="Gendarmerie" class="resultat">Schéma du SII</p>
+                        </ul><br>
+                        <!--<img src="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schemasii.png" alt="Gendarmerie" class="resultat">Schéma du SII</p>-->
+                        <div class="skill-card">
+                            <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schemasii.png">
+                                <strong>Schéma du SII</strong>
+                            </a>
+                        </div>
                     </div>
-                </div>
+                </div><br>
 
                 <!-- Section Mission -->
                 <div class="project-section">
                     <h2>Mission</h2>
                     <div class="subsection">
-                        <h3>Contexte & Objectif</h3>
+                        <h3>Contexte & Objectif :</h3>
                         <p>Création d'une application web avec base de données pour la gestion des cartes SIM du groupement (plus de 670 cartes), en remplacement d'un fichier Excel existant.</p>
                         <p>Problématiques initiales :</p>
                         <ul>
@@ -76,9 +81,22 @@
                             <li>Absence d'accès concurrent au fichier</li>
                         </ul>
                     </div>
+                </div><br>
 
+                <div class="project-section">
+                    <h2>Outils utilisés :</h2>
+                    <ul>
+                        <li><strong>Excel :</strong> Utilisé pour stocker les informations sur les cartes SIM avant la création de l'application web.</li>
+                        <li><strong>Draw.io :</strong> Utilisé pour la conception des schémas de base de données.</li>
+                        <li><strong>Figma :</strong> Utilisé pour la conception et la réalisation du schéma de l'application web.</li>
+                        <li><strong>MySQL :</strong> Utilisé pour la gestion de la base de données des cartes SIM.</li>
+                        <li><strong>SQL :</strong> Utilisé pour écrire les requêtes permettant de manipuler et interroger les données dans la base.</li>
+                    </ul>
+                </div><br>
+                
+                <div class="project-section">
                     <div class="subsection">
-                        <h3>Réalisations</h3>
+                        <h3>Réalisations :</h3>
                         <div class="skills-cards">
                             <div class="skill-card">
                                 <a class="resultat" href="https://drive.google.com/file/d/1zQu4xGPbSKwSJJgLMYT6faqPpZdiDB49/view">
@@ -86,27 +104,35 @@
                                 </a>
                             </div>
                             <div class="skill-card">
-                                <a class="resultat" href="https://app.diagrams.net/#G1EnU8gp7HHksnpzKOUTH7iv-5CZJtiGGm">
+                                <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schema_bdd.png">
                                     <strong>Schéma base de données</strong>
                                 </a>
                             </div>
                             <div class="skill-card">
-                                <a class="resultat" href="https://www.figma.com/design/FEpGxyRIdFHq1TsUi1zaQQ/Maquette-Gendarmerie">
+                                <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/maquette_figma.pdf">
                                     <strong>Maquette Figma</strong>
-                                </a>
-                            </div>
-                            <div class="skill-card">
-                                <a class="resultat" href="img/NEOvide.sql">
-                                    <strong>Base de données</strong>
                                 </a>
                             </div>
                         </div>
                     </div>
-                </div>
+                </div><br>
+
+                <div class="project-section">
+                    <h2>Ressenti Personnel :</h2>
+                    <p>Ce stage a été une expérience très enrichissante. Travailler au sein de la Gendarmerie Nationale m'a permis de découvrir un environnement professionnel structuré et de mieux comprendre les attentes d'une organisation publique.</p>
+                    <p><strong>Ce que cela m'a apporté :</strong></p>
+                    <ul>
+                        <li>Une meilleure compréhension de la gestion des données et des outils nécessaires pour répondre aux besoins spécifiques des utilisateurs.</li>
+                        <li>Le développement de mes compétences en création de bases de données.</li>
+                        <li>Une expérience concrète de travail en autonomie.</li>
+                        <li>Une prise de conscience de l'importance de la sécurité des données dans un contexte sensible.</li>
+                    </ul>
+                    <p>En résumé, ce stage m'a permis de renforcer mes compétences techniques et de mieux appréhender les enjeux d'un projet dans un cadre professionnel exigeant.</p>
+                </div><br>
 
                 <!-- Section Compétences -->
                 <div class="project-section">
-                    <h2>Compétences validées</h2>
+                    <h2>Compétences validées :</h2>
                     <div class="skills-cards">
                         <div class="skill-card">
                             <a href="https://docs.google.com/document/d/13ugIv0F8mu3yBNxSSeg6PUOCi1nxMDK5ZvJM_kumiB0/edit">
