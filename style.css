@@ -630,6 +630,10 @@ section {
   transition: var(--transition);
   flex: 1 1 calc(33.333% - 1rem);
   text-align: center;
+  display: flex; /* Ajouté pour activer Flexbox */
+  justify-content: center; /* Centre horizontalement */
+  align-items: center; /* Centre verticalement */
+  flex-direction: column; /* Aligne le contenu verticalement */
 }
 
 .skill-card a {
