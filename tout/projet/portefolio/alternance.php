@@ -177,21 +177,7 @@
                             <li><strong>Fat-Free Framework :</strong> Utilisé comme framework léger pour structurer le développement de l'application web.</li>
                             <li><strong>HTML et CSS :</strong> Utilisés pour la structure et le style de l'interface utilisateur de l'application.</li>
                         </ul>
-                    </div><br>
-                    
-                    <div class="project-section">
-                        <h2>Ressenti Personnel</h2>
-                        <p>Participer au développement de cette application web intégrant l'IA a été une opportunité unique pour approfondir mes compétences techniques et découvrir de nouvelles approches en programmation.</p>
-                        <p><strong>Ce que cela m'a apporté :</strong></p>
-                        <ul>
-                            <li>Une meilleure compréhension des enjeux liés à l'intégration de l'IA dans une application web.</li>
-                            <li>Le perfectionnement de mes compétences en programmation, notamment avec PHP, JSON, et le framework Fat-Free.</li>
-                            <li>Une expérience concrète dans la conception et la gestion de bases de données relationnelles avec MariaDB.</li>
-                            <li>Une prise de conscience de l'importance de la collaboration et de la gestion des tâches grâce à des outils comme Beesbusy.</li>
-                            <li>Une meilleure maîtrise des outils de conception, comme Figma, pour créer des interfaces utilisateur intuitives.</li>
-                        </ul>
-                        <p>En résumé, ce projet m'a permis de relever des défis techniques stimulants et de renforcer mes compétences organisationnelles, tout en m'adaptant aux exigences d'un environnement de développement.</p>
-                    </div><br>
+                    </div><br>                    
 
                     <div class="subsection">
                         <h3>Réalisations :</h3>
@@ -217,6 +203,20 @@
                                 </a> 
                             </div>
                         </div>
+                    </div><br>
+
+                    <div class="project-section">
+                        <h2>Ressenti Personnel</h2>
+                        <p>Participer au développement de cette application web intégrant l'IA a été une opportunité unique pour approfondir mes compétences techniques et découvrir de nouvelles approches en programmation.</p>
+                        <p><strong>Ce que cela m'a apporté :</strong></p>
+                        <ul>
+                            <li>Une meilleure compréhension des enjeux liés à l'intégration de l'IA dans une application web.</li>
+                            <li>Le perfectionnement de mes compétences en programmation, notamment avec PHP, JSON, et le framework Fat-Free.</li>
+                            <li>Une expérience concrète dans la conception et la gestion de bases de données relationnelles avec MariaDB.</li>
+                            <li>Une prise de conscience de l'importance de la collaboration et de la gestion des tâches grâce à des outils comme Beesbusy.</li>
+                            <li>Une meilleure maîtrise des outils de conception, comme Figma, pour créer des interfaces utilisateur intuitives.</li>
+                        </ul>
+                        <p>En résumé, ce projet m'a permis de relever des défis techniques stimulants et de renforcer mes compétences organisationnelles, tout en m'adaptant aux exigences d'un environnement de développement.</p>
                     </div><br>
 
                     <div class="project-section">

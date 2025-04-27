@@ -15,11 +15,11 @@
 <body class="light-theme">
     <header>
         <div class="logo"><a href="../../../index.php">G</a></div>
-        <nav class="main-nav">
+        <!--<nav class="main-nav">
             <a href="../../index.php#projets-a">Projets</a>
             <a href="../../index.php#about-a">Compétences</a>
             <a href="../../index.php#Veille-a">Veilles</a>
-        </nav>
+        </nav>-->
         <?php include '../../../inc/barre.php'; ?>
     </header>
 
@@ -27,17 +27,16 @@
         <section class="hero-section">
             <div class="hero-content">
                 <h1 class="visually-hidden">Veille Technologique - Cybersécurité</h1>
-                <h2 class="hero-title">Veille<br>Cybersécurité</h2>
+                <h2 class="hero-title">Cybersécurité dans le domaine<br>banquaire</h2>
                 <div class="social-links">
                     <a href="https://www.pearltrees.com/gabrielguery/veille-cyber/id76515565" target="_blank">Pearltrees</a>
-                    <a href="../../index.php#Veille-a">Autres Veilles</a>
-                    <a href="../../index.php">Accueil</a>
+                    <a href="../SLAM/slam.php">AGI</a>
+                    <a href="../../../index.php">Accueil</a>
                 </div>
             </div>
             <div class="hero-description">
-                <p>Cette veille technologique est dédiée aux <strong>principaux risques des fraudes bancaires</strong>, un domaine en constante évolution où les techniques d'attaque se perfectionnent continuellement.</p>
-                <p>À travers cette veille, je surveille les dernières tendances en matière de phishing, skimming, malwares bancaires et autres techniques utilisées par les cybercriminels pour compromettre les systèmes financiers.</p>
-                <p>Mon objectif est de développer une expertise dans la détection et la prévention de ces menaces, alignée avec mon projet professionnel en cybersécurité.</p>
+                <p>Cette veille technologique explore les <strong>risques des fraudes bancaires</strong>, un domaine en constante évolution. Elle aborde des menaces comme le phishing, le skimming et les malwares bancaires.</p>
+                <p>Mon objectif est de m'informer sur les méthodes de détection et de prévention de ces menaces, en lien avec mon intérêt pour la cybersécurité.</p>
             </div>
         </section>
 
@@ -48,24 +47,21 @@
                     <h3>Outils de veille</h3>
                     <ul>
                         <li>Pearltrees (organisation)</li>
-                        <li>Google Alerts (notifications)</li>
+                        <!--<li>Google Alerts (notifications)</li>-->
                         <li>Feedly (agrégateur RSS)</li>
+                        <li>Perplexity (recherche approfondie sur le web)</li>
                     </ul>
                 </div>
                 <div class="skills-category">
                     <h3>Sources d'information</h3>
                     <ul>
-                        <li>ANSSI</li>
-                        <li>CNIL</li>
-                        <li>Forum cybersécurité</li>
+                        <li>Pages et forums remontés par Perplexity notament ANSSI, CNIL et Forum cybersécurité</li>
                     </ul>
                 </div>
                 <div class="skills-category">
                     <h3>Fréquence d'analyse</h3>
                     <ul>
-                        <li>Suivi hebdomadaire</li>
-                        <li>Synthèse mensuelle</li>
-                        <li>Mise à jour trimestrielle</li>
+                        <li>Suivi hebdomadaire (chaque week-end)</li>
                     </ul>
                 </div>
             </div>
@@ -74,7 +70,8 @@
             </div>
         </section>
 
-        <section id="articles-a" class="projects-section">
+
+        <!--<section id="articles-a" class="projects-section">
             <h2 class="section-title">Articles clés</h2>
             <div class="card-container">
                 <a class="project-card" href="#">
@@ -120,7 +117,7 @@
                     </a>
                 </div>
             </div>
-        </section>
+        </section>-->
     </main>
 
     <footer>

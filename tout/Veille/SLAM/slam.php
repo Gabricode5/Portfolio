@@ -15,11 +15,11 @@
 <body class="light-theme">
     <header>
         <div class="logo"><a href="../../../index.php">G</a></div>
-        <nav class="main-nav">
+        <!--<nav class="main-nav">
             <a href="../../index.php#projets-a">Projets</a>
             <a href="../../index.php#about-a">Compétences</a>
             <a href="../../index.php#Veille-a">Veilles</a>
-        </nav>
+        </nav>-->
         <?php include '../../../inc/barre.php'; ?>
     </header>
 
@@ -27,17 +27,17 @@
         <section class="hero-section">
             <div class="hero-content">
                 <h1 class="visually-hidden">Veille Technologique - SLAM</h1>
-                <h2 class="hero-title">Veille<br>SLAM</h2>
+                <h2 class="hero-title">Intelligences Artificielle Générale<br>AGI</h2>
                 <div class="social-links">
                     <a href="https://www.pearltrees.com/gabrielguery/artificial-general-inteligence/id87790323" target="_blank">Pearltrees</a>
-                    <a href="../../index.php#Veille-a">Autres Veilles</a>
-                    <a href="../../index.php">Accueil</a>
+                    <a href="../veille3/info_quantique.php">Informatique quantique</a>
+                    <a href="../../../index.php">Accueil</a>
                 </div>
             </div>
             <div class="hero-description">
-                <p>Cette veille technologique est dédiée aux <strong>Intelligences Artificielles Générales (AGI)</strong>, un domaine fascinant et en pleine évolution.</p>
-                <p>À travers cette veille, je surveille les avancées technologiques, les défis éthiques et les implications sociétales des AGI.</p>
-                <p>Mon objectif est de comprendre comment ces technologies pourraient transformer notre monde et d'acquérir une expertise dans ce domaine alignée avec mon projet professionnel.</p>
+                <p>Cette veille technologique est dédiée aux <strong>Intelligences Artificielles Générales (AGI)</strong>, un domaine en pleine évolution.</p>
+                <p>Elle surveille les avancées technologiques, les défis éthiques et les impacts sociétaux des AGI.</p>
+                <p>Mon objectif est de comprendre leur potentiel et leur influence sur le futur.</p>
             </div>
         </section>
 
@@ -48,24 +48,21 @@
                     <h3>Outils de veille</h3>
                     <ul>
                         <li>Pearltrees (organisation)</li>
-                        <li>Google Alerts (notifications)</li>
+                        <!--<li>Google Alerts (notifications)</li>-->
                         <li>Feedly (agrégateur RSS)</li>
+                        <li>Perplexity (recherche approfondie sur le web)</li>
                     </ul>
                 </div>
                 <div class="skills-category">
                     <h3>Sources d'information</h3>
                     <ul>
-                        <li>Articles scientifiques</li>
-                        <li>Conférences IA</li>
-                        <li>Blogs spécialisés</li>
+                        <li>Pages et forums remontés par Perplexity, notamment des articles scientifiques et des blogs spécialisés dans l'intelligence artificielle</li>
                     </ul>
                 </div>
                 <div class="skills-category">
                     <h3>Fréquence d'analyse</h3>
                     <ul>
-                        <li>Suivi hebdomadaire</li>
-                        <li>Synthèse mensuelle</li>
-                        <li>Mise à jour trimestrielle</li>
+                        <li>Suivi hebdomadaire (chaque week-end)</li>
                     </ul>
                 </div>
             </div>
@@ -74,7 +71,7 @@
             </div>
         </section>
 
-        <section id="articles-a" class="projects-section">
+        <!--<section id="articles-a" class="projects-section">
             <h2 class="section-title">Articles clés</h2>
             <div class="card-container">
                 <a class="project-card" href="#">
@@ -120,7 +117,7 @@
                     </a>
                 </div>
             </div>
-        </section>
+        </section>-->
     </main>
 
     <footer>

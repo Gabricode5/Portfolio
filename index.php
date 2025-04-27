@@ -136,13 +136,19 @@
             <div class="card-container">
                 <a class="veille-card" href="tout\Veille\Cyber\cyber.php">
                     <div class="card-inner">
-                        <h3>Veille cyber</h3>
+                        <h3>Cybersécurité dans le domaine banquaire</h3>
                         <div class="card-hover">Découvrir</div>
                     </div>
                 </a>
                 <a class="veille-card" href="tout\Veille\SLAM\slam.php">
                     <div class="card-inner">
-                        <h3>Veille SLAM</h3>
+                        <h3>AGI</h3>
+                        <div class="card-hover">Découvrir</div>
+                    </div>
+                </a>
+                <a class="veille-card" href="tout\Veille\veille3\info_quantique.php">
+                    <div class="card-inner">
+                        <h3>Informatique Quantique</h3>
                         <div class="card-hover">Découvrir</div>
                     </div>
                 </a>
