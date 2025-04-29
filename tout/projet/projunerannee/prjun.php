@@ -156,6 +156,11 @@
                             </a>
                         </div>
                         <div class="skill-card">
+                            <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/plantUmL/schema_bdd.png">
+                                <strong>Schéma base de données</strong>
+                            </a>
+                        </div>
+                        <div class="skill-card">
                             <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/src/">
                                 <strong>Site web</strong>
                             </a>
