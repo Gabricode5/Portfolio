@@ -36,9 +36,9 @@
                 </div>
             </div>
             <div class="hero-description">
-            <p>Actuellement en fin de BTS SIO spécialité SLAM, je me forme aux métiers du développement et de la conception d’applications.</p>
-            <p>Passionné par l’intelligence artificielle et la cybersécurité, je poursuis mon parcours en intégrant le Bachelor Développeur en Intelligence Artificielle à l’ECE Rennes (B3) dès la rentrée prochaine.</p>
-            <p>Déterminé à évoluer dans des environnements techniques exigeants, je souhaite contribuer à des projets innovants et porteurs de sens en alliant technologie et impact.</p>
+            <p>Actuellement en fin de BTS SIO (SLAM), je me spécialise en développement et conception d’applications.</p>
+            <p>Passionné par l’IA et la cybersécurité, j’intègre dès la rentrée le Bachelor Développeur en Intelligence Artificielle à l’ECE Rennes.</p>
+            <p>Je souhaite évoluer dans des environnements techniques exigeants et contribuer à des projets innovants à fort impact.</p>
             </div>
         </section> 
 
@@ -106,27 +106,24 @@
                 <div class="certification-card">
                     <h3><strong>Comprendre le Web</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="https://openclassrooms.com/fr/courses/1946386-comprendre-le-web" target="_blank">Voir le certificat</a></p>
+                    <p><strong>Lien :</strong> <a href="tout\img\Comprendreweb.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Découverte du fonctionnement d’internet, des langages web et des principaux métiers du numérique.</p>
-                    <img src="tout\img\Comprendreweb.png"/>                
                 </div>
 
                 <!-- Ajoutez d'autres certifications ici -->
                 <div class="certification-card">
                     <h3><strong>Créez votre site web avec HTML5 et CSS3</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="https://openclassrooms.com/fr/courses/1603881-creez-votre-site-web-avec-html5-et-css3" target="_blank">Voir le certificat</a></p>
+                    <p><strong>Lien :</strong> <a href="tout\img\creesite.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Formation d’initiation au développement web : création de pages avec HTML5, mise en forme en CSS3, responsive design et mise en ligne d’un site.</p>
-                    <img src="tout\img\creesite.png"/>                
                 </div>
 
                 <!-- Exemple de certification -->
                 <div class="certification-card">
                     <h3><strong>Objectif IA : initiez-vous à l'intelligence artificielle</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="https://openclassrooms.com/fr/courses/6417031-objectif-ia-initiez-vous-a-lintelligence-artificielle" target="_blank">Voir le certificat</a></p>
+                    <p><strong>Lien :</strong> <a href="tout\img\OjectifIA.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Introduction à l’intelligence artificielle, ses applications, ses enjeux et les bases du machine learning.</p>
-                    <img src="tout\img\OjectifIA.png"/>                   
                 </div>
             </div>
         </section>
