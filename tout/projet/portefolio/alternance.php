@@ -135,7 +135,7 @@
                             <li><strong>Développement Logiciel :</strong>
                                 <ul>
                                     <li>Back-End : il a été programmé en PHP et JSON.</li>
-                                    <li>Front-end : il est en cours de programmation, en PHP et laravel</li>
+                                    <li>Front-end : il a été développé avec Vue.js, HTML, CSS et le framework Fat-Free</li>
                                 </ul> 
                             </li>
                         </ul><br>
@@ -175,6 +175,7 @@
                             <li><strong>PHP :</strong> Utilisé pour le développement côté serveur et la gestion des fonctionnalités dynamiques.</li>
                             <li><strong>JSON :</strong> Utilisé pour l'échange de données entre le front-end et le back-end.</li>
                             <li><strong>Fat-Free Framework :</strong> Utilisé comme framework léger pour structurer le développement de l'application web.</li>
+                            <li><strong>Vue.js :</strong> Utilisé pour le développement du front-end interactif et dynamique de l'application web.</li>
                             <li><strong>HTML et CSS :</strong> Utilisés pour la structure et le style de l'interface utilisateur de l'application.</li>
                         </ul>
                     </div><br>                    
