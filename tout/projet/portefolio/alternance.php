@@ -161,7 +161,7 @@
                         </ul>
                     </div><br>
 
-                    <img src="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/Schéma_Appli_Web.png" width="1100" height="500" style="border: none;"><br>Schéma architecture de l'application web
+                    <img src="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/Appli_Web.png" width="1100" height="500" style="border: none;"><br>Schéma architecture de l'application web
 
                     <div class="project-section">
                         <h2 id="1.2">Les outils utilisés :</h2>
@@ -189,7 +189,7 @@
                                 </a>
                             </div>
                             <div class="skill-card">
-                                <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/Schéma_Appli_Web.png">
+                                <a class="resultat" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/Appli_Web.png">
                                     <strong>Schéma architecture de l'application web</strong>
                                 </a> 
                             </div>
