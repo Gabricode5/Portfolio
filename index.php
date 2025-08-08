@@ -64,6 +64,12 @@
                         <div class="card-hover">Stage 1ère année BTS</div>
                     </div>
                 </a>
+                <a class="project-card" href="tout/projet/image_organisation/image_organisation.php">
+                    <div class="card-inner">
+                        <h3>Classificateur d'image</h3>
+                        <div class="card-hover">Classificateur d’images avec IA</div>
+                    </div>
+                </a>
             </div>
         </section>
 
