@@ -37,9 +37,9 @@
                 </div>
             </div>
             <div class="hero-description">
-            <p>Actuellement en fin de BTS SIO (SLAM), je me spécialise en développement et conception d’applications.</p>
-            <p>Passionné par l’IA et la cybersécurité, j’intègre dès la rentrée le Bachelor Développeur en Intelligence Artificielle à l’ECE Rennes.</p>
-            <p>Je souhaite évoluer dans des environnements techniques exigeants et contribuer à des projets innovants à fort impact.</p>
+            <p>Actuellement en alternance chez Martin Technologies, je travaille sur l’intégration de solutions d’intelligence artificielle au sein de l’entreprise, spécialisée dans le secteur secondaire.</p>
+            <p>Étudiant à l’ECE Rennes, je poursuis un Bachelor «Développeur en Intelligence Artificielle», où je perfectionne mes compétences en développement, machine learning et innovation technologique.</p>
+            <p>Enthousiasmé par la technologie, je souhaite contribuer à des projets ambitieux  à fort impact social/technologique, combinant performance et innovation.</p>
             </div>
         </section> 
 
