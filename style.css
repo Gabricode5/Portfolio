@@ -755,6 +755,11 @@ section {
 .hero-description p { margin-bottom: 0.85rem; }
 .hero-description p:last-child { margin-bottom: 0; }
 
+/* ===== CANVAS FALLBACK (Brave anti-fingerprinting) ===== */
+/* When canvas is blocked the element is hidden so it never paints as an opaque   */
+/* rectangle over the page. Body background-color + dot grid + CSS orbs remain.  */
+.no-canvas #particles-canvas { display: none !important; }
+
 /* ===== HERO GRADIENT ORBS ===== */
 .hero-orb {
   position: fixed;

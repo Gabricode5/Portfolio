@@ -51,6 +51,30 @@ document.addEventListener('DOMContentLoaded', function () {
     const canvas = document.getElementById('particles-canvas');
     if (canvas) {
         const ctx = canvas.getContext('2d');
+
+        // Brave (and some browsers) block canvas via anti-fingerprinting:
+        // getContext returns null, or getImageData returns randomised/zeroed pixels.
+        // In either case hide the canvas so it doesn't render as an opaque black rect
+        // over the page — the body background + CSS orbs remain as fallback.
+        const canvasBlocked = (() => {
+            if (!ctx) return true;
+            try {
+                ctx.fillStyle = 'rgba(100, 100, 100, 1)';
+                ctx.fillRect(0, 0, 1, 1);
+                const d = ctx.getImageData(0, 0, 1, 1).data;
+                ctx.clearRect(0, 0, 1, 1);
+                // If every channel is 0 the browser silently returned an empty bitmap
+                return d[0] === 0 && d[1] === 0 && d[2] === 0 && d[3] === 0;
+            } catch (e) {
+                return true;
+            }
+        })();
+
+        if (canvasBlocked) {
+            canvas.style.display = 'none';
+            document.body.classList.add('no-canvas');
+        } else {
+
         let particles = [];
 
         const resizeCanvas = () => {
@@ -115,6 +139,7 @@ document.addEventListener('DOMContentLoaded', function () {
             requestAnimationFrame(animate);
         }
         animate();
+        } // end else (canvas not blocked)
     }
 
     // === TYPEWRITER EFFECT ===
