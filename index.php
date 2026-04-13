@@ -13,6 +13,8 @@
 </head>
 
 <body class="light-theme">
+    <canvas id="particles-canvas"></canvas>
+    <div id="scroll-progress"></div>
     <header>
         <div class="logo"><a href="index.php">G</a></div>
         <nav class="main-nav">
@@ -24,16 +26,17 @@
         <?php include 'inc/barre.php'; ?>
     </header>
     
-    <main class="container">
+    <main>
         <section class="hero-section">
             <div class="hero-content">
                 <h1 class="visually-hidden">Portfolio Gabriel Guery - Développeur Frontend</h1>
-                <h2 class="hero-title">Bonjour, je m'appelle<br>Gabriel</h2>
+                <h2 class="hero-title">Bonjour, je m'appelle<br><span class="typewriter-text hero-name-gradient" data-text="Gabriel">Gabriel</span></h2>
+                <p class="hero-subtitle"><span class="hero-tag">// </span>Développeur IA &amp; Web</p>
                 <div class="social-links">
                     <a href="https://github.com/Gabricode5" target="_blank">GitHub</a>
                     <a href="https://www.linkedin.com/in/gabriel-guery-245717290/" target="_blank">LinkedIn</a>
                     <a href="mailto:gabriel.guery10@gmail.com">Mail</a>
-                    <a href="tout\img\CVGABRIEL.pdf">CV</a>
+                    <a href="tout/img/CVGABRIEL.pdf">CV</a>
                 </div>
             </div>
             <div class="hero-description">
@@ -43,7 +46,7 @@
             </div>
         </section> 
 
-        <section id="projets-a" class="projects-section">
+        <section id="projets-a" class="projects-section reveal">
             <h2 class="section-title">Mes projets</h2>
             <div class="card-container">
                 <a class="project-card" href="tout/projet/portefolio/alternance.php">
@@ -73,32 +76,39 @@
             </div>
         </section>
 
-        <section id="about-a" class="skills-section">
+        <section id="about-a" class="skills-section reveal">
             <h2 class="section-title">Mes compétences</h2>
             <div class="skills-grid">
                 <div class="skills-category">
                     <h3>Front-end</h3>
-                    <ul>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>Bootstrap</li>
-                    </ul>
+                    <div class="skill-badges">
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                        <span class="skill-badge">Bootstrap</span>
+                        <span class="skill-badge">Vue.js</span>
+                        <span class="skill-badge">JavaScript</span>
+                    </div>
                 </div>
                 <div class="skills-category">
                     <h3>Back-end</h3>
-                    <ul>
-                        <li>PHP</li>
-                        <li>Kotlin</li>
-                        <li>SQL</li>
-                    </ul>
+                    <div class="skill-badges">
+                        <span class="skill-badge">PHP</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">Kotlin</span>
+                        <span class="skill-badge">SQL</span>
+                        <span class="skill-badge">REST API</span>
+                    </div>
                 </div>
                 <div class="skills-category">
-                    <h3>Outils</h3>
-                    <ul>
-                        <li>Git</li>
-                        <li>PgAdmin / MySql / MongoD</li>
-                        <li>Docker</li>
-                    </ul>
+                    <h3>IA & Outils</h3>
+                    <div class="skill-badges">
+                        <span class="skill-badge">Mistral AI</span>
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">Docker</span>
+                        <span class="skill-badge">MySQL</span>
+                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">Figma</span>
+                    </div>
                 </div>
             </div>
             <div class="comp-link">
@@ -106,14 +116,14 @@
             </div>
         </section>
 
-        <section id="certifications-a" class="certifications-section">
+        <section id="certifications-a" class="certifications-section reveal">
             <h2 class="section-title">Mes Certifications</h2>
             <div class="certifications-container">
                 <!-- Ajoutez d'autres certifications ici -->
                 <div class="certification-card">
                     <h3><strong>Comprendre le Web</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="tout\img\Comprendreweb.png" target="_blank">Voir le certificat</a></p>
+                    <p><strong>Lien :</strong> <a href="tout/img/Comprendreweb.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Découverte du fonctionnement d’internet, des langages web et des principaux métiers du numérique.</p>
                 </div>
 
@@ -121,7 +131,7 @@
                 <div class="certification-card">
                     <h3><strong>Créez votre site web avec HTML5 et CSS3</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="tout\img\creesite.png" target="_blank">Voir le certificat</a></p>
+                    <p><strong>Lien :</strong> <a href="tout/img/creesite.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Formation d’initiation au développement web : création de pages avec HTML5, mise en forme en CSS3, responsive design et mise en ligne d’un site.</p>
                 </div>
 
@@ -129,28 +139,28 @@
                 <div class="certification-card">
                     <h3><strong>Objectif IA : initiez-vous à l'intelligence artificielle</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="tout\img\OjectifIA.png" target="_blank">Voir le certificat</a></p>
+                    <p><strong>Lien :</strong> <a href="tout/img/OjectifIA.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Introduction à l’intelligence artificielle, ses applications, ses enjeux et les bases du machine learning.</p>
                 </div>
             </div>
         </section>
 
-        <section id="Veille-a" class="veille-section">
+        <section id="Veille-a" class="veille-section reveal">
             <h2 class="section-title">Mes veilles</h2>
             <div class="card-container">
-                <a class="veille-card" href="tout\Veille\Cyber\cyber.php">
+                <a class="veille-card" href="tout/Veille/Cyber/cyber.php">
                     <div class="card-inner">
                         <h3>Cybersécurité dans le domaine banquaire</h3>
                         <div class="card-hover">Découvrir</div>
                     </div>
                 </a>
-                <a class="veille-card" href="tout\Veille\SLAM\slam.php">
+                <a class="veille-card" href="tout/Veille/SLAM/slam.php">
                     <div class="card-inner">
                         <h3>AGI</h3>
                         <div class="card-hover">Découvrir</div>
                     </div>
                 </a>
-                <a class="veille-card" href="tout\Veille\veille3\info_quantique.php">
+                <a class="veille-card" href="tout/Veille/veille3/info_quantique.php">
                     <div class="card-inner">
                         <h3>Informatique Quantique</h3>
                         <div class="card-hover">Découvrir</div>

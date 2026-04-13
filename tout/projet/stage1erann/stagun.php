@@ -13,6 +13,8 @@
 </head>
 
 <body class="light-theme">
+    <canvas id="particles-canvas"></canvas>
+    <div id="scroll-progress"></div>
     <header>
         <div class="logo"><a href="../../../index.php">G</a></div>
         <nav class="main-nav">
@@ -23,133 +25,109 @@
         <?php include '../../../inc/barre.php'; ?>
     </header>
 
-    <main class="container project-page">
-        <section class="project-details">
-            <h1 class="section-title">Stage à la Gendarmerie Nationale</h1>
-            <div class="project-meta">
-                <div class="project-role">Stage</div>
-                <div class="project-date">21 Mai - 21 Juin 2024</div>
+    <main class="project-page">
+
+        <div class="project-hero reveal">
+            <a class="project-breadcrumb" href="../../../index.php#projets-a">← Projets</a>
+            <h1 class="project-hero-title">Gendarmerie Nationale — SOLC</h1>
+            <div class="project-tags">
+                <span class="project-tag project-tag-role">Stage</span>
+                <span class="project-tag project-tag-date">21 mai – 21 juin 2024 · 1ère année BTS SIO</span>
             </div>
+        </div>
 
-            <div class="project-content">
-                <!-- Section Présentation -->
-                <div class="project-section">
-                    <h2>Présentation</h2>
-                    <div class="subsection">
-                        <h3>L'entreprise :</h3>
-                        <p>Stage effectué au sein du Groupement de la Gendarmerie Départementale de la Sarthe, dans la Section Opérationnelle de Lutte Contre les Cybermenaces (SOLC).</p>
-                        <p><strong>Missions principales de la gendarmerie :</strong></p>
-                        <ul>
-                            <li>Maintien de l'ordre public</li>
-                            <li>Sécurité routière</li>
-                            <li>Lutte contre la criminalité</li>
-                            <li>Surveillance et protection des zones rurales</li>
-                            <li>Opérations de secours et d'assistance</li>
-                        </ul>
-                    </div><br>
+        <div class="project-layout">
 
-                    <div class="subsection">
-                        <h3>Le service :</h3>
-                        <p>Intégration à la SOLC au sein de l'équipe SIC (Systèmes d'Information et de Communication), composée de 8 personnes.</p>
-                        <p>Les techniciens assurent la <strong>maintenance des systèmes de :</strong></p>
-                        <ul>
-                            <li>Communication</li>
-                            <li>Réseau</li>
-                            <li>Téléphonie</li>
-                            <li>Radio</li>
-                            <li>Informatique</li>
-                        </ul><br>
-                        <!--<img src="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schemasii.png" alt="Gendarmerie" class="resultat">Schéma du SII</p>-->
-                        <div class="skill-card">
-                            <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schemasii.png">
-                                <strong>Schéma du SII</strong>
-                            </a>
-                        </div>
-                    </div>
-                </div><br>
-
-                <!-- Section Mission -->
-                <div class="project-section">
-                    <h2>Mission</h2>
-                    <div class="subsection">
-                        <h3>Contexte & Objectif :</h3>
-                        <p>Création d'une application web avec base de données pour la gestion des cartes SIM du groupement (plus de 670 cartes), en remplacement d'un fichier Excel existant.</p>
-                        <p>Problématiques initiales :</p>
-                        <ul>
-                            <li>Recherche inefficace (utilisation de CTRL+F)</li>
-                            <li>Difficultés de mise à jour des données</li>
-                            <li>Absence d'accès concurrent au fichier</li>
-                        </ul>
-                    </div>
-                </div><br>
-
-                <div class="project-section">
-                    <h2>Outils utilisés :</h2>
-                    <ul>
-                        <li><strong>Excel :</strong> Utilisé pour stocker les informations sur les cartes SIM avant la création de l'application web.</li>
-                        <li><strong>Draw.io :</strong> Utilisé pour la conception des schémas de base de données.</li>
-                        <li><strong>Figma :</strong> Utilisé pour la conception et la réalisation du schéma de l'application web.</li>
-                        <li><strong>MySQL :</strong> Utilisé pour la gestion de la base de données des cartes SIM.</li>
-                        <li><strong>SQL :</strong> Utilisé pour écrire les requêtes permettant de manipuler et interroger les données dans la base.</li>
-                    </ul>
-                </div><br>
-                
-                <div class="project-section">
-                    <div class="subsection">
-                        <h3>Réalisations :</h3>
-                        <div class="skills-cards">
-                            <div class="skill-card">
-                                <a class="resultat" href="https://drive.google.com/file/d/1zQu4xGPbSKwSJJgLMYT6faqPpZdiDB49/view">
-                                    <strong>Cahier des charges</strong>
-                                </a>
-                            </div>
-                            <div class="skill-card">
-                                <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schema_bdd.png">
-                                    <strong>Schéma base de données</strong>
-                                </a>
-                            </div>
-                            <div class="skill-card">
-                                <a class="resultat" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/maquette_figma.pdf">
-                                    <strong>Maquette Figma</strong>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div><br>
-
-                <div class="project-section">
-                    <h2>Ressenti Personnel :</h2>
-                    <p>Ce stage a été une expérience très enrichissante. Travailler au sein de la Gendarmerie Nationale m'a permis de découvrir un environnement professionnel structuré et de mieux comprendre les attentes d'une organisation publique.</p>
-                    <p><strong>Ce que cela m'a apporté :</strong></p>
-                    <ul>
-                        <li>Une meilleure compréhension de la gestion des données et des outils nécessaires pour répondre aux besoins spécifiques des utilisateurs.</li>
-                        <li>Le développement de mes compétences en création de bases de données.</li>
-                        <li>Une expérience concrète de travail en autonomie.</li>
-                        <li>Une prise de conscience de l'importance de la sécurité des données dans un contexte sensible.</li>
-                    </ul>
-                    <p>En résumé, ce stage m'a permis de renforcer mes compétences techniques et de mieux appréhender les enjeux d'un projet dans un cadre professionnel exigeant.</p>
-                </div><br>
-
-                <!-- Section Compétences -->
-                <div class="project-section">
-                    <h2>Compétences validées :</h2>
-                    <div class="skills-cards">
-                        <div class="skill-card">
-                            <a href="https://docs.google.com/document/d/13ugIv0F8mu3yBNxSSeg6PUOCi1nxMDK5ZvJM_kumiB0/edit">
-                                <strong>B1.2.3 Collecter, suivre et orienter des demandes</strong>
-                            </a>
-                        </div>
-                        <div class="skill-card">
-                            <a href="https://docs.google.com/document/d/1QZnf6i0D85NBdS_WcYYjgQ9IUJmnt4_8D3trF5kMj_c/edit">
-                                <strong>B1.4.1 Analyser les objectifs et les modalités d'organisation d'un projet</strong>
-                            </a>
-                        </div>
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">01</span> Présentation</h2>
+                <div class="block-content">
+                    <p>Stage effectué au sein du <strong>Groupement de la Gendarmerie Départementale de la Sarthe</strong>, dans la Section Opérationnelle de Lutte Contre les Cybermenaces (SOLC).</p>
+                    <p>Intégré à l'équipe <strong>SIC</strong> (Systèmes d'Information et de Communication, 8 personnes), chargée de la maintenance des systèmes de communication, réseau, téléphonie, radio et informatique.</p>
+                    <div class="doc-grid" style="margin-top: 1.2rem;">
+                        <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schemasii.png" target="_blank">
+                            <span class="doc-icon">🏛️</span>
+                            Schéma du SII
+                        </a>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <section class="related-projects">
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">02</span> Mission</h2>
+                <div class="block-content">
+                    <p>Création d'une <strong>application web</strong> avec base de données pour la gestion des cartes SIM du groupement (plus de 670 cartes), en remplacement d'un fichier Excel.</p>
+                    <p>Problématiques à résoudre :</p>
+                    <ul>
+                        <li>Recherche inefficace (CTRL+F dans Excel)</li>
+                        <li>Difficultés de mise à jour des données</li>
+                        <li>Absence d'accès concurrent au fichier</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">03</span> Technologies utilisées</h2>
+                <div class="skill-badges" style="justify-content: flex-start;">
+                    <span class="skill-badge">PHP</span>
+                    <span class="skill-badge">HTML</span>
+                    <span class="skill-badge">CSS</span>
+                    <span class="skill-badge">MySQL</span>
+                    <span class="skill-badge">SQL</span>
+                    <span class="skill-badge">Figma</span>
+                    <span class="skill-badge">Draw.io</span>
+                    <span class="skill-badge">Excel</span>
+                </div>
+            </section>
+
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">04</span> Réalisations</h2>
+                <div class="doc-grid">
+                    <a class="doc-card" href="https://drive.google.com/file/d/1zQu4xGPbSKwSJJgLMYT6faqPpZdiDB49/view" target="_blank">
+                        <span class="doc-icon">📋</span>
+                        Cahier des charges
+                    </a>
+                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schema_bdd.png" target="_blank">
+                        <span class="doc-icon">🗄️</span>
+                        Schéma base de données
+                    </a>
+                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/maquette_figma.pdf" target="_blank">
+                        <span class="doc-icon">🎨</span>
+                        Maquette Figma
+                    </a>
+                </div>
+            </section>
+
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">05</span> Ressenti Personnel</h2>
+                <div class="block-content">
+                    <p>Ce stage m'a permis de découvrir un environnement professionnel structuré et de mieux comprendre les attentes d'une organisation publique.</p>
+                    <ul>
+                        <li>Meilleure compréhension de la <strong>gestion des données</strong> et des outils répondant aux besoins utilisateurs.</li>
+                        <li>Développement des compétences en <strong>création de bases de données</strong>.</li>
+                        <li>Expérience concrète de <strong>travail en autonomie</strong>.</li>
+                        <li>Prise de conscience de l'importance de la <strong>sécurité des données</strong> dans un contexte sensible.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">06</span> Compétences validées</h2>
+                <div class="competences-grid">
+                    <a class="competence-card" href="https://docs.google.com/document/d/13ugIv0F8mu3yBNxSSeg6PUOCi1nxMDK5ZvJM_kumiB0/edit" target="_blank">
+                        <div class="comp-code">B1.2.3</div>
+                        <div class="comp-title">Collecter, suivre et orienter des demandes</div>
+                    </a>
+                    <a class="competence-card" href="https://docs.google.com/document/d/1QZnf6i0D85NBdS_WcYYjgQ9IUJmnt4_8D3trF5kMj_c/edit" target="_blank">
+                        <div class="comp-code">B1.4.1</div>
+                        <div class="comp-title">Analyser les objectifs et les modalités d'organisation d'un projet</div>
+                    </a>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ===== AUTRES PROJETS ===== -->
+        <section class="related-projects reveal">
             <h2 class="section-title">Autres Projets</h2>
             <div class="card-container">
                 <a class="project-card" href="../portefolio/alternance.php">
@@ -167,11 +145,12 @@
                 <a class="project-card" href="../image_organisation/image_organisation.php">
                     <div class="card-inner">
                         <h3>Classificateur d'image</h3>
-                        <div class="card-hover">Classificateur d’images avec IA</div>
+                        <div class="card-hover">Classificateur d'images avec IA</div>
                     </div>
                 </a>
             </div>
         </section>
+
     </main>
 
     <footer>
@@ -180,9 +159,7 @@
                 <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
             </svg>
         </div>
-        <div class="footer-content">
-            © 2025 Gabriel Guery
-        </div>
+        <div class="footer-content">© 2025 Gabriel Guery</div>
     </footer>
 
     <script src="../../../main.js"></script>

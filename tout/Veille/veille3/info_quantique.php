@@ -12,7 +12,9 @@
     <title>Veille SLAM | Gabriel Guery</title>
 </head>
 
-<body class="light-theme">
+<body class="light-theme veille-quantum">
+    <canvas id="particles-canvas"></canvas>
+    <div id="scroll-progress"></div>
     <header>
         <div class="logo"><a href="../../../index.php">G</a></div>
         <!--<nav class="main-nav">
@@ -30,7 +32,7 @@
                 <h2 class="hero-title">Informatique<br>Quantique</h2>
                 <div class="social-links">
                     <a href="https://www.pearltrees.com/gabrielguery/developpement-informatique/id89772443" target="_blank">Pearltrees</a>
-                    <a href="../Cyber\cyber.php">Cybersécurité banquaire</a>
+                    <a href="../Cyber/cyber.php">Cybersécurité banquaire</a>
                     <a href="../../../index.php">Accueil</a>
                 </div>
             </div>
@@ -41,7 +43,7 @@
             </div>
         </section>
 
-        <section id="methodo-a" class="skills-section">
+        <section id="methodo-a" class="skills-section reveal">
             <h2 class="section-title">Ma méthodologie</h2>
             <div class="skills-grid">
                 <div class="skills-category">

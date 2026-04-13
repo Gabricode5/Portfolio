@@ -9,10 +9,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
-    <title>Classification d\'images IA</title>
+    <title>Classification d'images IA | Gabriel Guery</title>
 </head>
 
 <body class="light-theme">
+    <canvas id="particles-canvas"></canvas>
+    <div id="scroll-progress"></div>
     <header>
         <div class="logo"><a href="../../../index.php">G</a></div>
         <nav class="main-nav">
@@ -23,78 +25,77 @@
         <?php include '../../../inc/barre.php'; ?>
     </header>
 
-    <main class="container project-page">
-        <section class="project-details">
-            <h1 class="section-title">Classification d’images par Intelligence Artificielle</h1>
-            <div class="project-meta">
-                <div class="project-role">Projet personnel</div>
-                <div class="project-date">2025</div>
+    <main class="project-page">
+
+        <div class="project-hero reveal">
+            <a class="project-breadcrumb" href="../../../index.php#projets-a">← Projets</a>
+            <h1 class="project-hero-title">Classification d'images par IA</h1>
+            <div class="project-tags">
+                <span class="project-tag project-tag-role">Projet personnel</span>
+                <span class="project-tag project-tag-date">2025</span>
             </div>
-            <div class="project-content">
-                <div class="project-section">
-                    <h2>Contexte & Objectifs</h2>
-                    <p>Ce projet Python vise à créer une application de classification d’images à l’aide de l’intelligence artificielle, afin de démontrer mes compétences en IA, en développement Python et en création d’interfaces utilisateur via <strong>Gradio</strong></p>
-                </div><br>
+        </div>
 
-                <div class="project-section">
-                    <h2>Fonctionnalités principales</h2>
-                    <ul>
-                        <li>Utilisation d’un modèle préentraîné de vision par ordinateur (<strong>ResNet50</strong>) via TensorFlow.</li>
-                        <li>Chargement d’images locales ou en ligne par l’utilisateur.</li>
-                        <li>Affichage de la classe prédite (ex : “golden retriever”, “sports car”, etc.) avec le score de confiance.</li>
-                        <li>Interface web simple et intuitive réalisée avec <strong>Gradio</strong> (glisser-déposer ou bouton d’upload).</li>
-                        <li>Affichage de l’image et du texte prédictif.</li>
-                    </ul>
-                </div><br>
+        <div class="project-layout">
 
-                <div class="project-section">
-                    <h2>Fonctionnalités bonus</h2>
-                    <ul>
-                        <li>Affichage des 5 classes les plus probables avec leur pourcentage.</li>
-                        <li>Sauvegarde des prédictions dans un fichier <code>.csv</code> (image, prédiction, probabilité).</li>
-                    </ul>
-                </div><br>
-
-                <div class="project-section">
-                    <h2>Interface utilisateur</h2>
-                    <img src="img/Image_organisation.png" alt="Aperçu interface Gradio" class="project-image">
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">01</span> Contexte & Objectifs</h2>
+                <div class="block-content">
+                    <p>Application Python de classification d'images par intelligence artificielle, conçue pour démontrer des compétences en IA, développement Python et création d'interfaces utilisateur via <strong>Gradio</strong>.</p>
+                    <p>Le projet exploite un modèle de vision par ordinateur préentraîné (<strong>ResNet50</strong>) via TensorFlow, accessible depuis une interface web intuitive.</p>
                 </div>
+            </section>
 
-                <div class="project-section">
-                    <h2>Technologies utilisées</h2>
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">02</span> Fonctionnalités</h2>
+                <div class="block-content">
                     <ul>
-                        <li>Python 3.10+</li>
-                        <li>TensorFlow</li>
-                        <li>ResNet50</li>
-                        <li>Gradio</li>
+                        <li>Chargement d'images locales ou en ligne par l'utilisateur.</li>
+                        <li>Affichage de la classe prédite avec le <strong>score de confiance</strong>.</li>
+                        <li>Affichage des <strong>5 classes les plus probables</strong> avec leur pourcentage.</li>
+                        <li>Interface web avec glisser-déposer ou bouton d'upload.</li>
+                        <li>Sauvegarde des prédictions dans un fichier <code>.csv</code>.</li>
                     </ul>
-                </div><br>
-
-                <div class="subsection">
-                        <h3>Réalisations :</h3>
-                        <div class="skills-cards">
-                            <div class="skill-card">
-                                <a class="resultat" href="https://gabricode-image-organisation.hf.space/">
-                                    <strong>🔗 Démo en ligne sur Hugging Face</strong>
-                                </a>
-                            </div>
-                            <div class="skill-card">
-                                <a class="resultat" href="https://github.com/Gabricode5/IMAGE_ORGANISATION">
-                                    <strong>📁 Code source sur GitHub</strong>
-                                </a> 
-                            </div>
-                        </div>
-                    </div><br>
-
-
-                <div class="project-section">
-                    <h2>Ressenti personnel</h2>
-                    <p>Ce projet m’a permis de renforcer mes compétences pratiques en IA, notamment dans l’exploitation de modèles de vision par ordinateur et dans la construction d’une interface utilisateur complète avec Gradio. Il m’a également sensibilisé aux problématiques de déploiement d’applications IA sur le web.</p>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <section class="related-projects">
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">03</span> Technologies utilisées</h2>
+                <div class="skill-badges" style="justify-content: flex-start;">
+                    <span class="skill-badge">Python 3.10+</span>
+                    <span class="skill-badge">TensorFlow</span>
+                    <span class="skill-badge">ResNet50</span>
+                    <span class="skill-badge">Gradio</span>
+                </div>
+            </section>
+
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">04</span> Interface & Démonstration</h2>
+                <img src="img/Image_organisation.png" alt="Aperçu interface Gradio" class="project-image">
+                <div class="doc-grid" style="margin-top: 1.2rem;">
+                    <a class="doc-card" href="https://gabricode-image-organisation.hf.space/" target="_blank">
+                        <span class="doc-icon">🚀</span>
+                        Démo Hugging Face
+                    </a>
+                    <a class="doc-card" href="https://github.com/Gabricode5/IMAGE_ORGANISATION" target="_blank">
+                        <span class="doc-icon">💻</span>
+                        Code source GitHub
+                    </a>
+                </div>
+            </section>
+
+            <section class="project-block reveal">
+                <h2 class="block-title"><span class="block-number">05</span> Ressenti Personnel</h2>
+                <div class="block-content">
+                    <p>Ce projet m'a permis de renforcer mes compétences pratiques en IA, notamment dans l'exploitation de modèles de <strong>vision par ordinateur</strong> et la construction d'une interface utilisateur complète avec Gradio.</p>
+                    <p>Il m'a également sensibilisé aux problématiques de <strong>déploiement d'applications IA</strong> sur le web.</p>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ===== AUTRES PROJETS ===== -->
+        <section class="related-projects reveal">
             <h2 class="section-title">Autres Projets</h2>
             <div class="card-container">
                 <a class="project-card" href="../projunerannee/prjun.php">
@@ -117,6 +118,7 @@
                 </a>
             </div>
         </section>
+
     </main>
 
     <footer>
@@ -125,9 +127,7 @@
                 <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
             </svg>
         </div>
-        <div class="footer-content">
-            © 2025 Gabriel Guery
-        </div>
+        <div class="footer-content">© 2025 Gabriel Guery</div>
     </footer>
 
     <script src="../../../main.js"></script>

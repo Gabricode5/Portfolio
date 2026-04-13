@@ -12,7 +12,9 @@
     <title>Veille SLAM | Gabriel Guery</title>
 </head>
 
-<body class="light-theme">
+<body class="light-theme veille-agi">
+    <canvas id="particles-canvas"></canvas>
+    <div id="scroll-progress"></div>
     <header>
         <div class="logo"><a href="../../../index.php">G</a></div>
         <!--<nav class="main-nav">
@@ -41,7 +43,7 @@
             </div>
         </section>
 
-        <section id="methodo-a" class="skills-section">
+        <section id="methodo-a" class="skills-section reveal">
             <h2 class="section-title">Ma méthodologie</h2>
             <div class="skills-grid">
                 <div class="skills-category">
