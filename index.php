@@ -243,7 +243,14 @@
             © 2026 Gabriel Guery
         </div>
     </footer>
-    
+
+    <div class="cert-lightbox" id="certLightbox" aria-hidden="true">
+        <button type="button" class="cert-lightbox-close" aria-label="Fermer">&times;</button>
+        <div class="cert-lightbox-frame">
+            <img class="cert-lightbox-img" id="certLightboxImg" src="" alt="">
+        </div>
+    </div>
+
     <script src="main.js"></script>
 </body>
 </html>

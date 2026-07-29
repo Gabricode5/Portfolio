@@ -14,6 +14,39 @@ document.addEventListener('DOMContentLoaded', function () {
         document.body.classList.add('dark-theme');
     }
 
+    // === CERTIFICATE LIGHTBOX ===
+    const certLightbox = document.getElementById('certLightbox');
+    const certLightboxImg = document.getElementById('certLightboxImg');
+    if (certLightbox && certLightboxImg) {
+        const openCertLightbox = (src, alt) => {
+            certLightboxImg.src = src;
+            certLightboxImg.alt = alt || '';
+            certLightbox.classList.add('active');
+            certLightbox.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        };
+        const closeCertLightbox = () => {
+            certLightbox.classList.remove('active');
+            certLightbox.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+            certLightboxImg.src = '';
+        };
+        document.querySelectorAll('.cert-link').forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                const title = this.closest('.certification-card')?.querySelector('h3')?.textContent || '';
+                openCertLightbox(this.getAttribute('href'), title);
+            });
+        });
+        certLightbox.addEventListener('click', function (e) {
+            if (e.target === certLightbox) closeCertLightbox();
+        });
+        certLightbox.querySelector('.cert-lightbox-close').addEventListener('click', closeCertLightbox);
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && certLightbox.classList.contains('active')) closeCertLightbox();
+        });
+    }
+
     // === MOBILE MENU ===
     const mobileMenuToggle = document.createElement('div');
     mobileMenuToggle.classList.add('mobile-menu-toggle');
