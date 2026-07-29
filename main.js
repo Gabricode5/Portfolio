@@ -1,14 +1,13 @@
 document.addEventListener('DOMContentLoaded', function () {
 
     // === THEME TOGGLE ===
-    const themeToggle = document.querySelector('.theme-toggle');
-    if (themeToggle) {
-        themeToggle.addEventListener('click', function () {
+    document.querySelectorAll('.theme-toggle, [data-theme-toggle]').forEach(function (toggle) {
+        toggle.addEventListener('click', function () {
             document.body.classList.toggle('light-theme');
             document.body.classList.toggle('dark-theme');
             localStorage.setItem('theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light');
         });
-    }
+    });
     const savedTheme = localStorage.getItem('theme');
     if (savedTheme === 'dark') {
         document.body.classList.remove('light-theme');

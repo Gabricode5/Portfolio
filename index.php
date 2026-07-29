@@ -15,19 +15,13 @@
 <body class="light-theme">
     <canvas id="particles-canvas"></canvas>
     <div id="scroll-progress"></div>
-    <header>
-        <div class="logo"><a href="index.php">G</a></div>
-        <nav class="main-nav">
-            <a href="#projets-a">Projets</a>
-            <a href="#about-a">Compétences</a>
-            <a href="#certifications-a">Certifications</a>
-            <a href="#Veille-a">Veilles</a>
-        </nav>
-        <?php include 'inc/barre.php'; ?>
-    </header>
-    
+    <button type="button" class="theme-toggle-corner" data-theme-toggle aria-label="Changer de thème">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg>
+    </button>
+
     <main>
-        <section class="hero-section">
+        <section class="hero-section home-hero">
             <div class="hero-content">
                 <h1 class="visually-hidden">Portfolio Gabriel Guery - Développeur Frontend</h1>
                 <h2 class="hero-title">Bonjour, je m'appelle<br><span class="typewriter-text hero-name-gradient" data-text="Gabriel">Gabriel</span></h2>
@@ -39,12 +33,69 @@
                     <a href="tout/img/CVGABRIEL.pdf">CV</a>
                 </div>
             </div>
+            <div class="hero-network" aria-label="Navigation rapide vers les sections du site">
+                <div class="network-globe">
+                    <div class="network-ring ring-outer"></div>
+                    <div class="network-ring ring-inner"></div>
+                    <svg class="network-lines" viewBox="0 0 300 300" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="branchGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="var(--branch-start)" />
+                                <stop offset="100%" stop-color="var(--branch-end)" />
+                            </linearGradient>
+                        </defs>
+                        <path class="network-branch" d="M150,150 Q168,87 150,24"></path>
+                        <path class="network-branch" d="M150,150 Q204.27,113.4 269.7,111"></path>
+                        <path class="network-branch" d="M150,150 Q172.49,211.58 224.1,252"></path>
+                        <path class="network-branch" d="M150,150 Q127.51,211.58 75.9,252"></path>
+                        <path class="network-branch" d="M150,150 Q100,110 30.3,111"></path>
+                    </svg>
+                    <div class="network-core">
+                        <span class="core-mark">G</span>
+                    </div>
+                    <a href="#projets-a" class="network-node" style="--nx:50%; --ny:8%;">
+                        <span class="node-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>
+                        </span>
+                        <span class="node-text"><span class="node-title">Projets</span><span class="node-subtitle">Mes réalisations</span></span>
+                    </a>
+                    <a href="#apropos-a" class="network-node" style="--nx:89.9%; --ny:37%;">
+                        <span class="node-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+                        </span>
+                        <span class="node-text"><span class="node-title">À propos</span><span class="node-subtitle">Mon parcours</span></span>
+                    </a>
+                    <a href="#certifications-a" class="network-node" style="--nx:74.7%; --ny:84%;">
+                        <span class="node-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 13L7 22l5-3 5 3-1.5-9"/></svg>
+                        </span>
+                        <span class="node-text"><span class="node-title">Certifications</span><span class="node-subtitle">Mes diplômes</span></span>
+                    </a>
+                    <a href="#Veille-a" class="network-node" style="--nx:25.3%; --ny:84%;">
+                        <span class="node-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </span>
+                        <span class="node-text"><span class="node-title">Veilles</span><span class="node-subtitle">Mes recherches</span></span>
+                    </a>
+                    <a href="#about-a" class="network-node" style="--nx:10.1%; --ny:37%;">
+                        <span class="node-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6L2 12l6 6M16 6l6 6-6 6"/></svg>
+                        </span>
+                        <span class="node-text"><span class="node-title">Compétences</span><span class="node-subtitle">Mes expertises</span></span>
+                    </a>
+                </div>
+                <p class="network-caption"><span class="hero-tag">// </span>Naviguer dans mon univers</p>
+            </div>
+        </section>
+
+        <section id="apropos-a" class="apropos-section reveal">
+            <h2 class="section-title">À propos de moi</h2>
             <div class="hero-description">
             <p>Actuellement en alternance chez Martin Technologies, je travaille sur l’intégration de solutions d’intelligence artificielle au sein de l’entreprise, spécialisée dans le secteur secondaire.</p>
             <p>Étudiant à l’ECE Rennes, je poursuis un Bachelor «Développeur en Intelligence Artificielle», où je perfectionne mes compétences en développement, machine learning et innovation technologique.</p>
             <p>Enthousiasmé par la technologie, je souhaite contribuer à des projets ambitieux  à fort impact social/technologique, combinant performance et innovation.</p>
             </div>
-        </section> 
+        </section>
 
         <section id="projets-a" class="projects-section reveal">
             <h2 class="section-title">Mes projets</h2>
