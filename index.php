@@ -131,6 +131,7 @@
             <h2 class="section-title">Mes compétences</h2>
             <div class="skills-grid">
                 <div class="skills-category">
+                    <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6L2 12l6 6M16 6l6 6-6 6"/></svg></span>
                     <h3>Front-end</h3>
                     <div class="skill-badges">
                         <span class="skill-badge">HTML5</span>
@@ -141,6 +142,7 @@
                     </div>
                 </div>
                 <div class="skills-category">
+                    <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="7" rx="1.5"></rect><rect x="2" y="14" width="20" height="7" rx="1.5"></rect><line x1="6" y1="6.5" x2="6.01" y2="6.5"></line><line x1="6" y1="17.5" x2="6.01" y2="17.5"></line></svg></span>
                     <h3>Back-end</h3>
                     <div class="skill-badges">
                         <span class="skill-badge">PHP</span>
@@ -151,6 +153,7 @@
                     </div>
                 </div>
                 <div class="skills-category">
+                    <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="1.5"></rect><rect x="10" y="10" width="4" height="4"></rect><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path></svg></span>
                     <h3>IA & Outils</h3>
                     <div class="skill-badges">
                         <span class="skill-badge">Mistral AI</span>
@@ -172,26 +175,29 @@
             <div class="certifications-container">
                 <!-- Ajoutez d'autres certifications ici -->
                 <div class="certification-card">
+                    <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"></circle><path d="M8.5 13L7 22l5-3 5 3-1.5-9"></path></svg></span>
                     <h3><strong>Comprendre le Web</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="tout/img/Comprendreweb.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Découverte du fonctionnement d’internet, des langages web et des principaux métiers du numérique.</p>
+                    <a class="cert-link" href="tout/img/Comprendreweb.png" target="_blank">Voir le certificat</a>
                 </div>
 
                 <!-- Ajoutez d'autres certifications ici -->
                 <div class="certification-card">
+                    <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"></circle><path d="M8.5 13L7 22l5-3 5 3-1.5-9"></path></svg></span>
                     <h3><strong>Créez votre site web avec HTML5 et CSS3</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="tout/img/creesite.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Formation d’initiation au développement web : création de pages avec HTML5, mise en forme en CSS3, responsive design et mise en ligne d’un site.</p>
+                    <a class="cert-link" href="tout/img/creesite.png" target="_blank">Voir le certificat</a>
                 </div>
 
                 <!-- Exemple de certification -->
                 <div class="certification-card">
+                    <span class="cert-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"></circle><path d="M8.5 13L7 22l5-3 5 3-1.5-9"></path></svg></span>
                     <h3><strong>Objectif IA : initiez-vous à l'intelligence artificielle</strong></h3>
                     <p><strong>Organisme émetteur :</strong> openclassrooms</p>
-                    <p><strong>Lien :</strong> <a href="tout/img/OjectifIA.png" target="_blank">Voir le certificat</a></p>
                     <p class="certification-description">Introduction à l’intelligence artificielle, ses applications, ses enjeux et les bases du machine learning.</p>
+                    <a class="cert-link" href="tout/img/OjectifIA.png" target="_blank">Voir le certificat</a>
                 </div>
             </div>
         </section>
@@ -224,11 +230,17 @@
     <footer>
         <div class="footer-wave">
             <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="footerWaveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="var(--wave-start)" />
+                        <stop offset="100%" stop-color="var(--wave-end)" />
+                    </linearGradient>
+                </defs>
                 <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
             </svg>
         </div>
         <div class="footer-content">
-            © 2025 Gabriel Guery
+            © 2026 Gabriel Guery
         </div>
     </footer>
     
