@@ -15,15 +15,10 @@
 <body class="light-theme">
     <canvas id="particles-canvas"></canvas>
     <div id="scroll-progress"></div>
-    <header>
-        <div class="logo"><a href="../../../index.php">G</a></div>
-        <nav class="main-nav">
-            <a href="../../../index.php#projets-a">Projets</a>
-            <a href="../../../index.php#about-a">Compétences</a>
-            <a href="../../../index.php#Veille-a">Veilles</a>
-        </nav>
-        <?php include '../../../inc/barre.php'; ?>
-    </header>
+    <button type="button" class="theme-toggle-corner" data-theme-toggle aria-label="Changer de thème">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg>
+    </button>
 
     <main class="project-page">
 
@@ -45,11 +40,11 @@
                     <p>J'effectue mon alternance au sein de l'entreprise <strong>PMB Services</strong>, qui édite et développe PMB, un outil de référence de gestion documentaire 100 % libre.</p>
                     <p>En tant que membre du <strong>Pôle SAV</strong>, je suis chargé de répondre aux demandes des clients concernant les services qu'ils ont acquis — gestion des tickets, questions techniques et besoins d'assistance.</p>
                     <div class="doc-grid" style="margin-top: 1.2rem;">
-                        <a class="doc-card" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/internPmbService.png" target="_blank">
+                        <a class="doc-card" href="img/internPmbService.png" target="_blank">
                             <span class="doc-icon">🏢</span>
                             Schéma structure interne
                         </a>
-                        <a class="doc-card" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/bddpmb.png" target="_blank">
+                        <a class="doc-card" href="img/bddpmb.png" target="_blank">
                             <span class="doc-icon">🗄️</span>
                             Schéma BDD PMB
                         </a>
@@ -141,19 +136,19 @@
             <section class="project-block reveal">
                 <h2 class="block-title"><span class="block-number">03</span> Réalisations</h2>
                 <div class="doc-grid">
-                    <a class="doc-card" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/cahier%20des%20charges%20fonctionnel.pdf" target="_blank">
+                    <a class="doc-card" href="img/cahier%20des%20charges%20fonctionnel.pdf" target="_blank">
                         <span class="doc-icon">📋</span>
                         Cahier des charges
                     </a>
-                    <a class="doc-card" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/Appli_Web.png" target="_blank">
+                    <a class="doc-card" href="img/Appli_Web.png" target="_blank">
                         <span class="doc-icon">🗺️</span>
                         Schéma architecture
                     </a>
-                    <a class="doc-card" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/diagramclass.png" target="_blank">
+                    <a class="doc-card" href="img/diagramclass.png" target="_blank">
                         <span class="doc-icon">📐</span>
                         Diagramme de classe
                     </a>
-                    <a class="doc-card" href="http://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/portefolio/img/maquette_intelligator.pdf" target="_blank">
+                    <a class="doc-card" href="img/maquette_intelligator.pdf" target="_blank">
                         <span class="doc-icon">🎨</span>
                         Maquette Intelligator
                     </a>

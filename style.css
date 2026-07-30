@@ -77,7 +77,7 @@ main { width: 100%; }
 
 /* ===== PROJECT PAGES ===== */
 main.project-page {
-  padding-top: 80px;
+  padding-top: 2.5rem;
   max-width: 960px;
   margin: 0 auto;
   padding-left: 20px;
@@ -1514,7 +1514,7 @@ section {
 
 /* ===== VEILLE PAGES: overrides for hero-section inside project-page ===== */
 main.project-page .hero-section {
-  padding: 6rem 2rem 3rem;
+  padding: 2.5rem 2rem 3rem;
 }
 
 main.project-page .hero-description::before {
@@ -1955,7 +1955,7 @@ body.custom-cursor, body.custom-cursor * { cursor: none !important; }
 
   /* Surcharge spécifique pour les sous-pages projet/veille */
   main.project-page .hero-section {
-    padding: 5rem 1.25rem 2rem;
+    padding: 4rem 1.25rem 2rem;
   }
 
   .social-links { justify-content: center; }

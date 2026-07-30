@@ -15,15 +15,10 @@
 <body class="light-theme">
     <canvas id="particles-canvas"></canvas>
     <div id="scroll-progress"></div>
-    <header>
-        <div class="logo"><a href="../../../index.php">G</a></div>
-        <nav class="main-nav">
-            <a href="../../../index.php#projets-a">Projets</a>
-            <a href="../../../index.php#about-a">Compétences</a>
-            <a href="../../../index.php#Veille-a">Veilles</a>
-        </nav>
-        <?php include '../../../inc/barre.php'; ?>
-    </header>
+    <button type="button" class="theme-toggle-corner" data-theme-toggle aria-label="Changer de thème">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg>
+    </button>
 
     <main class="project-page">
 
@@ -44,7 +39,7 @@
                     <p>Stage effectué au sein du <strong>Groupement de la Gendarmerie Départementale de la Sarthe</strong>, dans la Section Opérationnelle de Lutte Contre les Cybermenaces (SOLC).</p>
                     <p>Intégré à l'équipe <strong>SIC</strong> (Systèmes d'Information et de Communication, 8 personnes), chargée de la maintenance des systèmes de communication, réseau, téléphonie, radio et informatique.</p>
                     <div class="doc-grid" style="margin-top: 1.2rem;">
-                        <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schemasii.png" target="_blank">
+                        <a class="doc-card" href="img/schemasii.png" target="_blank">
                             <span class="doc-icon">🏛️</span>
                             Schéma du SII
                         </a>
@@ -86,11 +81,11 @@
                         <span class="doc-icon">📋</span>
                         Cahier des charges
                     </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/schema_bdd.png" target="_blank">
+                    <a class="doc-card" href="img/schema_bdd.png" target="_blank">
                         <span class="doc-icon">🗄️</span>
                         Schéma base de données
                     </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/Portfolio/tout/projet/stage1erann/img/maquette_figma.pdf" target="_blank">
+                    <a class="doc-card" href="img/maquette_figma.pdf" target="_blank">
                         <span class="doc-icon">🎨</span>
                         Maquette Figma
                     </a>
