@@ -1,18 +1,21 @@
 document.addEventListener('DOMContentLoaded', function () {
 
     // === THEME TOGGLE ===
+    const savedTheme = (() => {
+        try { return localStorage.getItem('theme'); } catch { return null; }
+    })();
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+    document.body.classList.remove('light-theme', 'dark-theme');
+    document.body.classList.add(theme === 'dark' ? 'dark-theme' : 'light-theme');
+
     const themeToggle = document.querySelector('.theme-toggle');
     if (themeToggle) {
         themeToggle.addEventListener('click', function () {
             document.body.classList.toggle('light-theme');
             document.body.classList.toggle('dark-theme');
-            localStorage.setItem('theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light');
+            try { localStorage.setItem('theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light'); } catch {}
         });
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme === 'dark') {
-        document.body.classList.remove('light-theme');
-        document.body.classList.add('dark-theme');
     }
 
     // === MOBILE MENU ===
@@ -63,8 +66,12 @@ document.addEventListener('DOMContentLoaded', function () {
                 ctx.fillRect(0, 0, 1, 1);
                 const d = ctx.getImageData(0, 0, 1, 1).data;
                 ctx.clearRect(0, 0, 1, 1);
-                // If every channel is 0 the browser silently returned an empty bitmap
-                return d[0] === 0 && d[1] === 0 && d[2] === 0 && d[3] === 0;
+                // Brave randomise → la valeur ne correspondra pas à (100, 100, 100, 255)
+                const matches = d[0] > 90 && d[0] < 110 &&
+                                d[1] > 90 && d[1] < 110 &&
+                                d[2] > 90 && d[2] < 110 &&
+                                d[3] === 255;
+                return !matches;
             } catch (e) {
                 return true;
             }
@@ -167,7 +174,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // === SCROLL REVEAL ===
     const revealEls = document.querySelectorAll('.reveal');
     const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry, idx) => {
+        entries.forEach((entry) => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('revealed');
                 revealObserver.unobserve(entry.target);
