@@ -1,35 +1,16 @@
-<?php include '../../../lib/common.php'; ?>
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../../../style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
-    <title>Projets 1ère année | Gabriel Guery</title>
-</head>
-
-<body class="light-theme">
-    <canvas id="particles-canvas"></canvas>
-    <div id="scroll-progress"></div>
-    <header>
-        <div class="logo"><a href="../../../index.php">G</a></div>
-        <nav class="main-nav">
-            <a href="../../../index.php#projets-a">Projets</a>
-            <a href="../../../index.php#about-a">Compétences</a>
-            <a href="../../../index.php#Veille-a">Veilles</a>
-        </nav>
-        <?php include '../../../inc/barre.php'; ?>
-    </header>
+<?php
+$base = '../../';
+require __DIR__ . '/../../lib/common.php';
+$currentSlug = 'projets-bts';
+$pageTitle = "Projets BTS — M2L & Toiles Solidaires | " . SITE_AUTEUR;
+include __DIR__ . '/../../inc/header.php';
+?>
 
     <main class="project-page">
 
         <!-- ===== PROJET 1 : M2L ===== -->
         <div class="project-hero reveal">
-            <a class="project-breadcrumb" href="../../../index.php#projets-a">← Projets</a>
+            <a class="project-breadcrumb" href="../../index.php#projets">← Projets</a>
             <h1 class="project-hero-title">Informatisation M2L</h1>
             <div class="project-tags">
                 <span class="project-tag project-tag-role">Projet BTS</span>
@@ -68,15 +49,15 @@
             <section class="project-block reveal">
                 <h2 class="block-title"><span class="block-number">04</span> Réalisations</h2>
                 <div class="doc-grid">
-                    <a class="doc-card" href="https://docs.google.com/document/d/1gRn0DwwoTRtgSut9531JmwVI9qwX-Dt1/edit" target="_blank">
+                    <a class="doc-card" href="https://docs.google.com/document/d/1gRn0DwwoTRtgSut9531JmwVI9qwX-Dt1/edit" target="_blank" rel="noopener">
                         <span class="doc-icon">💻</span>
                         Devis matériel
                     </a>
-                    <a class="doc-card" href="https://docs.google.com/document/d/1NA7lz-r_LTmpKD5G43cNLgj3uClhFH_a/edit" target="_blank">
+                    <a class="doc-card" href="https://docs.google.com/document/d/1NA7lz-r_LTmpKD5G43cNLgj3uClhFH_a/edit" target="_blank" rel="noopener">
                         <span class="doc-icon">🗺️</span>
                         Feuille de route
                     </a>
-                    <a class="doc-card" href="https://docs.google.com/document/d/17E98uR0ReY2JtATKQoStwSDeZ49-FHsk/edit" target="_blank">
+                    <a class="doc-card" href="https://docs.google.com/document/d/17E98uR0ReY2JtATKQoStwSDeZ49-FHsk/edit" target="_blank" rel="noopener">
                         <span class="doc-icon">📄</span>
                         Rendu final
                     </a>
@@ -98,7 +79,7 @@
             <section class="project-block reveal">
                 <h2 class="block-title"><span class="block-number">06</span> Compétences validées</h2>
                 <div class="competences-grid">
-                    <a class="competence-card" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit" target="_blank">
+                    <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
                         <div class="comp-code">B1.1</div>
                         <div class="comp-title">Gérer le patrimoine informatique</div>
                         <ul>
@@ -158,19 +139,19 @@
             <section class="project-block reveal">
                 <h2 class="block-title"><span class="block-number">04</span> Réalisations</h2>
                 <div class="doc-grid">
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/accueil.png" target="_blank">
+                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/accueil.png" target="_blank" rel="noopener">
                         <span class="doc-icon">🎨</span>
                         Maquette Figma
                     </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/charte_graphique.png" target="_blank">
+                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/charte_graphique.png" target="_blank" rel="noopener">
                         <span class="doc-icon">🖌️</span>
                         Charte graphique
                     </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/plantUmL/schema_bdd.png" target="_blank">
+                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/plantUmL/schema_bdd.png" target="_blank" rel="noopener">
                         <span class="doc-icon">🗄️</span>
                         Schéma BDD
                     </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/src/" target="_blank">
+                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/src/" target="_blank" rel="noopener">
                         <span class="doc-icon">🌐</span>
                         Site web
                     </a>
@@ -192,7 +173,7 @@
             <section class="project-block reveal">
                 <h2 class="block-title"><span class="block-number">06</span> Compétences validées</h2>
                 <div class="competences-grid">
-                    <a class="competence-card" href="https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit" target="_blank">
+                    <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
                         <div class="comp-code">B1.3</div>
                         <div class="comp-title">Développement de la présence en ligne de l'organisation</div>
                         <ul>
@@ -205,42 +186,8 @@
 
         </div>
 
-        <!-- ===== AUTRES PROJETS ===== -->
-        <section class="related-projects reveal">
-            <h2 class="section-title">Autres Projets</h2>
-            <div class="card-container">
-                <a class="project-card" href="../portefolio/alternance.php">
-                    <div class="card-inner">
-                        <h3>PMB Services</h3>
-                        <div class="card-hover">Alternance</div>
-                    </div>
-                </a>
-                <a class="project-card" href="../stage1erann/stagun.php">
-                    <div class="card-inner">
-                        <h3>Gendarmerie Départementale de la Sarthe</h3>
-                        <div class="card-hover">Stage 1ère année BTS</div>
-                    </div>
-                </a>
-                <a class="project-card" href="../image_organisation/image_organisation.php">
-                    <div class="card-inner">
-                        <h3>Classificateur d'image</h3>
-                        <div class="card-hover">Classificateur d'images avec IA</div>
-                    </div>
-                </a>
-            </div>
-        </section>
+<?php include __DIR__ . '/../../inc/related-projects.php'; ?>
 
     </main>
 
-    <footer>
-        <div class="footer-wave">
-            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
-                <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
-            </svg>
-        </div>
-        <div class="footer-content">© 2025 Gabriel Guery</div>
-    </footer>
-
-    <script src="../../../main.js"></script>
-</body>
-</html>
+<?php include __DIR__ . '/../../inc/footer.php'; ?>

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Running the site
 
-This is a static PHP portfolio with no build step. Serve it with a local PHP server:
+Static PHP portfolio, no build step:
 
 ```bash
 php -S localhost:8000
@@ -14,31 +14,31 @@ Then visit `http://localhost:8000/index.php`.
 
 ## Architecture
 
-The site is a multi-page PHP portfolio with a single shared stylesheet (`style.css`) and script (`main.js`).
+```
+index.php                 homepage (#projets, #competences, #certifications, #veilles)
+style.css / main.js       single shared stylesheet and script
+favicon.svg
+lib/common.php            config + data: $projets, $veilles, SITE_AUTEUR, LIEN_COMPETENCES, e(), veilleSuivante()
+inc/header.php            <!DOCTYPE> → </header> (needs $base, $pageTitle, optional $bodyClass)
+inc/footer.php            <footer> → </html> (needs $base)
+inc/theme-toggle.php      theme toggle button
+inc/project-cards.php     project card grid built from $projets (skips $currentSlug)
+inc/related-projects.php  "Autres projets" section for project pages
+inc/veille.php            template shared by all veille pages
+assets/                   CV + certificats/
+projets/<slug>/index.php  one folder per project, local files in img/ (sources/ for .md/.puml)
+veilles/<slug>/index.php  sets variables then includes inc/veille.php
+```
 
-**Entry point:** `index.php` — the homepage with sections for projects, skills, certifications, and tech watches (veilles).
+**Page pattern:** set `$base` (`''` at root, `'../../'` in `projets/*` and `veilles/*`), `require lib/common.php`, set `$pageTitle` (and `$currentSlug`), include `inc/header.php`, write `<main>`, include `inc/footer.php`.
 
-**Shared includes:**
-- `inc/barre.php` — the theme toggle button, included in every page's `<header>`
-- `lib/common.php` — session start, error config, and cookie-based theme tracking; included at the top of all sub-pages
-- `lib/track.php` — page tracking logic called by `common.php`
+**Adding a project:** create `projets/<slug>/index.php` from an existing project page and add an entry to `$projets` in `lib/common.php` — homepage and "Autres projets" cards update automatically. Same for veilles with `$veilles`.
 
-**Sub-pages** all live under `tout/` and follow a consistent pattern:
-- Include `lib/common.php` at the very top
-- Link back to `style.css` and `main.js` via relative paths (`../../../`)
-- Use `<body class="light-theme">` as default; theme toggling is handled by `main.js` via `localStorage`
-
-**Content structure:**
-- `tout/projet/` — individual project pages (alternance, BTS project, stage, image classifier)
-- `tout/Veille/` — tech watch pages (Cybersecurity, AGI/SLAM, Quantum computing)
-- `tout/img/` — shared assets (CV PDF, social icons, certificates)
-
-**Theme system:** Two CSS classes (`light-theme` / `dark-theme`) on `<body>`. CSS variables in `:root` define both palettes. `main.js` persists the choice to `localStorage`. `lib/common.php` also reads a `theme` cookie for server-side awareness (legacy from the `ancienne-v/` version).
-
-**`ancienne-v/`** — archived old version of the site (PHP with cookie-based theming). Not actively maintained.
+**Theme system:** `light-theme` / `dark-theme` class on `<body>`, CSS variables in `:root`. `main.js` persists the choice in `localStorage` (falls back to `prefers-color-scheme`).
 
 ## Conventions
 
-- All internal links use Windows-style backslashes in `index.php` (e.g., `tout\img\CVGABRIEL.pdf`). On Linux these may not resolve correctly — prefer forward slashes when editing links.
-- Sub-pages navigate back to homepage sections using fragment URLs like `../../../index.php#projets-a`.
-- Dark theme CSS rules are duplicated per-component (no CSS nesting or variables for dark overrides) — follow the same pattern when adding new components.
+- File, folder and image names: lowercase kebab-case, no spaces (e.g. `schema-bdd-pmb.png`).
+- Use relative links to local files, never absolute `etu.bts-malraux72.net` URLs to this site.
+- Section anchors on the homepage: `#projets`, `#competences`, `#certifications`, `#veilles`.
+- Dark theme CSS rules are duplicated per component (`.light-theme .x` / `.dark-theme .x`) — follow the same pattern for new components.
