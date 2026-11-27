@@ -58,11 +58,11 @@ include __DIR__ . '/../../inc/header.php';
                 </a>
                 <div class="doc-grid" style="margin-top: 1.2rem;">
                     <a class="doc-card" href="https://gabricode-image-organisation.hf.space/" target="_blank" rel="noopener">
-                        <span class="doc-icon">🚀</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Démo Hugging Face
                     </a>
                     <a class="doc-card" href="https://github.com/Gabricode5/IMAGE_ORGANISATION" target="_blank" rel="noopener">
-                        <span class="doc-icon">💻</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Code source GitHub
                     </a>
                 </div>

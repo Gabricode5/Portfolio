@@ -50,15 +50,15 @@ include __DIR__ . '/../../inc/header.php';
                 <h2 class="block-title"><span class="block-number">04</span> Réalisations</h2>
                 <div class="doc-grid">
                     <a class="doc-card" href="https://docs.google.com/document/d/1gRn0DwwoTRtgSut9531JmwVI9qwX-Dt1/edit" target="_blank" rel="noopener">
-                        <span class="doc-icon">💻</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Devis matériel
                     </a>
                     <a class="doc-card" href="https://docs.google.com/document/d/1NA7lz-r_LTmpKD5G43cNLgj3uClhFH_a/edit" target="_blank" rel="noopener">
-                        <span class="doc-icon">🗺️</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Feuille de route
                     </a>
                     <a class="doc-card" href="https://docs.google.com/document/d/17E98uR0ReY2JtATKQoStwSDeZ49-FHsk/edit" target="_blank" rel="noopener">
-                        <span class="doc-icon">📄</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Rendu final
                     </a>
                 </div>
@@ -140,7 +140,7 @@ include __DIR__ . '/../../inc/header.php';
                 <h2 class="block-title"><span class="block-number">04</span> Réalisations</h2>
                 <div class="doc-grid">
                     <a class="doc-card" href="img/charte-graphique-toiles-solidaires.webp" target="_blank">
-                        <span class="doc-icon">🖌️</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Charte graphique
                     </a>
                 </div>

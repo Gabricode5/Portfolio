@@ -33,9 +33,11 @@ veilles/<slug>/index.php  sets variables then includes inc/veille.php
 
 **Page pattern:** set `$base` (`''` at root, `'../../'` in `projets/*` and `veilles/*`), `require lib/common.php`, set `$pageTitle` (and `$currentSlug`), include `inc/header.php`, write `<main>`, include `inc/footer.php`.
 
-**Adding a project:** create `projets/<slug>/index.php` from an existing project page and add an entry to `$projets` in `lib/common.php` — homepage and "Autres projets" cards update automatically. Same for veilles with `$veilles`. Experiences (alternances, stages) go in `$experiences` for the parcours timeline (detail page linked via `lien`); if they have a detail page, also add them to `$projets` so they appear as cards.
+**Adding a project:** create `projets/<slug>/index.php` from an existing project page and add an entry to `$projets` in `lib/common.php` (with `image`, a thumbnail from the project's `img/`; add `'cadrage' => 'contain'` for small or very wide images) — homepage and "Autres projets" cards update automatically. Same for veilles with `$veilles`. Experiences (alternances, stages) go in `$experiences` for the parcours timeline (detail page linked via `lien`); if they have a detail page, also add them to `$projets` so they appear as cards.
 
-**Theme system:** `light-theme` / `dark-theme` class on `<body>`, CSS variables in `:root`. `main.js` persists the choice in `localStorage` (falls back to `prefers-color-scheme`).
+**Theme system:** `light-theme` / `dark-theme` class on `<body>`. Each class only redefines the colour tokens (`--bg`, `--surface`, `--raised`, `--text`, `--text-2`, `--text-3`, `--line`, `--accent`…); components use the tokens and are written once. An inline script in `inc/header.php` applies the saved theme before first paint; `main.js` handles the toggle and persists it in `localStorage` (falls back to `prefers-color-scheme`).
+
+**Design direction:** indigo accent on a light blue-white background (light), cyan on near-black navy (dark); "AI" background kept on purpose: particle canvas (`main.js`, colour from `--particle`), dot grid and two blurred orbs (`.hero-orb`). IBM Plex Sans + IBM Plex Mono (mono for dates and meta). Weights 400–600, sentence case, no emoji, no gradient text. Spacing on a 4px grid; radii 6 (tags) / 10 (buttons, rows) / 14 (cards).
 
 **Association page (`projets/college-neurodiversite/`):** the association is named (`ASSO_NOM_AUTORISE = true`). Set it to false in `lib/common.php` to hide the name, production site and GitHub links; screenshots in `img/` are cropped to hide the logo (re-copy the originals from the association repo once authorised). `$engagements` feeds the "Engagement associatif" timeline; `'fin' => null` means ongoing.
 
@@ -46,4 +48,5 @@ veilles/<slug>/index.php  sets variables then includes inc/veille.php
 - File, folder and image names: lowercase kebab-case, no spaces (e.g. `schema-bdd-pmb.png`).
 - Use relative links to local files, never absolute `etu.bts-malraux72.net` URLs to this site.
 - Section anchors on the homepage: `#parcours`, `#projets`, `#competences`, `#certifications`, `#veilles`.
-- Dark theme CSS rules are duplicated per component (`.light-theme .x` / `.dark-theme .x`) — follow the same pattern for new components.
+- New components use the theme tokens, never hard-coded colours; only add a `.dark-theme .x` override when a token can't express it (e.g. `.project-logo`).
+- Document links in project pages use `.doc-card` with the arrow SVG `.doc-icon` (no emoji).

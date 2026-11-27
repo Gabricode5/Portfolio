@@ -100,39 +100,52 @@ $engagements = [
     ],
 ];
 
-/** Projets affichés sur l'accueil et dans « Autres projets ». */
+/**
+ * Projets affichés sur l'accueil et dans « Autres projets ».
+ * 'image' : vignette de la carte, dans projets/<slug>/img/.
+ * 'cadrage' => 'contain' : affiche l'image entière (petites images, schémas larges).
+ */
 $projets = [
     'tiqia-support-ia' => [
         'titre'      => 'Tiqia, support client IA',
         'sousTitre'  => 'Projet école puis personnel',
+        'image'      => 'video-presentation-apercu.jpg',
     ],
     'embedding-lab' => [
         'titre'      => 'Embedding Lab',
         'sousTitre'  => 'Piscine Lab IA',
+        'image'      => 'interface-comparaison.webp',
     ],
     'detection-posture-ia' => [
         'titre'      => 'BOB, analyse de posture',
         'sousTitre'  => 'Projet école',
+        'image'      => 'squelettes-33-points.webp',
     ],
     'college-neurodiversite' => [
         'titre'      => ASSO_NOM_AUTORISE ? ASSO_NOM : 'Site associatif accessible',
         'sousTitre'  => 'Site web associatif',
+        'image'      => 'pedagogie-cartes.webp',
     ],
     'classificateur-images' => [
         'titre'      => "Classificateur d'images IA",
         'sousTitre'  => 'Projet personnel',
+        'image'      => 'interface-gradio.png',
     ],
     'alternance-pmb' => [
         'titre'      => 'PMB Services',
         'sousTitre'  => 'Alternance BTS SIO',
+        'image'      => 'schema-architecture.png',
     ],
     'stage-gendarmerie' => [
         'titre'      => 'Gendarmerie de la Sarthe',
         'sousTitre'  => 'Stage BTS SIO',
+        'image'      => 'schema-sii.png',
     ],
     'projets-bts' => [
         'titre'      => 'M2L & Toiles Solidaires',
         'sousTitre'  => 'Projets BTS SIO',
+        'image'      => 'charte-graphique-toiles-solidaires.webp',
+        'cadrage'    => 'contain',
     ],
 ];
 

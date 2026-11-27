@@ -27,11 +27,11 @@ include __DIR__ . '/../../inc/header.php';
                     <p>En tant que membre du <strong>Pôle SAV</strong>, je suis chargé de répondre aux demandes des clients concernant les services qu'ils ont acquis — gestion des tickets, questions techniques et besoins d'assistance.</p>
                     <div class="doc-grid" style="margin-top: 1.2rem;">
                         <a class="doc-card" href="img/schema-structure-interne.png" target="_blank" rel="noopener">
-                            <span class="doc-icon">🏢</span>
+                            <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                             Schéma structure interne
                         </a>
                         <a class="doc-card" href="img/schema-bdd-pmb.png" target="_blank" rel="noopener">
-                            <span class="doc-icon">🗄️</span>
+                            <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                             Schéma BDD PMB
                         </a>
                     </div>
@@ -123,19 +123,19 @@ include __DIR__ . '/../../inc/header.php';
                 <h2 class="block-title"><span class="block-number">03</span> Réalisations</h2>
                 <div class="doc-grid">
                     <a class="doc-card" href="img/cahier-des-charges.pdf" target="_blank" rel="noopener">
-                        <span class="doc-icon">📋</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Cahier des charges
                     </a>
                     <a class="doc-card" href="img/schema-architecture.png" target="_blank" rel="noopener">
-                        <span class="doc-icon">🗺️</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Schéma architecture
                     </a>
                     <a class="doc-card" href="img/diagramme-classes.png" target="_blank" rel="noopener">
-                        <span class="doc-icon">📐</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Diagramme de classe
                     </a>
                     <a class="doc-card" href="img/maquette-intelligator.pdf" target="_blank" rel="noopener">
-                        <span class="doc-icon">🎨</span>
+                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                         Maquette Intelligator
                     </a>
                 </div>
