@@ -1,16 +1,16 @@
 <?php
 $base = '';
 require __DIR__ . '/lib/common.php';
-$pageTitle = 'Gabriel Guery | Développeur IA & Web';
+$pageTitle = 'Gabriel Guery | Élève ingénieur IA';
 include __DIR__ . '/inc/header.php';
 ?>
 
     <main>
         <section class="hero-section">
             <div class="hero-content">
-                <h1 class="visually-hidden">Portfolio Gabriel Guery - Développeur IA &amp; Web</h1>
+                <h1 class="visually-hidden">Portfolio Gabriel Guery - Élève ingénieur IA</h1>
                 <h2 class="hero-title">Bonjour, je m'appelle<br><span class="typewriter-text hero-name-gradient" data-text="Gabriel">Gabriel</span></h2>
-                <p class="hero-subtitle"><span class="hero-tag">// </span>Développeur IA &amp; Web</p>
+                <p class="hero-subtitle"><span class="hero-tag">// </span>Élève ingénieur IA</p>
                 <div class="social-links">
                     <a href="https://github.com/Gabricode5" target="_blank" rel="noopener">GitHub</a>
                     <a href="https://www.linkedin.com/in/gabriel-guery-245717290/" target="_blank" rel="noopener">LinkedIn</a>
@@ -19,9 +19,29 @@ include __DIR__ . '/inc/header.php';
                 </div>
             </div>
             <div class="hero-description">
-                <p>Actuellement en alternance chez Martin Technologies, je travaille sur l'intégration de solutions d'intelligence artificielle au sein de l'entreprise, spécialisée dans le secteur secondaire.</p>
-                <p>Étudiant à l'ECE Rennes, je poursuis un Bachelor « Développeur en Intelligence Artificielle », où je perfectionne mes compétences en développement, machine learning et innovation technologique.</p>
+                <p>Élève ingénieur à l'ECE Paris, je suis en alternance chez <strong>Thales</strong>.</p>
+                <p>Après un BTS SIO puis un Bachelor « Développeur en Intelligence Artificielle » à l'ECE Rennes, je poursuis en cycle ingénieur pour approfondir le machine learning, l'IA générative et le développement de systèmes fiables.</p>
                 <p>Enthousiasmé par la technologie, je souhaite contribuer à des projets ambitieux à fort impact social et technologique, combinant performance et innovation.</p>
+            </div>
+        </section>
+
+        <section id="parcours" class="parcours-section reveal">
+            <h2 class="section-title">Mon parcours</h2>
+            <div class="parcours-grid">
+                <div class="parcours-col">
+                    <h3 class="parcours-col-title">Expériences</h3>
+                    <?php $entrees = $experiences; include __DIR__ . '/inc/timeline.php'; ?>
+                </div>
+                <div class="parcours-stack">
+                    <div class="parcours-col">
+                        <h3 class="parcours-col-title">Formation</h3>
+                        <?php $entrees = $formations; include __DIR__ . '/inc/timeline.php'; ?>
+                    </div>
+                    <div class="parcours-col">
+                        <h3 class="parcours-col-title">Engagement associatif</h3>
+                        <?php $entrees = $engagements; include __DIR__ . '/inc/timeline.php'; ?>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -34,33 +54,38 @@ include __DIR__ . '/inc/header.php';
             <h2 class="section-title">Mes compétences</h2>
             <div class="skills-grid">
                 <div class="skills-category">
-                    <h3>Front-end</h3>
+                    <h3>IA &amp; Machine learning</h3>
                     <div class="skill-badges">
-                        <span class="skill-badge">HTML5</span>
-                        <span class="skill-badge">CSS3</span>
-                        <span class="skill-badge">Bootstrap</span>
-                        <span class="skill-badge">Vue.js</span>
-                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">PyTorch</span>
+                        <span class="skill-badge">Hugging Face</span>
+                        <span class="skill-badge">RAG</span>
+                        <span class="skill-badge">Embeddings</span>
+                        <span class="skill-badge">Mistral AI</span>
+                        <span class="skill-badge">Ollama</span>
+                        <span class="skill-badge">MediaPipe</span>
                     </div>
                 </div>
                 <div class="skills-category">
-                    <h3>Back-end</h3>
+                    <h3>Back-end &amp; données</h3>
                     <div class="skill-badges">
-                        <span class="skill-badge">PHP</span>
                         <span class="skill-badge">Python</span>
-                        <span class="skill-badge">Kotlin</span>
-                        <span class="skill-badge">SQL</span>
+                        <span class="skill-badge">FastAPI</span>
+                        <span class="skill-badge">PHP</span>
+                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">pgvector</span>
+                        <span class="skill-badge">MySQL</span>
                         <span class="skill-badge">REST API</span>
                     </div>
                 </div>
                 <div class="skills-category">
-                    <h3>IA &amp; Outils</h3>
+                    <h3>Front-end &amp; outils</h3>
                     <div class="skill-badges">
-                        <span class="skill-badge">Mistral AI</span>
-                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">Next.js</span>
+                        <span class="skill-badge">TypeScript</span>
+                        <span class="skill-badge">Vue.js</span>
+                        <span class="skill-badge">Streamlit</span>
                         <span class="skill-badge">Docker</span>
-                        <span class="skill-badge">MySQL</span>
-                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">Git</span>
                         <span class="skill-badge">Figma</span>
                     </div>
                 </div>

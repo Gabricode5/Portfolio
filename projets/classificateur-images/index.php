@@ -52,7 +52,10 @@ include __DIR__ . '/../../inc/header.php';
 
             <section class="project-block reveal">
                 <h2 class="block-title"><span class="block-number">04</span> Interface & Démonstration</h2>
-                <img src="img/interface-gradio.png" alt="Aperçu interface Gradio" class="project-image">
+                <a class="browser-frame" href="img/interface-gradio.png" target="_blank" style="max-width: 760px; margin: 0 auto;">
+                    <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">gabricode-image-organisation.hf.space</span></div>
+                    <img src="img/interface-gradio.png" alt="Interface Gradio du classificateur d'images" loading="lazy">
+                </a>
                 <div class="doc-grid" style="margin-top: 1.2rem;">
                     <a class="doc-card" href="https://gabricode-image-organisation.hf.space/" target="_blank" rel="noopener">
                         <span class="doc-icon">🚀</span>

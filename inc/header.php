@@ -22,6 +22,7 @@ $lienAccueil = $estAccueil ? '' : $base . 'index.php';
     <header>
         <div class="logo"><a href="<?= $base ?>index.php">G</a></div>
         <nav class="main-nav">
+            <a href="<?= $lienAccueil ?>#parcours">Parcours</a>
             <a href="<?= $lienAccueil ?>#projets">Projets</a>
             <a href="<?= $lienAccueil ?>#competences">Compétences</a>
             <a href="<?= $lienAccueil ?>#certifications">Certifications</a>

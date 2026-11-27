@@ -139,21 +139,9 @@ include __DIR__ . '/../../inc/header.php';
             <section class="project-block reveal">
                 <h2 class="block-title"><span class="block-number">04</span> Réalisations</h2>
                 <div class="doc-grid">
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/accueil.png" target="_blank" rel="noopener">
-                        <span class="doc-icon">🎨</span>
-                        Maquette Figma
-                    </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/maquette/charte_graphique.png" target="_blank" rel="noopener">
+                    <a class="doc-card" href="img/charte-graphique-toiles-solidaires.webp" target="_blank">
                         <span class="doc-icon">🖌️</span>
                         Charte graphique
-                    </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/plantUmL/schema_bdd.png" target="_blank" rel="noopener">
-                        <span class="doc-icon">🗄️</span>
-                        Schéma BDD
-                    </a>
-                    <a class="doc-card" href="https://etu.bts-malraux72.net/~g.guery/E6/app1/siteAspin/src/" target="_blank" rel="noopener">
-                        <span class="doc-icon">🌐</span>
-                        Site web
                     </a>
                 </div>
             </section>

@@ -14,7 +14,7 @@ include __DIR__ . '/../../inc/header.php';
             <h1 class="project-hero-title">PMB Services — SAV</h1>
             <div class="project-tags">
                 <span class="project-tag project-tag-role">Alternance</span>
-                <span class="project-tag project-tag-date">2ème année BTS SIO · 15 juillet – janvier</span>
+                <span class="project-tag project-tag-date">Juil. 2024 – janv. 2025 · BTS SIO</span>
             </div>
         </div>
 
@@ -83,7 +83,7 @@ include __DIR__ . '/../../inc/header.php';
             <h1 class="project-hero-title">PMB Services — DEV</h1>
             <div class="project-tags">
                 <span class="project-tag project-tag-role">Alternance</span>
-                <span class="project-tag project-tag-date">2ème année BTS SIO</span>
+                <span class="project-tag project-tag-date">Janv. – juil. 2025 · BTS SIO</span>
             </div>
         </div>
 
