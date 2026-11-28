@@ -77,8 +77,6 @@ $formations = [
         'format'  => 'annee',
         'poste'   => 'BTS Services Informatiques aux Organisations (SIO)',
         'structure' => 'Lycée André Malraux, Allonnes',
-        'lien'    => 'projets/projets-bts/index.php',
-        'libelleLien' => 'Projets de BTS',
     ],
 ];
 
@@ -103,49 +101,49 @@ $engagements = [
 /**
  * Projets affichés sur l'accueil et dans « Autres projets ».
  * 'image' : vignette de la carte, dans projets/<slug>/img/.
- * 'cadrage' => 'contain' : affiche l'image entière (petites images, schémas larges).
+ * 'cadrage' => 'contain' : affiche l'image entière (petites images, schémas larges) ;
+ *            'logo' : logo centré sur fond blanc, avec de la marge ;
+ *            'logo-sombre' : idem sur fond sombre (logo clair).
  */
 $projets = [
     'tiqia-support-ia' => [
         'titre'      => 'Tiqia, support client IA',
         'sousTitre'  => 'Projet école puis personnel',
-        'image'      => 'video-presentation-apercu.jpg',
+        'image'      => 'logo-tiqia-blanc.webp',
+        'cadrage'    => 'logo-sombre',
     ],
     'embedding-lab' => [
         'titre'      => 'Embedding Lab',
         'sousTitre'  => 'Piscine Lab IA',
-        'image'      => 'interface-comparaison.webp',
+        'image'      => 'illustration-embedding-lab.webp',
     ],
     'detection-posture-ia' => [
         'titre'      => 'BOB, analyse de posture',
         'sousTitre'  => 'Projet école',
-        'image'      => 'squelettes-33-points.webp',
+        'image'      => 'illustration-bob.webp',
+    ],
+    'pausa' => [
+        'titre'      => 'Pausa, compagnon émotionnel',
+        'sousTitre'  => 'Projet entrepreneurial',
+        'image'      => 'vignette-pausa.webp',
     ],
     'college-neurodiversite' => [
         'titre'      => ASSO_NOM_AUTORISE ? ASSO_NOM : 'Site associatif accessible',
         'sousTitre'  => 'Site web associatif',
-        'image'      => 'pedagogie-cartes.webp',
-    ],
-    'classificateur-images' => [
-        'titre'      => "Classificateur d'images IA",
-        'sousTitre'  => 'Projet personnel',
-        'image'      => 'interface-gradio.png',
+        'image'      => 'logo-neurohub.webp',
+        'cadrage'    => 'logo',
     ],
     'alternance-pmb' => [
         'titre'      => 'PMB Services',
         'sousTitre'  => 'Alternance BTS SIO',
-        'image'      => 'schema-architecture.png',
+        'image'      => 'logo-pmb.webp',
+        'cadrage'    => 'logo',
     ],
     'stage-gendarmerie' => [
         'titre'      => 'Gendarmerie de la Sarthe',
         'sousTitre'  => 'Stage BTS SIO',
-        'image'      => 'schema-sii.png',
-    ],
-    'projets-bts' => [
-        'titre'      => 'M2L & Toiles Solidaires',
-        'sousTitre'  => 'Projets BTS SIO',
-        'image'      => 'charte-graphique-toiles-solidaires.webp',
-        'cadrage'    => 'contain',
+        'image'      => 'logo-gendarmerie.webp',
+        'cadrage'    => 'logo',
     ],
 ];
 

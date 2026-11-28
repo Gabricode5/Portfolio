@@ -4,12 +4,12 @@
  * Utilise $projets et $base (lib/common.php) ; exclut $currentSlug s'il est défini.
  */
 ?>
-<div class="card-container">
+<div class="card-container project-grid<?= isset($currentSlug) ? '' : ' has-featured' ?>">
 <?php foreach ($projets as $slug => $projet): ?>
 <?php if (isset($currentSlug) && $slug === $currentSlug) continue; ?>
     <a class="project-card" href="<?= $base ?>projets/<?= $slug ?>/index.php">
 <?php if (!empty($projet['image'])): ?>
-        <div class="card-media<?= ($projet['cadrage'] ?? '') === 'contain' ? ' is-contain' : '' ?>">
+        <div class="card-media<?= !empty($projet['cadrage']) ? ' is-' . e($projet['cadrage']) : '' ?>">
             <img src="<?= $base ?>projets/<?= $slug ?>/img/<?= e($projet['image']) ?>" alt="" loading="lazy">
         </div>
 <?php endif; ?>

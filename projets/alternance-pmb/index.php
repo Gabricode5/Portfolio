@@ -4,68 +4,64 @@ require __DIR__ . '/../../lib/common.php';
 $currentSlug = 'alternance-pmb';
 $pageTitle = "Alternance PMB Services | " . SITE_AUTEUR;
 include __DIR__ . '/../../inc/header.php';
+$iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
 ?>
 
     <main class="project-page">
 
         <!-- ===== PROJET 1 : PMB SAV ===== -->
-        <div class="project-hero reveal">
+        <div class="project-hero">
             <a class="project-breadcrumb" href="../../index.php#projets">← Projets</a>
             <h1 class="project-hero-title">PMB Services — SAV</h1>
             <div class="project-tags">
                 <span class="project-tag project-tag-role">Alternance</span>
                 <span class="project-tag project-tag-date">Juil. 2024 – janv. 2025 · BTS SIO</span>
             </div>
+            <p class="project-lead">Assistance technique aux clients de PMB, un logiciel libre de gestion documentaire : tickets, questions techniques et demandes d'évolution.</p>
+            <ul class="project-stack" aria-label="Outils">
+                <li class="skill-badge">MyPMB</li>
+                <li class="skill-badge">PMBpro</li>
+                <li class="skill-badge">PhpMyAdmin</li>
+                <li class="skill-badge">SQL</li>
+            </ul>
         </div>
 
-        <div class="project-layout">
+        <div class="project-sections">
 
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">01</span> Contexte & Objectifs</h2>
+            <section class="project-section">
+                <h2 class="block-title"><span class="block-number">01</span> Le contexte</h2>
                 <div class="block-content">
-                    <p>J'effectue mon alternance au sein de l'entreprise <strong>PMB Services</strong>, qui édite et développe PMB, un outil de référence de gestion documentaire 100 % libre.</p>
-                    <p>En tant que membre du <strong>Pôle SAV</strong>, je suis chargé de répondre aux demandes des clients concernant les services qu'ils ont acquis — gestion des tickets, questions techniques et besoins d'assistance.</p>
-                    <div class="doc-grid" style="margin-top: 1.2rem;">
-                        <a class="doc-card" href="img/schema-structure-interne.png" target="_blank" rel="noopener">
-                            <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                            Schéma structure interne
-                        </a>
-                        <a class="doc-card" href="img/schema-bdd-pmb.png" target="_blank" rel="noopener">
-                            <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                            Schéma BDD PMB
-                        </a>
-                    </div>
+                    <p>J'ai effectué mon alternance au sein de l'entreprise <strong>PMB Services</strong>, qui édite et développe PMB, un outil de référence de gestion documentaire 100 % libre.</p>
+                    <p>En tant que membre du <strong>Pôle SAV</strong>, j'étais chargé de répondre aux demandes des clients concernant les services qu'ils ont acquis : gestion des tickets, questions techniques et besoins d'assistance.</p>
+                </div>
+                <h3 class="block-heading">Documents</h3>
+                <div class="doc-grid">
+                    <a class="doc-card" href="img/schema-structure-interne.png" target="_blank" rel="noopener">
+                        <?= $iconeLien ?>
+                        Schéma de la structure interne
+                    </a>
+                    <a class="doc-card" href="img/schema-bdd-pmb.png" target="_blank" rel="noopener">
+                        <?= $iconeLien ?>
+                        Schéma de la base PMB
+                    </a>
                 </div>
             </section>
 
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">02</span> Outils utilisés</h2>
-                <div class="skill-badges" style="justify-content: flex-start;">
-                    <span class="skill-badge">MyPMB</span>
-                    <span class="skill-badge">PMBpro</span>
-                    <span class="skill-badge">PhpMyAdmin</span>
-                    <span class="skill-badge">SQL</span>
-                </div>
-            </section>
-
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">03</span> Ressenti Personnel</h2>
+            <section class="project-section">
+                <h2 class="block-title"><span class="block-number">02</span> Ce que j'en retiens</h2>
                 <div class="block-content">
-                    <p>Travailler au Pôle SAV a été une expérience très enrichissante. J'ai découvert les enjeux liés à la gestion des demandes clients et l'importance d'un service d'assistance technique efficace.</p>
+                    <p>Le Pôle SAV m'a fait découvrir les enjeux de la gestion des demandes clients et ce qu'exige un service d'assistance technique efficace.</p>
                     <ul>
-                        <li>Développement de mes compétences en <strong>communication</strong> lors des échanges clients.</li>
-                        <li>Expérience concrète dans la gestion des <strong>priorités et des urgences</strong>.</li>
-                        <li>Prise de conscience de l'importance de la <strong>collaboration inter-pôles</strong>.</li>
+                        <li><strong>Communication</strong> : expliquer clairement une solution à un client.</li>
+                        <li><strong>Priorités et urgences</strong> : trier et traiter les tickets selon leur impact.</li>
+                        <li><strong>Collaboration inter-pôles</strong> : savoir quand et à qui transmettre une demande.</li>
                     </ul>
                 </div>
-            </section>
-
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">04</span> Compétences validées</h2>
-                <div class="competences-grid">
+                <h3 class="block-heading">Compétences du référentiel BTS SIO</h3>
+                <div class="competences-grid is-grid">
                     <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
                         <div class="comp-code">B1.2</div>
-                        <div class="comp-title">Réponse aux incidents et aux demandes d'assistance et d'évolution</div>
+                        <div class="comp-title">Répondre aux incidents et aux demandes d'assistance et d'évolution</div>
                         <ul>
                             <li>Traiter les demandes concernant les applications</li>
                             <li>Collecter, suivre et orienter des demandes</li>
@@ -79,91 +75,89 @@ include __DIR__ . '/../../inc/header.php';
         <hr class="project-divider">
 
         <!-- ===== PROJET 2 : PMB DEV ===== -->
-        <div class="project-hero reveal">
-            <h1 class="project-hero-title">PMB Services — DEV</h1>
+        <div class="project-hero">
+            <h2 class="project-hero-title">PMB Services — DEV</h2>
             <div class="project-tags">
                 <span class="project-tag project-tag-role">Alternance</span>
                 <span class="project-tag project-tag-date">Janv. – juil. 2025 · BTS SIO</span>
             </div>
+            <p class="project-lead">Une application web d'IA pour exploiter les bases de connaissances internes : aider le support à diagnostiquer, retrouver l'information et rédiger les réponses.</p>
+            <ul class="project-stack" aria-label="Technologies">
+                <li class="skill-badge">PHP</li>
+                <li class="skill-badge">Vue.js</li>
+                <li class="skill-badge">Fat-Free</li>
+                <li class="skill-badge">JSON</li>
+                <li class="skill-badge">MySQL</li>
+                <li class="skill-badge">MariaDB</li>
+                <li class="skill-badge">Mistral AI</li>
+                <li class="skill-badge">Figma</li>
+                <li class="skill-badge">Beesbusy</li>
+            </ul>
         </div>
 
-        <div class="project-layout">
+        <section class="project-showcase is-narrow" aria-label="Architecture">
+            <figure class="project-figure">
+                <a href="img/schema-architecture.png" target="_blank"><img src="img/schema-architecture.png" alt="Schéma d'architecture de l'application" class="project-image" loading="lazy"></a>
+                <figcaption>Architecture de l'application.</figcaption>
+            </figure>
+        </section>
 
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">01</span> Contexte & Objectifs</h2>
+        <div class="project-sections">
+
+            <section class="project-section">
+                <h2 class="block-title"><span class="block-number">01</span> Le problème</h2>
                 <div class="block-content">
-                    <p class="block-heading">Application Web IA pour l'Exploitation des Bases de Connaissances Internes</p>
-                    <p>L'objectif est de créer un outil d'aide au diagnostic et de recherche d'information, destiné à soutenir l'assistance technique et à faciliter l'accès aux connaissances pour les collaborateurs.</p>
-                    <p>Actuellement, les informations sont stockées de façon désorganisée dans <strong>MyPMB</strong>, ce qui entraîne des recherches lentes et peu fluides.</p>
-                    <p><strong>Fonctionnalités clés :</strong></p>
+                    <p>Les informations du support étaient stockées de façon désorganisée dans <strong>MyPMB</strong>, ce qui rendait les recherches lentes et peu fluides.</p>
+                    <p>L'objectif : un outil d'aide au diagnostic et de recherche d'information, pour soutenir l'assistance technique et faciliter l'accès aux connaissances pour les collaborateurs.</p>
+                </div>
+            </section>
+
+            <section class="project-section">
+                <h2 class="block-title"><span class="block-number">02</span> Ce que j'ai construit</h2>
+                <div class="block-content">
                     <ul>
-                        <li><strong>Aide au diagnostic :</strong> analyse des symptômes et proposition de diagnostics.</li>
+                        <li><strong>Aide au diagnostic</strong> : analyse des symptômes et proposition de diagnostics.</li>
                         <li><strong>Recherche rapide</strong> dans les bases de connaissances internes.</li>
-                        <li><strong>Aide à la rédaction :</strong> génération et correction de réponses clients.</li>
+                        <li><strong>Aide à la rédaction</strong> : génération et correction de réponses clients.</li>
                     </ul>
                 </div>
-            </section>
-
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">02</span> Technologies utilisées</h2>
-                <div class="skill-badges" style="justify-content: flex-start;">
-                    <span class="skill-badge">PHP</span>
-                    <span class="skill-badge">Vue.js</span>
-                    <span class="skill-badge">Fat-Free</span>
-                    <span class="skill-badge">JSON</span>
-                    <span class="skill-badge">MySQL</span>
-                    <span class="skill-badge">MariaDB</span>
-                    <span class="skill-badge">Mistral AI</span>
-                    <span class="skill-badge">Figma</span>
-                    <span class="skill-badge">Beesbusy</span>
-                </div>
-            </section>
-
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">03</span> Réalisations</h2>
+                <h3 class="block-heading">Documents</h3>
                 <div class="doc-grid">
                     <a class="doc-card" href="img/cahier-des-charges.pdf" target="_blank" rel="noopener">
-                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                        <?= $iconeLien ?>
                         Cahier des charges
                     </a>
-                    <a class="doc-card" href="img/schema-architecture.png" target="_blank" rel="noopener">
-                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                        Schéma architecture
-                    </a>
                     <a class="doc-card" href="img/diagramme-classes.png" target="_blank" rel="noopener">
-                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                        Diagramme de classe
+                        <?= $iconeLien ?>
+                        Diagramme de classes
                     </a>
                     <a class="doc-card" href="img/maquette-intelligator.pdf" target="_blank" rel="noopener">
-                        <svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                        <?= $iconeLien ?>
                         Maquette Intelligator
                     </a>
                 </div>
             </section>
 
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">04</span> Ressenti Personnel</h2>
+            <section class="project-section">
+                <h2 class="block-title"><span class="block-number">03</span> Ce que j'en retiens</h2>
                 <div class="block-content">
-                    <p>Participer au développement d'une application web intégrant l'IA a été une opportunité unique pour approfondir mes compétences techniques et découvrir de nouvelles approches.</p>
+                    <p>Ce projet a été ma première intégration de l'IA dans une application web en entreprise.</p>
                     <ul>
-                        <li>Meilleure compréhension de l'<strong>intégration de l'IA</strong> dans une app web.</li>
-                        <li>Perfectionnement en <strong>PHP, Vue.js</strong> et le framework Fat-Free.</li>
-                        <li>Expérience concrète en <strong>conception de BDD relationnelles</strong> avec MariaDB.</li>
-                        <li>Maîtrise de <strong>Figma</strong> pour créer des interfaces utilisateur intuitives.</li>
+                        <li><strong>Intégration de l'IA</strong> dans une application web existante.</li>
+                        <li><strong>PHP, Vue.js</strong> et le framework Fat-Free.</li>
+                        <li><strong>Conception de bases relationnelles</strong> avec MariaDB.</li>
+                        <li><strong>Figma</strong> pour maquetter les interfaces avant de les développer.</li>
                     </ul>
                 </div>
-            </section>
-
-            <section class="project-block reveal">
-                <h2 class="block-title"><span class="block-number">05</span> Compétences validées</h2>
-                <div class="competences-grid">
+                <h3 class="block-heading">Compétences du référentiel BTS SIO</h3>
+                <div class="competences-grid is-grid">
                     <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
                         <div class="comp-code">B1.3.3</div>
                         <div class="comp-title">Participer à l'évolution d'un site Web exploitant les données de l'organisation</div>
                     </a>
                     <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
                         <div class="comp-code">B1.4</div>
-                        <div class="comp-title">Travail en mode projet</div>
+                        <div class="comp-title">Travailler en mode projet</div>
                         <ul>
                             <li>Analyser les objectifs et les modalités d'organisation d'un projet</li>
                             <li>Planifier les activités</li>

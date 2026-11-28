@@ -21,11 +21,31 @@ include __DIR__ . '/inc/header.php';
                 </div>
             </div>
             <figure class="hero-visual">
-                <a class="browser-frame" href="projets/embedding-lab/index.php">
-                    <span class="browser-bar"><i></i><i></i><i></i><span class="browser-url">embedding-lab · comparaison des encodeurs</span></span>
-                    <img src="projets/embedding-lab/img/interface-comparaison.webp" alt="Interface d'Embedding Lab comparant les résultats de deux encodeurs sur une même question" width="1600" height="931">
+                <p class="hero-visual-label">Projet à la une</p>
+                <a class="tiqia-preview" href="projets/tiqia-support-ia/index.php" aria-label="Aperçu de Tiqia : l'assistant répond à une question récurrente en citant sa source, puis transmet à un conseiller humain, avec le contexte, la demande qu'il ne peut pas traiter">
+                    <div class="tiqia-head" aria-hidden="true">
+                        <img src="projets/tiqia-support-ia/img/logo-tiqia-symbole.webp" alt="" width="28" height="28">
+                        <span class="tiqia-name">Tiqia</span>
+                        <span class="tiqia-sub">Assistant support</span>
+                    </div>
+                    <div class="tiqia-thread" aria-hidden="true">
+                        <p class="msg msg-user">Où en est ma commande ?</p>
+                        <div class="msg msg-bot">
+                            <p>Les commandes partent sous <b>48 h ouvrées</b>. Vous suivez la vôtre dans <b>Mon compte → Commandes</b>, avec le lien du transporteur.</p>
+                            <span class="msg-source">Source · FAQ livraison</span>
+                        </div>
+                        <p class="msg msg-user">Mon colis est arrivé abîmé, je voudrais un remboursement.</p>
+                        <div class="msg msg-bot">
+                            <p>Je ne peux pas traiter un remboursement moi-même. Je transmets votre demande à un conseiller, avec notre échange.</p>
+                            <span class="msg-escalade"><span class="status-dot"></span>Transmis à un conseiller · avec le contexte</span>
+                        </div>
+                    </div>
+                    <div class="tiqia-input" aria-hidden="true">Votre question</div>
                 </a>
-                <figcaption><span>Embedding Lab · oct. – nov. 2026</span><a href="projets/embedding-lab/index.php">Voir le projet →</a></figcaption>
+                <figcaption>
+                    <p class="hero-visual-text"><strong>Tiqia</strong>, l'assistant de support client que j'ai conçu : il répond aux questions récurrentes à partir de la documentation de l'entreprise, et passe la main à un humain quand il ne sait pas.</p>
+                    <span class="hero-visual-meta"><span>Chef de projet &amp; développeur · 2026</span><a href="projets/tiqia-support-ia/index.php">Voir le projet →</a></span>
+                </figcaption>
             </figure>
         </section>
 
