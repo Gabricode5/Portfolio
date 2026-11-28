@@ -13,7 +13,7 @@ include __DIR__ . '/../../inc/header.php';
             <h1 class="project-hero-title">Pausa — Compagnon émotionnel</h1>
             <div class="project-tags">
                 <span class="project-tag project-tag-role">Cofondateur</span>
-                <span class="project-tag project-tag-date">Projet entrepreneurial avec mon frère · présenté en bootcamp</span>
+                <span class="project-tag project-tag-date">Projet entrepreneurial avec mon frère · BootCamp IA/Data, Laval Mayenne Technopole</span>
             </div>
             <p class="project-lead">Un compagnon émotionnel pour les moments où ça ne va pas, quand consulter un professionnel n'est pas possible. Pour les particuliers, et pour les professionnels de santé qui suivent leurs patients entre les séances.</p>
             <ul class="project-stack" aria-label="Technologies">
@@ -83,11 +83,11 @@ include __DIR__ . '/../../inc/header.php';
             <section class="project-section">
                 <h2 class="block-title"><span class="block-number">03</span> Le bootcamp</h2>
                 <div class="block-content">
-                    <p>Nous avons présenté Pausa à la fin d'un bootcamp, avec un pitch couvrant le problème, la solution, le marché, le positionnement face aux applications existantes (Calm, Headspace, Petit Bambou) et le modèle économique.</p>
+                    <p>Nous avons présenté Pausa au <strong>BootCamp IA/Data organisé par Laval Mayenne Technopole</strong>, avec un pitch couvrant le problème, la solution, le marché, le positionnement face aux applications existantes (Calm, Headspace, Petit Bambou) et le modèle économique.</p>
                 </div>
                 <figure class="project-figure">
                     <a href="img/pitch-pausa.webp" target="_blank"><img src="img/pitch-pausa.webp" alt="Présentation de Pausa devant un écran affichant le titre du projet" class="project-image" loading="lazy"></a>
-                    <figcaption>Présentation de Pausa lors du bootcamp.</figcaption>
+                    <figcaption>Présentation de Pausa au BootCamp IA/Data de Laval Mayenne Technopole.</figcaption>
                 </figure>
                 <div class="gallery-duo">
                     <figure class="project-figure">

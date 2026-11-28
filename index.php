@@ -78,38 +78,56 @@ include __DIR__ . '/inc/header.php';
             <h2 class="section-title">Compétences</h2>
             <div class="skills-grid">
                 <div class="skills-category">
-                    <h3>IA &amp; Machine learning</h3>
+                    <h3>IA &amp; data</h3>
                     <div class="skill-badges">
+                        <span class="skill-badge">RAG</span>
+                        <span class="skill-badge">LLM</span>
+                        <span class="skill-badge">IA souveraine</span>
+                        <span class="skill-badge">Mistral AI</span>
+                        <span class="skill-badge">pgvector</span>
+                        <span class="skill-badge">Embeddings</span>
+                        <span class="skill-badge">Deep learning</span>
                         <span class="skill-badge">PyTorch</span>
                         <span class="skill-badge">Hugging Face</span>
-                        <span class="skill-badge">RAG</span>
-                        <span class="skill-badge">Embeddings</span>
-                        <span class="skill-badge">Mistral AI</span>
                         <span class="skill-badge">Ollama</span>
                         <span class="skill-badge">MediaPipe</span>
+                        <span class="skill-badge">Prompt engineering</span>
                     </div>
                 </div>
                 <div class="skills-category">
-                    <h3>Back-end &amp; données</h3>
+                    <h3>Langages</h3>
                     <div class="skill-badges">
                         <span class="skill-badge">Python</span>
-                        <span class="skill-badge">FastAPI</span>
+                        <span class="skill-badge">SQL</span>
+                        <span class="skill-badge">C++</span>
+                        <span class="skill-badge">C#</span>
+                        <span class="skill-badge">R</span>
+                        <span class="skill-badge">TypeScript</span>
                         <span class="skill-badge">PHP</span>
-                        <span class="skill-badge">PostgreSQL</span>
-                        <span class="skill-badge">pgvector</span>
-                        <span class="skill-badge">MySQL</span>
-                        <span class="skill-badge">REST API</span>
                     </div>
                 </div>
                 <div class="skills-category">
-                    <h3>Front-end &amp; outils</h3>
+                    <h3>Web &amp; frameworks</h3>
                     <div class="skill-badges">
+                        <span class="skill-badge">FastAPI</span>
+                        <span class="skill-badge">Node.js</span>
                         <span class="skill-badge">Next.js</span>
-                        <span class="skill-badge">TypeScript</span>
+                        <span class="skill-badge">React</span>
                         <span class="skill-badge">Vue.js</span>
                         <span class="skill-badge">Streamlit</span>
+                        <span class="skill-badge">HTML / CSS</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>Outils &amp; DevOps</h3>
+                    <div class="skill-badges">
                         <span class="skill-badge">Docker</span>
                         <span class="skill-badge">Git</span>
+                        <span class="skill-badge">GitHub</span>
+                        <span class="skill-badge">GitLab</span>
+                        <span class="skill-badge">n8n</span>
+                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">MySQL</span>
                         <span class="skill-badge">Figma</span>
                     </div>
                 </div>
@@ -141,6 +159,12 @@ include __DIR__ . '/inc/header.php';
                     <p class="certification-meta">OpenClassrooms</p>
                     <p class="certification-description">Introduction à l'intelligence artificielle, ses applications, ses enjeux et les bases du machine learning.</p>
                     <a class="text-link" href="assets/certificats/objectif-ia.png" target="_blank">Voir le certificat</a>
+                </div>
+
+                <div class="certification-card">
+                    <h3>Prompt Engineering, niveau 1</h3>
+                    <p class="certification-meta">DataScientest</p>
+                    <p class="certification-description">Certification sur la conception de prompts pour les modèles de langage.</p>
                 </div>
             </div>
         </section>
