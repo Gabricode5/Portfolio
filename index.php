@@ -137,19 +137,7 @@ include __DIR__ . '/inc/header.php';
         <section id="certifications" class="certifications-section reveal">
             <h2 class="section-title">Certifications</h2>
             <div class="certifications-container">
-                <div class="certification-card">
-                    <h3>Comprendre le Web</h3>
-                    <p class="certification-meta">OpenClassrooms</p>
-                    <p class="certification-description">Découverte du fonctionnement d'internet, des langages web et des principaux métiers du numérique.</p>
-                    <a class="text-link" href="assets/certificats/comprendre-le-web.png" target="_blank">Voir le certificat</a>
-                </div>
 
-                <div class="certification-card">
-                    <h3>Créez votre site web avec HTML5 et CSS3</h3>
-                    <p class="certification-meta">OpenClassrooms</p>
-                    <p class="certification-description">Formation d'initiation au développement web : création de pages avec HTML5, mise en forme en CSS3, responsive design et mise en ligne d'un site.</p>
-                    <a class="text-link" href="assets/certificats/creer-site-html-css.png" target="_blank">Voir le certificat</a>
-                </div>
 
                 <div class="certification-card">
                     <h3>Objectif IA : initiez-vous à l'intelligence artificielle</h3>
@@ -161,7 +149,8 @@ include __DIR__ . '/inc/header.php';
                 <div class="certification-card">
                     <h3>Prompt Engineering, niveau 1</h3>
                     <p class="certification-meta">DataScientest</p>
-                    <p class="certification-description">Certification sur la conception de prompts pour les modèles de langage.</p>
+                    <p class="certification-description">Évaluation « IA &amp; GenAI » sur la conception de prompts pour les modèles de langage, obtenue le 7 janvier 2026.</p>
+                    <a class="text-link" href="assets/certificats/prompt-engineering-datascientest.png" target="_blank">Voir le certificat</a>
                 </div>
             </div>
         </section>
