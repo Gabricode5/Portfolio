@@ -3,6 +3,7 @@ $base = '../../';
 require __DIR__ . '/../../lib/common.php';
 $currentSlug = 'pausa';
 $pageTitle = 'Pausa, compagnon émotionnel | ' . SITE_AUTEUR;
+$pageDescription = "Pausa : un compagnon émotionnel pour les particuliers et les professionnels de santé, présenté au BootCamp IA/Data de Laval Mayenne Technopole.";
 include __DIR__ . '/../../inc/header.php';
 ?>
 

@@ -1,6 +1,9 @@
 <?php
 $estAccueil = ($base === '');
 $lienAccueil = $estAccueil ? '' : $base . 'index.php';
+$description = $pageDescription ?? SITE_DESCRIPTION;
+$cheminPage = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+$urlPage = SITE_URL . preg_replace('#/index\.php$#', '/', $cheminPage);
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -14,6 +17,20 @@ $lienAccueil = $estAccueil ? '' : $base . 'index.php';
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <title><?= e($pageTitle) ?></title>
+    <meta name="description" content="<?= e($description) ?>">
+    <link rel="canonical" href="<?= e($urlPage) ?>">
+    <!-- Aperçu de partage (LinkedIn, Facebook, X, messageries) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="<?= SITE_AUTEUR ?>">
+    <meta property="og:title" content="<?= e($pageTitle) ?>">
+    <meta property="og:description" content="<?= e($description) ?>">
+    <meta property="og:url" content="<?= e($urlPage) ?>">
+    <meta property="og:image" content="<?= SITE_URL ?>/assets/apercu-partage.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Gabriel Guery, élève ingénieur en intelligence artificielle à l'ECE Paris">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="light-theme<?= isset($bodyClass) ? ' ' . e($bodyClass) : '' ?>">

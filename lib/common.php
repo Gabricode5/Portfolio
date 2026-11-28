@@ -6,6 +6,7 @@
  *   $base       chemin relatif vers la racine du site ('' pour l'accueil, '../../' pour une sous-page)
  * Puis, avant inc/header.php :
  *   $pageTitle  titre de l'onglet
+ *   $pageDescription description de la page pour l'aperçu de partage (optionnel)
  *   $bodyClass  classes supplémentaires sur <body> (optionnel)
  *   $currentSlug slug de la page courante, exclu des cartes « Autres projets » (optionnel)
  */
@@ -16,6 +17,10 @@ error_reporting(E_ALL);
 $base = $base ?? '';
 
 const SITE_AUTEUR = 'Gabriel Guery';
+/** Adresse publique du site, sans « / » final : sert aux liens absolus de l'aperçu de partage. */
+const SITE_URL = 'https://gabrielguery.com';
+/** Description par défaut (moteurs de recherche, aperçu de partage) ; une page peut définir $pageDescription. */
+const SITE_DESCRIPTION = "Portfolio de Gabriel Guery, élève ingénieur en intelligence artificielle à l'ECE Paris, en alternance chez Thales LAS : projets RAG, agents, embeddings et vision par ordinateur.";
 
 /**
  * Parcours affiché sur l'accueil (du plus récent au plus ancien).

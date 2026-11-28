@@ -3,6 +3,7 @@ $base = '../../';
 require __DIR__ . '/../../lib/common.php';
 $currentSlug = 'stage-gendarmerie';
 $pageTitle = "Stage Gendarmerie de la Sarthe | " . SITE_AUTEUR;
+$pageDescription = "Stage à la Gendarmerie de la Sarthe : application web et base de données pour gérer plus de 670 cartes SIM, en remplacement d'un fichier Excel.";
 include __DIR__ . '/../../inc/header.php';
 $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
 ?>

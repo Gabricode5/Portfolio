@@ -4,6 +4,7 @@ require __DIR__ . '/../../lib/common.php';
 $currentSlug = 'college-neurodiversite';
 $pageTitle = (ASSO_NOM_AUTORISE ? 'Site du ' . ASSO_NOM : 'Site associatif accessible') . ' | ' . SITE_AUTEUR;
 $nomAsso = ASSO_NOM_AUTORISE ? ASSO_NOM : "l'association";
+$pageDescription = "Site web accessible d'une association qui prépare l'ouverture d'un collège-lycée inclusif pour les jeunes neuro-atypiques.";
 include __DIR__ . '/../../inc/header.php';
 ?>
 

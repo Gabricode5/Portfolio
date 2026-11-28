@@ -18,7 +18,7 @@ Then visit `http://localhost:8000/index.php`.
 index.php                 homepage (#parcours, #projets, #competences, #certifications)
 style.css / main.js       single shared stylesheet and script
 favicon.svg
-lib/common.php            config + data: $experiences, $formations, $engagements, $projets, SITE_AUTEUR, e()
+lib/common.php            config + data: $experiences, $formations, $engagements, $projets, SITE_AUTEUR, SITE_URL, SITE_DESCRIPTION, e()
 inc/header.php            <!DOCTYPE> → </header> (needs $base, $pageTitle, optional $bodyClass)
 inc/footer.php            <footer> → </html> (needs $base)
 inc/theme-toggle.php      theme toggle button
@@ -29,11 +29,13 @@ assets/                   CV + certificats/
 projets/<slug>/index.php  one folder per project, local files in img/ (sources/ for .md/.puml)
 ```
 
-**Page pattern:** set `$base` (`''` at root, `'../../'` in `projets/*`), `require lib/common.php`, set `$pageTitle` (and `$currentSlug`), include `inc/header.php`, write `<main>`, include `inc/footer.php`.
+**Page pattern:** set `$base` (`''` at root, `'../../'` in `projets/*`), `require lib/common.php`, set `$pageTitle` (and `$currentSlug`, plus `$pageDescription` for the share preview), include `inc/header.php`, write `<main>`, include `inc/footer.php`.
 
 **Adding a project:** create `projets/<slug>/index.php` from an existing project page and add an entry to `$projets` in `lib/common.php` (with `image`, a thumbnail from the project's `img/`; add `'cadrage' => 'contain'` for small or very wide images) — homepage and "Autres projets" cards update automatically. Experiences (alternances, stages) go in `$experiences` for the parcours timeline (detail page linked via `lien`); if they have a detail page, also add them to `$projets` so they appear as cards.
 
 **Project page template** (`projets/embedding-lab/` is the reference): `.project-hero` (breadcrumb, title, tags, `.project-lead`, `.project-links` buttons for code/demo/site, `.project-stack` of `.skill-badge` items) → `.project-showcase` (main video or screenshot, optional `.key-figures`; add `.is-narrow` for small images) → `.project-sections` holding numbered `.project-section`s without cards: "Le problème" (or "Le contexte"), "Ce que j'ai construit" (list, then `.block-heading` sub-parts such as Architecture, L'interface, Documents), "Ce que j'en retiens" (paragraph + `.competences-grid.is-grid`). BTS projects keep their codes in `.comp-code` under a "Compétences du référentiel BTS SIO" heading. Pages with two projects repeat the pattern after an `<hr class="project-divider">`, with an `<h2>` title.
+
+**Share preview:** `inc/header.php` outputs meta description, canonical and Open Graph / Twitter tags built from `SITE_URL` (absolute URLs required). The share image is `assets/apercu-partage.png` (1200×630); regenerate it if the photo, title or employer changes.
 
 **Theme system:** `light-theme` / `dark-theme` class on `<body>`. Each class only redefines the colour tokens (`--bg`, `--surface`, `--raised`, `--text`, `--text-2`, `--text-3`, `--line`, `--accent`…); components use the tokens and are written once. An inline script in `inc/header.php` applies the saved theme before first paint; `main.js` handles the toggle and persists it in `localStorage` (falls back to `prefers-color-scheme`).
 

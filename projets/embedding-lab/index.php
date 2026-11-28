@@ -3,6 +3,7 @@ $base = '../../';
 require __DIR__ . '/../../lib/common.php';
 $currentSlug = 'embedding-lab';
 $pageTitle = 'Embedding Lab | ' . SITE_AUTEUR;
+$pageDescription = "Embedding Lab : un modèle d'embeddings entraîné pour distinguer une décision validée d'une décision remplacée dans des réunions, avec un agent qui cite ses sources.";
 include __DIR__ . '/../../inc/header.php';
 ?>
 

@@ -3,6 +3,7 @@ $base = '../../';
 require __DIR__ . '/../../lib/common.php';
 $currentSlug = 'detection-posture-ia';
 $pageTitle = 'BOB, analyse de posture par IA | ' . SITE_AUTEUR;
+$pageDescription = "BOB : détection du squelette, calcul des angles articulaires en 3D et analyse de posture par un LLM qui tourne entièrement en local.";
 include __DIR__ . '/../../inc/header.php';
 ?>
 

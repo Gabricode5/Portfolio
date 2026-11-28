@@ -3,6 +3,7 @@ $base = '../../';
 require __DIR__ . '/../../lib/common.php';
 $currentSlug = 'tiqia-support-ia';
 $pageTitle = 'Tiqia, assistant de support IA | ' . SITE_AUTEUR;
+$pageDescription = "Tiqia : un assistant de support client par IA (RAG) qui répond à partir de la documentation de l'entreprise et passe la main à un humain quand il ne sait pas.";
 include __DIR__ . '/../../inc/header.php';
 $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
 ?>
