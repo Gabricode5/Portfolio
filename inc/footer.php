@@ -9,7 +9,7 @@
         </div>
     </footer>
 
-    <script src="<?= $base ?>main.js"></script>
+    <script src="<?= fichierVersionne($base, 'main.js') ?>"></script>
 </body>
 
 </html>

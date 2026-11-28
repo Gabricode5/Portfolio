@@ -159,6 +159,17 @@ $projets = [
 ];
 
 
+/**
+ * Adresse d'un fichier du site suivie d'une empreinte de son contenu (style.css?v=3f9a2c1b).
+ * Quand le fichier change, l'adresse change : les navigateurs ne réutilisent pas l'ancienne copie en cache.
+ */
+function fichierVersionne(string $base, string $chemin): string
+{
+    $fichier = __DIR__ . '/../' . $chemin;
+    $empreinte = is_file($fichier) ? substr(md5_file($fichier), 0, 8) : '';
+    return $base . $chemin . ($empreinte !== '' ? '?v=' . $empreinte : '');
+}
+
 /** Échappe une chaîne pour l'affichage HTML. */
 function e(string $texte): string
 {
