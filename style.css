@@ -175,7 +175,6 @@ footer { position: relative; z-index: 1; }
 
 /* ===== BOUTONS ===== */
 .btn,
-.comp-link a,
 .social-links a {
   display: inline-flex;
   align-items: center;
@@ -193,11 +192,9 @@ footer { position: relative; z-index: 1; }
 }
 
 .btn:hover,
-.comp-link a:hover,
 .social-links a:hover { background: var(--raised); }
 
 .btn:active,
-.comp-link a:active,
 .social-links a:active { transform: scale(0.98); }
 
 .btn-primary,
@@ -300,8 +297,7 @@ section { scroll-margin-top: 80px; }
 .parcours-section,
 .projects-section,
 .skills-section,
-.certifications-section,
-.veille-section {
+.certifications-section {
   max-width: var(--page-max);
   margin: 0 auto;
   padding: 96px var(--gutter) 0;
@@ -413,33 +409,6 @@ section { scroll-margin-top: 80px; }
 .hero-visual figcaption a { color: var(--text-2); text-decoration: none; }
 .hero-visual figcaption a:hover { color: var(--accent); }
 
-/* Hero des pages de veille (hero-content + hero-description) */
-main.project-page .skills-section { padding-left: 0; padding-right: 0; }
-
-main.project-page .hero-section {
-  min-height: 0;
-  padding: 32px 0 0;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 48px;
-  align-items: start;
-}
-
-main.project-page .hero-title { font-size: 44px; line-height: 1.1; margin-bottom: 32px; }
-
-.social-links { display: flex; flex-wrap: wrap; gap: 12px; }
-
-.hero-description {
-  font-size: 16px;
-  color: var(--text-2);
-  padding: 24px;
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow);
-}
-
-.hero-description p + p { margin-top: 12px; }
-.hero-description strong { color: var(--text); font-weight: 500; }
 
 /* ===== PARCOURS ===== */
 .parcours-grid {
@@ -604,31 +573,6 @@ main.project-page .hero-title { font-size: 44px; line-height: 1.1; margin-bottom
   color: var(--text-3);
 }
 
-/* ===== VEILLES ===== */
-.veille-section .card-container { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-
-.veille-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 24px;
-  min-height: 136px;
-  padding: 20px;
-  text-decoration: none;
-  color: var(--text);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow);
-  transition: border-color var(--fast) var(--ease);
-}
-
-.veille-card:hover { border-color: var(--line-strong); }
-
-.veille-card h3 { font-size: 17px; line-height: 1.35; font-weight: 500; }
-
-.veille-card .card-meta { display: flex; justify-content: space-between; }
-.veille-card:hover .card-meta span:last-child { color: var(--accent); }
 
 /* ===== COMPÉTENCES ===== */
 .skills-grid {
@@ -667,19 +611,7 @@ main.project-page .hero-title { font-size: 44px; line-height: 1.1; margin-bottom
   border: 1px solid var(--line);
 }
 
-/* Listes dans les cartes (pages de veille) */
-.skills-category ul { list-style: none; }
 
-.skills-category li {
-  font-size: 15px;
-  color: var(--text-2);
-  padding: 8px 0;
-  border-top: 1px solid var(--line);
-}
-
-.skills-category li:first-child { border-top: none; padding-top: 0; }
-
-.comp-link { margin-top: 32px; }
 
 /* ===== CERTIFICATIONS ===== */
 .certifications-container {
@@ -1146,8 +1078,7 @@ main.project-page {
   .project-card,
   .project-card:nth-child(-n+2) { grid-column: span 1; }
   .skills-grid,
-  .certifications-container,
-  .veille-section .card-container { grid-template-columns: 1fr; }
+  .certifications-container { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 768px) {
@@ -1176,8 +1107,7 @@ main.project-page {
   .parcours-section,
   .projects-section,
   .skills-section,
-  .certifications-section,
-  .veille-section { padding-top: 64px; }
+  .certifications-section { padding-top: 64px; }
 
   .section-title { font-size: 24px; margin-bottom: 24px; }
 

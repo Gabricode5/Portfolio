@@ -36,7 +36,6 @@ $lienAccueil = $estAccueil ? '' : $base . 'index.php';
             <a href="<?= $lienAccueil ?>#projets">Projets</a>
             <a href="<?= $lienAccueil ?>#competences">Compétences</a>
             <a href="<?= $lienAccueil ?>#certifications">Certifications</a>
-            <a href="<?= $lienAccueil ?>#veilles">Veilles</a>
         </nav>
         <div class="header-actions">
             <?php include __DIR__ . '/theme-toggle.php'; ?>

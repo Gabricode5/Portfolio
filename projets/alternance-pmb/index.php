@@ -59,14 +59,14 @@ $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="curr
                 </div>
                 <h3 class="block-heading">Compétences du référentiel BTS SIO</h3>
                 <div class="competences-grid is-grid">
-                    <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
+                    <div class="competence-card">
                         <div class="comp-code">B1.2</div>
                         <div class="comp-title">Répondre aux incidents et aux demandes d'assistance et d'évolution</div>
                         <ul>
                             <li>Traiter les demandes concernant les applications</li>
                             <li>Collecter, suivre et orienter des demandes</li>
                         </ul>
-                    </a>
+                    </div>
                 </div>
             </section>
 
@@ -151,19 +151,19 @@ $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="curr
                 </div>
                 <h3 class="block-heading">Compétences du référentiel BTS SIO</h3>
                 <div class="competences-grid is-grid">
-                    <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
+                    <div class="competence-card">
                         <div class="comp-code">B1.3.3</div>
                         <div class="comp-title">Participer à l'évolution d'un site Web exploitant les données de l'organisation</div>
-                    </a>
-                    <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
+                    </div>
+                    <div class="competence-card">
                         <div class="comp-code">B1.4</div>
                         <div class="comp-title">Travailler en mode projet</div>
                         <ul>
                             <li>Analyser les objectifs et les modalités d'organisation d'un projet</li>
                             <li>Planifier les activités</li>
                         </ul>
-                    </a>
-                    <a class="competence-card" href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">
+                    </div>
+                    <div class="competence-card">
                         <div class="comp-code">B1.5</div>
                         <div class="comp-title">Mettre à disposition des utilisateurs un service informatique</div>
                         <ul>
@@ -171,7 +171,7 @@ $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="curr
                             <li>Réaliser les tests d'intégration et d'acceptation</li>
                             <li>Accompagner les utilisateurs dans la mise en place</li>
                         </ul>
-                    </a>
+                    </div>
                 </div>
             </section>
 

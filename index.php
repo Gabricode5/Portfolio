@@ -132,9 +132,6 @@ include __DIR__ . '/inc/header.php';
                     </div>
                 </div>
             </div>
-            <div class="comp-link">
-                <a href="<?= LIEN_COMPETENCES ?>" target="_blank" rel="noopener">Feuille de compétences</a>
-            </div>
         </section>
 
         <section id="certifications" class="certifications-section reveal">
@@ -169,17 +166,6 @@ include __DIR__ . '/inc/header.php';
             </div>
         </section>
 
-        <section id="veilles" class="veille-section reveal">
-            <h2 class="section-title">Veilles</h2>
-            <div class="card-container">
-<?php $n = 0; foreach ($veilles as $slug => $veille): $n++; ?>
-                <a class="veille-card" href="veilles/<?= $slug ?>/index.php">
-                    <h3><?= e($veille['titre']) ?></h3>
-                    <span class="card-meta"><span>Veille <?= sprintf('%02d', $n) ?></span><span>Lire →</span></span>
-                </a>
-<?php endforeach; ?>
-            </div>
-        </section>
     </main>
 
 <?php include __DIR__ . '/inc/footer.php'; ?>

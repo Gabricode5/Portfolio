@@ -15,25 +15,23 @@ Then visit `http://localhost:8000/index.php`.
 ## Architecture
 
 ```
-index.php                 homepage (#parcours, #projets, #competences, #certifications, #veilles)
+index.php                 homepage (#parcours, #projets, #competences, #certifications)
 style.css / main.js       single shared stylesheet and script
 favicon.svg
-lib/common.php            config + data: $experiences, $formations, $projets, $veilles, SITE_AUTEUR, LIEN_COMPETENCES, e(), veilleSuivante()
+lib/common.php            config + data: $experiences, $formations, $engagements, $projets, SITE_AUTEUR, e()
 inc/header.php            <!DOCTYPE> → </header> (needs $base, $pageTitle, optional $bodyClass)
 inc/footer.php            <footer> → </html> (needs $base)
 inc/theme-toggle.php      theme toggle button
 inc/project-cards.php     project card grid built from $projets (skips $currentSlug)
 inc/related-projects.php  "Autres projets" section for project pages
-inc/veille.php            template shared by all veille pages
 inc/timeline.php          parcours timeline (needs $entrees; dates formatted by formatPeriode(), "En cours" badge by estEnCours())
 assets/                   CV + certificats/
 projets/<slug>/index.php  one folder per project, local files in img/ (sources/ for .md/.puml)
-veilles/<slug>/index.php  sets variables then includes inc/veille.php
 ```
 
-**Page pattern:** set `$base` (`''` at root, `'../../'` in `projets/*` and `veilles/*`), `require lib/common.php`, set `$pageTitle` (and `$currentSlug`), include `inc/header.php`, write `<main>`, include `inc/footer.php`.
+**Page pattern:** set `$base` (`''` at root, `'../../'` in `projets/*`), `require lib/common.php`, set `$pageTitle` (and `$currentSlug`), include `inc/header.php`, write `<main>`, include `inc/footer.php`.
 
-**Adding a project:** create `projets/<slug>/index.php` from an existing project page and add an entry to `$projets` in `lib/common.php` (with `image`, a thumbnail from the project's `img/`; add `'cadrage' => 'contain'` for small or very wide images) — homepage and "Autres projets" cards update automatically. Same for veilles with `$veilles`. Experiences (alternances, stages) go in `$experiences` for the parcours timeline (detail page linked via `lien`); if they have a detail page, also add them to `$projets` so they appear as cards.
+**Adding a project:** create `projets/<slug>/index.php` from an existing project page and add an entry to `$projets` in `lib/common.php` (with `image`, a thumbnail from the project's `img/`; add `'cadrage' => 'contain'` for small or very wide images) — homepage and "Autres projets" cards update automatically. Experiences (alternances, stages) go in `$experiences` for the parcours timeline (detail page linked via `lien`); if they have a detail page, also add them to `$projets` so they appear as cards.
 
 **Project page template** (`projets/embedding-lab/` is the reference): `.project-hero` (breadcrumb, title, tags, `.project-lead`, `.project-links` buttons for code/demo/site, `.project-stack` of `.skill-badge` items) → `.project-showcase` (main video or screenshot, optional `.key-figures`; add `.is-narrow` for small images) → `.project-sections` holding numbered `.project-section`s without cards: "Le problème" (or "Le contexte"), "Ce que j'ai construit" (list, then `.block-heading` sub-parts such as Architecture, L'interface, Documents), "Ce que j'en retiens" (paragraph + `.competences-grid.is-grid`). BTS projects keep their codes in `.comp-code` under a "Compétences du référentiel BTS SIO" heading. Pages with two projects repeat the pattern after an `<hr class="project-divider">`, with an `<h2>` title.
 
@@ -49,6 +47,6 @@ veilles/<slug>/index.php  sets variables then includes inc/veille.php
 
 - File, folder and image names: lowercase kebab-case, no spaces (e.g. `schema-bdd-pmb.png`).
 - Use relative links to local files, never absolute `etu.bts-malraux72.net` URLs to this site.
-- Section anchors on the homepage: `#parcours`, `#projets`, `#competences`, `#certifications`, `#veilles`.
+- Section anchors on the homepage: `#parcours`, `#projets`, `#competences`, `#certifications`.
 - New components use the theme tokens, never hard-coded colours; only add a `.dark-theme .x` override when a token can't express it (e.g. `.project-logo`).
 - Document links in project pages use `.doc-card` with the arrow SVG `.doc-icon` (no emoji).

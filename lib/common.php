@@ -16,7 +16,6 @@ error_reporting(E_ALL);
 $base = $base ?? '';
 
 const SITE_AUTEUR = 'Gabriel Guery';
-const LIEN_COMPETENCES = 'https://docs.google.com/spreadsheets/d/1RHcQo03ZScq_BdqxHdEDjWzQ_a-pShRR/edit#gid=356957135';
 
 /**
  * Parcours affiché sur l'accueil (du plus récent au plus ancien).
@@ -154,21 +153,6 @@ $projets = [
     ],
 ];
 
-/** Veilles technologiques, dans l'ordre de navigation. */
-$veilles = [
-    'cybersecurite-bancaire' => [
-        'titre'      => 'Cybersécurité bancaire',
-        'pearltrees' => 'https://www.pearltrees.com/gabrielguery/veille-cyber/id76515565',
-    ],
-    'agi' => [
-        'titre'      => 'Intelligence Artificielle Générale',
-        'pearltrees' => 'https://www.pearltrees.com/gabrielguery/artificial-general-inteligence/id87790323',
-    ],
-    'informatique-quantique' => [
-        'titre'      => 'Informatique quantique',
-        'pearltrees' => 'https://www.pearltrees.com/gabrielguery/developpement-informatique/id89772443',
-    ],
-];
 
 /** Échappe une chaîne pour l'affichage HTML. */
 function e(string $texte): string
@@ -210,10 +194,3 @@ function estEnCours(array $entree): bool
     return $entree['debut'] <= $aujourdhui && ($fin === null || $aujourdhui <= $fin);
 }
 
-/** Renvoie le slug de la veille qui suit $slug (boucle sur la liste). */
-function veilleSuivante(array $veilles, string $slug): string
-{
-    $slugs = array_keys($veilles);
-    $index = array_search($slug, $slugs, true);
-    return $slugs[($index + 1) % count($slugs)];
-}
