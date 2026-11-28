@@ -11,7 +11,7 @@ $urlPage = SITE_URL . preg_replace('#/index\.php$#', '/', $cheminPage);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="<?= $base ?>style.css">
+    <link rel="stylesheet" href="<?= fichierVersionne($base, 'style.css') ?>">
     <link rel="icon" type="image/svg+xml" href="<?= $base ?>favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
