@@ -46,12 +46,15 @@ document.addEventListener('DOMContentLoaded', function () {
         if (canvasBlocked) {
             document.body.classList.add('no-canvas');
         } else {
-            const resize = () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; };
-            resize();
-            window.addEventListener('resize', resize);
-
             const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            const particles = Array.from({ length: 150 }, () => {
+            const LIEN = 130;            // distance max d'un trait entre deux points
+            const LIEN2 = LIEN * LIEN;
+
+            // Densité constante : environ un point pour 9 000 px², entre 40 et 150.
+            // Un téléphone (390 × 844) en a ~40, un écran 1920 × 1080 en a 150.
+            const nombreDePoints = () => Math.max(40, Math.min(150, Math.round(window.innerWidth * window.innerHeight / 9000)));
+
+            const nouveauPoint = () => {
                 const p = {};
                 p.reset = () => {
                     p.x = Math.random() * canvas.width;
@@ -63,17 +66,29 @@ document.addEventListener('DOMContentLoaded', function () {
                 };
                 p.reset();
                 return p;
-            });
+            };
 
-            const frame = () => {
+            let particles = [];
+            const resize = () => {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+                const n = nombreDePoints();
+                while (particles.length < n) particles.push(nouveauPoint());
+                particles.length = n;
+            };
+            resize();
+            window.addEventListener('resize', resize);
+
+            // La couleur ne change qu'avec le thème : on la lit une fois, puis au changement de thème.
+            let rgb = '';
+            const lireCouleur = () => { rgb = getComputedStyle(document.body).getPropertyValue('--particle').trim() || '79, 70, 229'; };
+            lireCouleur();
+            new MutationObserver(() => { lireCouleur(); if (reduceMotion || !enCours) dessiner(); })
+                .observe(document.body, { attributes: true, attributeFilter: ['class'] });
+
+            const dessiner = () => {
                 ctx.clearRect(0, 0, canvas.width, canvas.height);
-                const rgb = getComputedStyle(document.body).getPropertyValue('--particle').trim() || '79, 70, 229';
                 for (const p of particles) {
-                    if (!reduceMotion) {
-                        p.x += p.vx;
-                        p.y += p.vy;
-                        if (p.x < 0 || p.x > canvas.width || p.y < 0 || p.y > canvas.height) p.reset();
-                    }
                     ctx.fillStyle = `rgba(${rgb}, ${p.opacity})`;
                     ctx.beginPath();
                     ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
@@ -81,22 +96,43 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
                 ctx.lineWidth = 0.6;
                 for (let i = 0; i < particles.length; i++) {
+                    const a = particles[i];
                     for (let j = i + 1; j < particles.length; j++) {
-                        const dx = particles[i].x - particles[j].x;
-                        const dy = particles[i].y - particles[j].y;
-                        const dist = Math.sqrt(dx * dx + dy * dy);
-                        if (dist < 130) {
-                            ctx.strokeStyle = `rgba(${rgb}, ${0.13 * (1 - dist / 130)})`;
+                        const dx = a.x - particles[j].x;
+                        if (dx > LIEN || dx < -LIEN) continue;
+                        const dy = a.y - particles[j].y;
+                        const d2 = dx * dx + dy * dy;
+                        if (d2 < LIEN2) {
+                            ctx.strokeStyle = `rgba(${rgb}, ${0.13 * (1 - Math.sqrt(d2) / LIEN)})`;
                             ctx.beginPath();
-                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.moveTo(a.x, a.y);
                             ctx.lineTo(particles[j].x, particles[j].y);
                             ctx.stroke();
                         }
                     }
                 }
-                if (!reduceMotion) requestAnimationFrame(frame);
             };
-            frame();
+
+            // Animation en pause quand l'onglet est caché (aucun calcul en arrière-plan).
+            let enCours = false;
+            const frame = () => {
+                if (document.hidden) { enCours = false; return; }
+                for (const p of particles) {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > canvas.width || p.y < 0 || p.y > canvas.height) p.reset();
+                }
+                dessiner();
+                requestAnimationFrame(frame);
+            };
+            const demarrer = () => { if (!enCours && !document.hidden) { enCours = true; requestAnimationFrame(frame); } };
+
+            if (reduceMotion) {
+                dessiner(); // image fixe
+            } else {
+                demarrer();
+                document.addEventListener('visibilitychange', demarrer);
+            }
         }
     }
 
