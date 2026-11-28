@@ -1,0 +1,14 @@
+# Réglages Apache (hébergement IONOS)
+RewriteEngine On
+
+# 1. Une seule adresse : www.gabrielguery.com → gabrielguery.com
+RewriteCond %{HTTP_HOST} ^www\.gabrielguery\.com$ [NC]
+RewriteRule ^ https://gabrielguery.com%{REQUEST_URI} [R=301,L]
+
+# 2. HTTPS forcé (la 2e condition évite une boucle si IONOS passe par un proxy HTTPS)
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# 3. L'ancienne version du site (dossier « tout ») renvoie vers l'accueil
+RewriteRule ^tout(/.*)?$ / [R=301,L]
