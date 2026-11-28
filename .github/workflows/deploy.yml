@@ -1,0 +1,77 @@
+# Déploiement automatique du portfolio sur l'hébergement IONOS (SFTP).
+#
+# - À chaque push sur main, les fichiers du site sont envoyés sur l'espace web.
+# - Les fichiers du dépôt sont envoyés ; ceux supprimés du dépôt sont aussi
+#   supprimés du serveur.
+# - Les dossiers propres à IONOS (_ProviderRestore, logs) et l'ancien dossier
+#   « tout » ne sont jamais touchés.
+# - Sur une pull request vers main : simulation seulement (liste des changements, rien n'est envoyé).
+# - Lancement manuel possible (onglet Actions → « Déployer sur IONOS » → Run workflow),
+#   avec une option « simulation » qui affiche ce qui serait fait sans rien modifier.
+#
+# Secrets à créer dans Settings → Secrets and variables → Actions :
+#   SFTP_SERVEUR, SFTP_UTILISATEUR, SFTP_MOT_DE_PASSE
+
+name: Déployer sur IONOS
+
+on:
+  push:
+    branches: [main]
+  # Sur une pull request vers main : simulation uniquement, pour vérifier avant de fusionner.
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      simulation:
+        description: "Simulation : afficher les changements sans rien envoyer"
+        type: boolean
+        default: true
+
+# Un seul déploiement à la fois : un nouveau push attend la fin du précédent.
+concurrency:
+  group: deploiement-ionos
+  cancel-in-progress: false
+
+jobs:
+  deployer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Envoyer les fichiers par SFTP
+        env:
+          SFTP_SERVEUR: ${{ secrets.SFTP_SERVEUR }}
+          SFTP_UTILISATEUR: ${{ secrets.SFTP_UTILISATEUR }}
+          SFTP_MOT_DE_PASSE: ${{ secrets.SFTP_MOT_DE_PASSE }}
+          SIMULATION: ${{ github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.simulation) }}
+        run: |
+          OPTION_SIMULATION=""
+          if [ "$SIMULATION" = "true" ]; then
+            OPTION_SIMULATION="--dry-run"
+            echo "Mode simulation : aucun fichier ne sera envoyé ni supprimé."
+          fi
+
+          # Le mot de passe passe par la variable LFTP_PASSWORD (option --env-password),
+          # il n'apparaît donc jamais dans la commande ni dans les journaux.
+          export LFTP_PASSWORD="$SFTP_MOT_DE_PASSE"
+
+          lftp --env-password -u "$SFTP_UTILISATEUR" "sftp://$SFTP_SERVEUR" -e "
+            set sftp:auto-confirm yes;
+            set net:max-retries 2;
+            set net:timeout 20;
+            mirror --reverse --delete --verbose $OPTION_SIMULATION \
+              --exclude-glob .git/ \
+              --exclude-glob .github/ \
+              --exclude-glob .claude/ \
+              --exclude-glob .gitignore \
+              --exclude-glob CLAUDE.md \
+              --exclude-glob _ProviderRestore/ \
+              --exclude-glob logs/ \
+              --exclude-glob tout/ \
+              ./ /;
+            bye
+          "

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Running the site
 
-This is a static PHP portfolio with no build step. Serve it with a local PHP server:
+Static PHP portfolio, no build step:
 
 ```bash
 php -S localhost:8000
@@ -14,31 +14,41 @@ Then visit `http://localhost:8000/index.php`.
 
 ## Architecture
 
-The site is a multi-page PHP portfolio with a single shared stylesheet (`style.css`) and script (`main.js`).
+```
+index.php                 homepage (#parcours, #projets, #competences, #certifications)
+style.css / main.js       single shared stylesheet and script
+favicon.svg
+lib/common.php            config + data: $experiences, $formations, $engagements, $projets, SITE_AUTEUR, SITE_URL, SITE_DESCRIPTION, e()
+inc/header.php            <!DOCTYPE> → </header> (needs $base, $pageTitle, optional $bodyClass)
+inc/footer.php            <footer> → </html> (needs $base)
+inc/theme-toggle.php      theme toggle button
+inc/project-cards.php     project card grid built from $projets (skips $currentSlug)
+inc/related-projects.php  "Autres projets" section for project pages
+inc/timeline.php          parcours timeline (needs $entrees; dates formatted by formatPeriode(), "En cours" badge by estEnCours())
+assets/                   CV + certificats/
+projets/<slug>/index.php  one folder per project, local files in img/ (sources/ for .md/.puml)
+```
 
-**Entry point:** `index.php` — the homepage with sections for projects, skills, certifications, and tech watches (veilles).
+**Page pattern:** set `$base` (`''` at root, `'../../'` in `projets/*`), `require lib/common.php`, set `$pageTitle` (and `$currentSlug`, plus `$pageDescription` for the share preview), include `inc/header.php`, write `<main>`, include `inc/footer.php`.
 
-**Shared includes:**
-- `inc/barre.php` — the theme toggle button, included in every page's `<header>`
-- `lib/common.php` — session start, error config, and cookie-based theme tracking; included at the top of all sub-pages
-- `lib/track.php` — page tracking logic called by `common.php`
+**Adding a project:** create `projets/<slug>/index.php` from an existing project page and add an entry to `$projets` in `lib/common.php` (with `image`, a thumbnail from the project's `img/`; add `'cadrage' => 'contain'` for small or very wide images) — homepage and "Autres projets" cards update automatically. Experiences (alternances, stages) go in `$experiences` for the parcours timeline (detail page linked via `lien`); if they have a detail page, also add them to `$projets` so they appear as cards.
 
-**Sub-pages** all live under `tout/` and follow a consistent pattern:
-- Include `lib/common.php` at the very top
-- Link back to `style.css` and `main.js` via relative paths (`../../../`)
-- Use `<body class="light-theme">` as default; theme toggling is handled by `main.js` via `localStorage`
+**Project page template** (`projets/embedding-lab/` is the reference): `.project-hero` (breadcrumb, title, tags, `.project-lead`, `.project-links` buttons for code/demo/site, `.project-stack` of `.skill-badge` items) → `.project-showcase` (main video or screenshot, optional `.key-figures`; add `.is-narrow` for small images) → `.project-sections` holding numbered `.project-section`s without cards: "Le problème" (or "Le contexte"), "Ce que j'ai construit" (list, then `.block-heading` sub-parts such as Architecture, L'interface, Documents), "Ce que j'en retiens" (paragraph + `.competences-grid.is-grid`). BTS projects keep their codes in `.comp-code` under a "Compétences du référentiel BTS SIO" heading. Pages with two projects repeat the pattern after an `<hr class="project-divider">`, with an `<h2>` title.
 
-**Content structure:**
-- `tout/projet/` — individual project pages (alternance, BTS project, stage, image classifier)
-- `tout/Veille/` — tech watch pages (Cybersecurity, AGI/SLAM, Quantum computing)
-- `tout/img/` — shared assets (CV PDF, social icons, certificates)
+**Share preview:** `inc/header.php` outputs meta description, canonical and Open Graph / Twitter tags built from `SITE_URL` (absolute URLs required). The share image is `assets/apercu-partage.png` (1200×630); regenerate it if the photo, title or employer changes.
 
-**Theme system:** Two CSS classes (`light-theme` / `dark-theme`) on `<body>`. CSS variables in `:root` define both palettes. `main.js` persists the choice to `localStorage`. `lib/common.php` also reads a `theme` cookie for server-side awareness (legacy from the `ancienne-v/` version).
+**Theme system:** `light-theme` / `dark-theme` class on `<body>`. Each class only redefines the colour tokens (`--bg`, `--surface`, `--raised`, `--text`, `--text-2`, `--text-3`, `--line`, `--accent`…); components use the tokens and are written once. An inline script in `inc/header.php` applies the saved theme before first paint; `main.js` handles the toggle and persists it in `localStorage` (falls back to `prefers-color-scheme`).
 
-**`ancienne-v/`** — archived old version of the site (PHP with cookie-based theming). Not actively maintained.
+**Design direction:** indigo accent on a light blue-white background (light), cyan on near-black navy (dark); "AI" background kept on purpose: particle canvas (`main.js`, colour from `--particle`), dot grid and two blurred orbs (`.hero-orb`). IBM Plex Sans + IBM Plex Mono (mono for dates and meta). Weights 400–600, sentence case, no emoji, no gradient text. Spacing on a 4px grid; radii 6 (tags) / 10 (buttons, rows) / 14 (cards).
+
+**Association page (`projets/college-neurodiversite/`):** the association is named (`ASSO_NOM_AUTORISE = true`). Set it to false in `lib/common.php` to hide the name, production site and GitHub links; screenshots in `img/` are cropped to hide the logo (re-copy the originals from the association repo once authorised). `$engagements` feeds the "Engagement associatif" timeline; `'fin' => null` means ongoing.
+
+**Screenshots:** wrap desktop screenshots in `<a class="browser-frame">` (with a `.browser-bar` of three `<i>` dots + `.browser-url`) and mobile ones in `<a class="phone-frame">`; lay them out with `.gallery-duo` (2 columns) or `.gallery-device` (desktop + phone). Plain diagrams use `.project-image`. Capture new screenshots at `--force-device-scale-factor=2`, export as WebP ≤ 1600 px wide, and check both themes.
 
 ## Conventions
 
-- All internal links use Windows-style backslashes in `index.php` (e.g., `tout\img\CVGABRIEL.pdf`). On Linux these may not resolve correctly — prefer forward slashes when editing links.
-- Sub-pages navigate back to homepage sections using fragment URLs like `../../../index.php#projets-a`.
-- Dark theme CSS rules are duplicated per-component (no CSS nesting or variables for dark overrides) — follow the same pattern when adding new components.
+- File, folder and image names: lowercase kebab-case, no spaces (e.g. `schema-bdd-pmb.png`).
+- Use relative links to local files, never absolute `etu.bts-malraux72.net` URLs to this site.
+- Section anchors on the homepage: `#parcours`, `#projets`, `#competences`, `#certifications`.
+- New components use the theme tokens, never hard-coded colours; only add a `.dark-theme .x` override when a token can't express it (e.g. `.project-logo`).
+- Document links in project pages use `.doc-card` with the arrow SVG `.doc-icon` (no emoji).
