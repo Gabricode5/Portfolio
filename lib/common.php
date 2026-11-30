@@ -67,6 +67,7 @@ $formations = [
         'format'  => 'annee',
         'poste'   => "Cycle ingénieur Cybersécurité, Data et IA, en alternance",
         'structure' => 'ECE Paris',
+        'detail'  => "Membre de l'Intelligence Lab, le laboratoire d'IA générative de l'école.",
     ],
     [
         'debut'   => '2025-09-01',
