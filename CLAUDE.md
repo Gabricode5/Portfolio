@@ -17,7 +17,7 @@ Then visit `http://localhost:8000/index.php`.
 ```
 index.php                 homepage (#parcours, #projets, #competences, #certifications)
 style.css / main.js       single shared stylesheet and script
-favicon.svg
+favicon.svg               tab icon (indigo tile, white G, cyan dot) + apple-touch-icon.png (180×180, same design)
 lib/common.php            config + data: $experiences, $formations, $engagements, $projets, SITE_AUTEUR, SITE_URL, SITE_DESCRIPTION, e()
 inc/header.php            <!DOCTYPE> → </header> (needs $base, $pageTitle, optional $bodyClass)
 inc/footer.php            <footer> → </html> (needs $base)

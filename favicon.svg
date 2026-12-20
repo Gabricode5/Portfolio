@@ -1,12 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <style>
-    .lettre { fill: #0a0e1a; }
-    .point { fill: #4f46e5; }
-    @media (prefers-color-scheme: dark) {
-      .lettre { fill: #e2e8f0; }
-      .point { fill: #818cf8; } /* indigo éclairci : reste visible sur une barre d onglets sombre */
-    }
-  </style>
-  <text class="lettre" x="1" y="54" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700">G</text>
-  <circle class="point" cx="55" cy="47" r="8.5"/>
+  <rect width="64" height="64" rx="14" fill="#4f46e5"/>
+  <path d="M43.3 20.7A16 16 0 1 0 46 32H32" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49.5" cy="47.5" r="5" fill="#22d3ee"/>
 </svg>
