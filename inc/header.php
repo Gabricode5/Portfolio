@@ -12,7 +12,9 @@ $urlPage = SITE_URL . preg_replace('#/index\.php$#', '/', $cheminPage);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="<?= fichierVersionne($base, 'style.css') ?>">
-    <link rel="icon" type="image/svg+xml" href="<?= $base ?>favicon.svg">
+    <!-- Favicon : suit le thème du site (script plus bas et main.js) ; prefers-color-scheme sert de repli sans JS -->
+    <link rel="icon" type="image/svg+xml" id="favicon" href="<?= $base ?>favicon.svg" data-clair="<?= $base ?>favicon.svg" data-sombre="<?= $base ?>favicon-sombre.svg" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)">
+    <link rel="icon" type="image/svg+xml" id="favicon-repli" href="<?= $base ?>favicon-sombre.svg" media="(prefers-color-scheme: dark)">
     <link rel="apple-touch-icon" href="<?= $base ?>apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,6 +44,10 @@ $urlPage = SITE_URL . preg_replace('#/index\.php$#', '/', $cheminPage);
             try { t = localStorage.getItem('theme'); } catch (e) {}
             if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
             if (t === 'dark') document.body.classList.replace('light-theme', 'dark-theme');
+            var f = document.getElementById('favicon');
+            var r = document.getElementById('favicon-repli');
+            if (r) r.remove();
+            if (f) { f.removeAttribute('media'); f.href = t === 'dark' ? f.dataset.sombre : f.dataset.clair; }
         })();
     </script>
     <canvas id="particles-canvas" aria-hidden="true"></canvas>
