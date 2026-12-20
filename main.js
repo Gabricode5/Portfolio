@@ -7,7 +7,10 @@ document.addEventListener('DOMContentLoaded', function () {
         themeToggle.addEventListener('click', function () {
             document.body.classList.toggle('light-theme');
             document.body.classList.toggle('dark-theme');
-            try { localStorage.setItem('theme', document.body.classList.contains('dark-theme') ? 'dark' : 'light'); } catch (e) {}
+            const sombre = document.body.classList.contains('dark-theme');
+            try { localStorage.setItem('theme', sombre ? 'dark' : 'light'); } catch (e) {}
+            const favicon = document.getElementById('favicon');
+            if (favicon) favicon.href = sombre ? favicon.dataset.sombre : favicon.dataset.clair;
         });
     }
 

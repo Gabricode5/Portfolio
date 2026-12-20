@@ -17,7 +17,7 @@ Then visit `http://localhost:8000/index.php`.
 ```
 index.php                 homepage (#parcours, #projets, #competences, #certifications)
 style.css / main.js       single shared stylesheet and script
-favicon.svg
+favicon.svg               tab icon, light theme (indigo tile, white G, cyan dot); favicon-sombre.svg = dark theme (navy tile, cyan G); apple-touch-icon.png (180×180, light design)
 lib/common.php            config + data: $experiences, $formations, $engagements, $projets, SITE_AUTEUR, SITE_URL, SITE_DESCRIPTION, e()
 inc/header.php            <!DOCTYPE> → </header> (needs $base, $pageTitle, optional $bodyClass)
 inc/footer.php            <footer> → </html> (needs $base)
@@ -39,7 +39,7 @@ projets/<slug>/index.php  one folder per project, local files in img/ (sources/ 
 
 **Share preview:** `inc/header.php` outputs meta description, canonical and Open Graph / Twitter tags built from `SITE_URL` (absolute URLs required). The share image is `assets/apercu-partage.png` (1200×630); regenerate it if the photo, title or employer changes.
 
-**Theme system:** `light-theme` / `dark-theme` class on `<body>`. Each class only redefines the colour tokens (`--bg`, `--surface`, `--raised`, `--text`, `--text-2`, `--text-3`, `--line`, `--accent`…); components use the tokens and are written once. An inline script in `inc/header.php` applies the saved theme before first paint; `main.js` handles the toggle and persists it in `localStorage` (falls back to `prefers-color-scheme`).
+**Theme system:** `light-theme` / `dark-theme` class on `<body>`. Each class only redefines the colour tokens (`--bg`, `--surface`, `--raised`, `--text`, `--text-2`, `--text-3`, `--line`, `--accent`…); components use the tokens and are written once. An inline script in `inc/header.php` applies the saved theme before first paint; `main.js` handles the toggle and persists it in `localStorage` (falls back to `prefers-color-scheme`). Both also swap the `#favicon` href (`data-clair` / `data-sombre`) so the tab icon follows the theme.
 
 **Design direction:** indigo accent on a light blue-white background (light), cyan on near-black navy (dark); "AI" background kept on purpose: particle canvas (`main.js`, colour from `--particle`), dot grid and two blurred orbs (`.hero-orb`). IBM Plex Sans + IBM Plex Mono (mono for dates and meta). Weights 400–600, sentence case, no emoji, no gradient text. Spacing on a 4px grid; radii 6 (tags) / 10 (buttons, rows) / 14 (cards).
 
