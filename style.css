@@ -42,7 +42,7 @@
   --particle: 79, 70, 229;
   --orb-1: rgba(79, 70, 229, 0.14);
   --orb-2: rgba(124, 58, 237, 0.11);
-  --header-bg: color-mix(in srgb, var(--bg) 66%, transparent);
+  --header-bg: color-mix(in srgb, var(--bg) 45%, transparent);
   color-scheme: light;
 }
 
@@ -66,7 +66,7 @@
   --particle: 34, 211, 238;
   --orb-1: rgba(34, 211, 238, 0.09);
   --orb-2: rgba(167, 139, 250, 0.08);
-  --header-bg: color-mix(in srgb, var(--bg) 64%, transparent);
+  --header-bg: color-mix(in srgb, var(--bg) 40%, transparent);
   color-scheme: dark;
 }
 
@@ -238,8 +238,8 @@ header {
   /* Verre dépoli : fond translucide du thème + flou de ce qui défile dessous */
   background: var(--header-bg);
   border-bottom: 1px solid var(--line);
-  backdrop-filter: saturate(1.6) blur(20px);
-  -webkit-backdrop-filter: saturate(1.6) blur(20px);
+  backdrop-filter: saturate(1.8) blur(14px);
+  -webkit-backdrop-filter: saturate(1.8) blur(14px);
 }
 
 /* Sans flou disponible, un fond presque opaque garde le menu lisible */
@@ -255,23 +255,49 @@ header {
   white-space: nowrap;
 }
 
-.main-nav { display: flex; gap: 4px; }
+.main-nav { position: relative; display: flex; gap: 4px; }
 
 .main-nav a {
   display: inline-flex;
   align-items: center;
   height: 36px;
-  padding: 0 12px;
-  border-radius: 8px;
+  position: relative;
+  z-index: 1;
+  padding: 0 14px;
+  border-radius: 999px;
   font-size: 15px;
   text-decoration: none;
   color: var(--text-2);
   transition: color var(--fast) var(--ease), background-color var(--fast) var(--ease);
 }
 
-.main-nav a:hover { color: var(--text); background: var(--raised); }
+.main-nav a:hover,
+.main-nav a.active-nav,
+.main-nav a.is-pill-target { color: var(--text); }
 
-.main-nav a.active-nav { color: var(--text); background: var(--raised); }
+/* Pastille unique qui glisse et s'étire d'un lien à l'autre (main.js) */
+.nav-pill {
+  position: absolute;
+  top: 0; left: 0;
+  height: 36px;
+  width: 0;
+  border-radius: 999px;
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px var(--line);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 420ms cubic-bezier(0.34, 1.32, 0.64, 1),
+    width 420ms cubic-bezier(0.34, 1.32, 0.64, 1),
+    opacity var(--fast) var(--ease);
+}
+
+.nav-pill.is-visible { opacity: 1; }
+.nav-pill.no-anim { transition: none; }
+
+/* Sans JS : fond simple sur le lien actif */
+.main-nav:not(.has-pill) a:hover,
+.main-nav:not(.has-pill) a.active-nav { background: var(--raised); }
 
 .header-actions { display: flex; align-items: center; gap: 8px; }
 
@@ -1080,6 +1106,21 @@ main.project-page {
 /* =========================================================
    RESPONSIVE
    ========================================================= */
+@keyframes nav-morph {
+  from { clip-path: inset(0 var(--gutter) calc(100% - 36px) calc(100% - 36px - var(--gutter)) round 999px); opacity: 0.4; }
+  to   { clip-path: inset(0 0 0 0 round 0 0 14px 14px); opacity: 1; }
+}
+
+@keyframes nav-item-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main-nav.active,
+  .main-nav.active a { animation: none; }
+}
+
 @media (max-width: 992px) {
   .hero-section { grid-template-columns: minmax(0, 1fr); gap: 48px; padding-top: 112px; }
   main.project-page .hero-section { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -1098,6 +1139,11 @@ main.project-page {
   .main-nav { display: none; }
   .mobile-menu-toggle { display: inline-flex; }
 
+  .nav-pill { display: none; }
+  .main-nav a:hover,
+  .main-nav a.active-nav { background: var(--raised); }
+
+  /* Le menu s'ouvre en se dépliant depuis la pastille du bouton */
   .main-nav.active {
     display: flex;
     flex-direction: column;
@@ -1108,7 +1154,15 @@ main.project-page {
     padding: 8px var(--gutter) 16px;
     background: var(--bg);
     border-bottom: 1px solid var(--line);
+    border-radius: 0 0 14px 14px;
+    animation: nav-morph 420ms cubic-bezier(0.34, 1.2, 0.64, 1) both;
   }
+
+  .main-nav.active a { animation: nav-item-in 300ms var(--ease) both; }
+  .main-nav.active a:nth-child(2) { animation-delay: 40ms; }
+  .main-nav.active a:nth-child(3) { animation-delay: 80ms; }
+  .main-nav.active a:nth-child(4) { animation-delay: 120ms; }
+  .main-nav.active a:nth-child(5) { animation-delay: 160ms; }
 
   .hero-section { padding-top: 96px; }
   .hero-title { font-size: 40px; }
