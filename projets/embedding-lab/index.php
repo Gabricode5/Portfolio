@@ -36,10 +36,12 @@ include __DIR__ . '/../../inc/header.php';
         </div>
 
         <section class="project-showcase" aria-label="Démonstration et résultats">
-            <video class="project-video" controls preload="none" poster="img/video-demonstration-apercu.jpg">
-                <source src="img/video-demonstration.mp4" type="video/mp4">
-                Votre navigateur ne lit pas les vidéos. <a href="img/video-demonstration.mp4">Télécharger la vidéo</a>.
-            </video>
+            <div class="skeleton">
+                <video class="project-video" controls preload="none" poster="img/video-demonstration-apercu.jpg" width="1280" height="720">
+                    <source src="img/video-demonstration.mp4" type="video/mp4">
+                    Votre navigateur ne lit pas les vidéos. <a href="img/video-demonstration.mp4">Télécharger la vidéo</a>.
+                </video>
+            </div>
             <div class="key-figures">
                 <div class="key-figure"><span class="key-figure-value">0,72 → 0,88</span><span class="key-figure-label">MRR@10 : modèle d'origine contre système complet</span></div>
                 <div class="key-figure"><span class="key-figure-value">24 / 25</span><span class="key-figure-label">demandes réussies par l'agent, aucun mail mal adressé</span></div>
@@ -73,11 +75,11 @@ include __DIR__ . '/../../inc/header.php';
                 <h3 class="block-heading">Architecture</h3>
                 <div class="project-gallery">
                     <figure class="project-figure">
-                        <a href="img/schema-architecture.webp" target="_blank"><img src="img/schema-architecture.webp" alt="Architecture : requête, analyse de l'intention, recherche dense, vérification, choix de l'opération" class="project-image" loading="lazy"></a>
+                        <a href="img/schema-architecture.webp" target="_blank" class="skeleton"><img src="img/schema-architecture.webp" alt="Architecture : requête, analyse de l'intention, recherche dense, vérification, choix de l'opération" class="project-image" loading="lazy" width="1344" height="1066"></a>
                         <figcaption>Le modèle de langage n'intervient qu'en fin de chaîne, pour rédiger à partir des unités retenues.</figcaption>
                     </figure>
                     <figure class="project-figure">
-                        <a href="img/schema-bi-encodeur-cross-encodeur.webp" target="_blank"><img src="img/schema-bi-encodeur-cross-encodeur.webp" alt="Bi-encodeur et cross-encodeur" class="project-image" loading="lazy"></a>
+                        <a href="img/schema-bi-encodeur-cross-encodeur.webp" target="_blank" class="skeleton"><img src="img/schema-bi-encodeur-cross-encodeur.webp" alt="Bi-encodeur et cross-encodeur" class="project-image" loading="lazy" width="1344" height="720"></a>
                         <figcaption>Bi-encodeur pour la recherche, cross-encodeur pour les relations entre décisions.</figcaption>
                     </figure>
                 </div>
@@ -87,7 +89,7 @@ include __DIR__ . '/../../inc/header.php';
                     <figure class="project-figure">
                         <a class="browser-frame" href="img/interface-comparaison.webp" target="_blank">
                             <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">localhost:8501 · Agent de réunions</span></div>
-                            <img src="img/interface-comparaison.webp" alt="Comparaison entre le modèle non entraîné et le système complet" loading="lazy">
+                            <span class="skeleton"><img src="img/interface-comparaison.webp" alt="Comparaison entre le modèle non entraîné et le système complet" loading="lazy" width="1600" height="931"></span>
                         </a>
                         <figcaption>Même question : le modèle d'origine cite un budget proposé, le système complet trouve le budget validé.</figcaption>
                     </figure>
@@ -95,14 +97,14 @@ include __DIR__ . '/../../inc/header.php';
                         <figure class="project-figure">
                             <a class="browser-frame" href="img/interface-abstention.webp" target="_blank">
                                 <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">localhost:8501 · Agent de réunions</span></div>
-                                <img src="img/interface-abstention.webp" alt="L'agent s'abstient quand l'information n'existe pas" loading="lazy">
+                                <span class="skeleton"><img src="img/interface-abstention.webp" alt="L'agent s'abstient quand l'information n'existe pas" loading="lazy" width="1600" height="931"></span>
                             </a>
                             <figcaption>Abstention : l'agent dit quand l'information n'existe pas et refuse d'agir sur une hypothèse.</figcaption>
                         </figure>
                         <figure class="project-figure">
                             <a class="browser-frame" href="img/interface-dossier.webp" target="_blank">
                                 <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">localhost:8501 · Agent de réunions</span></div>
-                                <img src="img/interface-dossier.webp" alt="Dossier de projet généré" loading="lazy">
+                                <span class="skeleton"><img src="img/interface-dossier.webp" alt="Dossier de projet généré" loading="lazy" width="1600" height="931"></span>
                             </a>
                             <figcaption>Dossier de projet généré : chaque élément cite sa réunion d'origine.</figcaption>
                         </figure>

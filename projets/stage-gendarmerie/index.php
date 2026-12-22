@@ -32,7 +32,7 @@ $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="curr
 
         <section class="project-showcase is-narrow" aria-label="Base de données">
             <figure class="project-figure">
-                <a href="img/schema-bdd.png" target="_blank"><img src="img/schema-bdd.png" alt="Schéma de la base de données de gestion des cartes SIM" class="project-image"></a>
+                <a href="img/schema-bdd.png" target="_blank" class="skeleton"><img src="img/schema-bdd.png" alt="Schéma de la base de données de gestion des cartes SIM" class="project-image" width="1040" height="762"></a>
                 <figcaption>Schéma de la base de données conçue pour remplacer le fichier Excel.</figcaption>
             </figure>
         </section>

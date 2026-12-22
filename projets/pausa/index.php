@@ -25,10 +25,12 @@ include __DIR__ . '/../../inc/header.php';
         </div>
 
         <section class="project-showcase is-split" aria-label="Démonstration">
-            <video class="project-video" controls preload="none" poster="img/video-pausa-apercu.webp" width="1080" height="1350">
-                <source src="img/video-pausa.mp4" type="video/mp4">
-                Votre navigateur ne lit pas les vidéos. <a href="img/video-pausa.mp4">Télécharger la vidéo</a>.
-            </video>
+            <div class="skeleton">
+                <video class="project-video" controls preload="none" poster="img/video-pausa-apercu.webp" width="1080" height="1350">
+                    <source src="img/video-pausa.mp4" type="video/mp4">
+                    Votre navigateur ne lit pas les vidéos. <a href="img/video-pausa.mp4">Télécharger la vidéo</a>.
+                </video>
+            </div>
             <div class="showcase-side">
                 <p class="showcase-intro">La vidéo de présentation suit quatre personnes : une développeuse stressée à 23 h 40, un père de famille fatigué, une infirmière de nuit qui ne dort pas, et une psychologue qui suit ses patients.</p>
                 <div class="key-figures">
@@ -87,16 +89,16 @@ include __DIR__ . '/../../inc/header.php';
                     <p>Nous avons présenté Pausa au <strong>BootCamp IA/Data organisé par Laval Mayenne Technopole</strong>, avec un pitch couvrant le problème, la solution, le marché, le positionnement face aux applications existantes (Calm, Headspace, Petit Bambou) et le modèle économique.</p>
                 </div>
                 <figure class="project-figure">
-                    <a href="img/pitch-pausa.webp" target="_blank"><img src="img/pitch-pausa.webp" alt="Présentation de Pausa devant un écran affichant le titre du projet" class="project-image" loading="lazy"></a>
+                    <a href="img/pitch-pausa.webp" target="_blank" class="skeleton"><img src="img/pitch-pausa.webp" alt="Présentation de Pausa devant un écran affichant le titre du projet" class="project-image" loading="lazy" width="923" height="692"></a>
                     <figcaption>Présentation de Pausa au BootCamp IA/Data de Laval Mayenne Technopole.</figcaption>
                 </figure>
                 <div class="gallery-duo">
                     <figure class="project-figure">
-                        <a href="img/west-data-festival.webp" target="_blank"><img src="img/west-data-festival.webp" alt="La promotion du bootcamp devant l'entrée du West Data Festival" class="project-image" loading="lazy"></a>
+                        <a href="img/west-data-festival.webp" target="_blank" class="skeleton"><img src="img/west-data-festival.webp" alt="La promotion du bootcamp devant l'entrée du West Data Festival" class="project-image" loading="lazy" width="1600" height="1200"></a>
                         <figcaption>Avec la promotion du bootcamp, au West Data Festival.</figcaption>
                     </figure>
                     <figure class="project-figure">
-                        <a href="img/promo-bootcamp.webp" target="_blank"><img src="img/promo-bootcamp.webp" alt="La promotion du bootcamp réunie dans un escalier" class="project-image" loading="lazy"></a>
+                        <a href="img/promo-bootcamp.webp" target="_blank" class="skeleton"><img src="img/promo-bootcamp.webp" alt="La promotion du bootcamp réunie dans un escalier" class="project-image" loading="lazy" width="923" height="1153"></a>
                         <figcaption>La promotion du bootcamp.</figcaption>
                     </figure>
                 </div>

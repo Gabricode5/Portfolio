@@ -47,6 +47,8 @@ projets/<slug>/index.php  one folder per project, local files in img/ (sources/ 
 
 **Association page (`projets/college-neurodiversite/`):** the association is named (`ASSO_NOM_AUTORISE = true`). Set it to false in `lib/common.php` to hide the name, production site and GitHub links; screenshots in `img/` are cropped to hide the logo (re-copy the originals from the association repo once authorised). `$engagements` feeds the "Engagement associatif" timeline; `'fin' => null` means ongoing.
 
+**Loading skeletons:** every image or video poster sits in a `.skeleton` wrapper (a `<span>`, the image's `<a>`, or `.card-media`), an overlay that fades out once the media has loaded (`.is-ready`, set by the inline script in `inc/header.php`; `.is-instant` skips the fade for cached files). Always set `width` and `height` on the `<img>` / `<video>` so the space is reserved.
+
 **Screenshots:** wrap desktop screenshots in `<a class="browser-frame">` (with a `.browser-bar` of three `<i>` dots + `.browser-url`) and mobile ones in `<a class="phone-frame">`; lay them out with `.gallery-duo` (2 columns) or `.gallery-device` (desktop + phone). Plain diagrams use `.project-image`. Capture new screenshots at `--force-device-scale-factor=2`, export as WebP ≤ 1600 px wide, and check both themes.
 
 ## Conventions

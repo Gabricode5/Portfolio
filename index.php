@@ -9,7 +9,7 @@ include __DIR__ . '/inc/header.php';
         <section class="hero-section">
             <div class="hero-content">
                 <div class="hero-identity">
-                    <img class="hero-photo" src="assets/photo-gabriel-guery.webp" alt="Portrait de Gabriel Guery" width="200" height="200">
+                    <span class="skeleton is-round"><img class="hero-photo" src="assets/photo-gabriel-guery.webp" alt="Portrait de Gabriel Guery" width="200" height="200"></span>
                     <p class="hero-status"><span class="status-dot" aria-hidden="true"></span>En alternance chez Thales</p>
                 </div>
                 <h1 class="hero-title">Gabriel Guery</h1>

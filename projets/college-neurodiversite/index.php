@@ -40,7 +40,7 @@ include __DIR__ . '/../../inc/header.php';
             <figure class="project-figure">
                 <a class="browser-frame" href="img/accessibilite-modes-actifs.webp" target="_blank">
                     <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">collegedelaneurodiversite.com/contact</span></div>
-                    <img src="img/accessibilite-modes-actifs.webp" alt="Page Contact avec le panneau d'accessibilité ouvert, contraste renforcé et police dyslexie activés">
+                    <span class="skeleton"><img src="img/accessibilite-modes-actifs.webp" alt="Page Contact avec le panneau d'accessibilité ouvert, contraste renforcé et police dyslexie activés" width="1600" height="1000"></span>
                 </a>
                 <figcaption>Le panneau d'accessibilité (en haut à droite), avec le contraste renforcé et la police dyslexie activés.</figcaption>
             </figure>
@@ -88,13 +88,13 @@ include __DIR__ . '/../../inc/header.php';
                     <figure class="project-figure">
                         <a class="browser-frame" href="img/pedagogie-cartes.webp" target="_blank">
                             <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">collegedelaneurodiversite.com/college</span></div>
-                            <img src="img/pedagogie-cartes.webp" alt="Section « Pour quoi faire ? » avec six cartes de couleur sur la pédagogie" loading="lazy">
+                            <span class="skeleton"><img src="img/pedagogie-cartes.webp" alt="Section « Pour quoi faire ? » avec six cartes de couleur sur la pédagogie" loading="lazy" width="1600" height="960"></span>
                         </a>
                         <figcaption>Blocs de contenu générés à partir des données (page Le collège-lycée).</figcaption>
                     </figure>
                     <figure class="project-figure">
                         <a class="phone-frame" href="img/version-mobile.webp" target="_blank">
-                            <img src="img/version-mobile.webp" alt="Page Contact sur mobile" loading="lazy">
+                            <span class="skeleton"><img src="img/version-mobile.webp" alt="Page Contact sur mobile" loading="lazy" width="780" height="1688"></span>
                         </a>
                         <figcaption>Version mobile.</figcaption>
                     </figure>

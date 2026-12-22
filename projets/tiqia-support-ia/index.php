@@ -38,10 +38,12 @@ $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="curr
         </div>
 
         <section class="project-showcase" aria-label="Démonstration et chiffres clés">
-            <video class="project-video" controls preload="none" poster="img/video-presentation-apercu.jpg">
-                <source src="img/video-presentation.mp4" type="video/mp4">
-                Votre navigateur ne lit pas les vidéos. <a href="img/video-presentation.mp4">Télécharger la vidéo</a>.
-            </video>
+            <div class="skeleton">
+                <video class="project-video" controls preload="none" poster="img/video-presentation-apercu.jpg" width="1280" height="720">
+                    <source src="img/video-presentation.mp4" type="video/mp4">
+                    Votre navigateur ne lit pas les vidéos. <a href="img/video-presentation.mp4">Télécharger la vidéo</a>.
+                </video>
+            </div>
             <div class="key-figures">
                 <div class="key-figure"><span class="key-figure-value">5</span><span class="key-figure-label">fournisseurs d'IA interchangeables (10 modèles)</span></div>
                 <div class="key-figure"><span class="key-figure-value">100 %</span><span class="key-figure-label">des suggestions GLPI validées par un humain</span></div>

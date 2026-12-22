@@ -50,6 +50,40 @@ $urlPage = SITE_URL . preg_replace('#/index\.php$#', '/', $cheminPage);
             if (f) { f.removeAttribute('media'); f.href = t === 'dark' ? f.dataset.sombre : f.dataset.clair; }
         })();
     </script>
+    <script>
+        /* Squelettes : chaque .skeleton couvre son image (ou l'affiche de sa vidéo) puis s'efface une fois celle-ci chargée.
+           Placé avant le contenu pour ne manquer aucun événement « load » ; sans JS, aucun squelette n'est affiché. */
+        (function () {
+            document.documentElement.classList.add('js');
+
+            function passerLaMain(media, src) {
+                var cadre = media.closest('.skeleton');
+                if (!cadre || cadre.classList.contains('is-ready')) return;
+                // Image déjà en cache ou presque instantanée : pas de fondu, sinon le squelette clignote.
+                var mesure = performance.getEntriesByName(src).pop();
+                if (!mesure || mesure.duration < 100) cadre.classList.add('is-instant');
+                cadre.classList.add('is-ready');
+            }
+
+            // « load » et « error » ne remontent pas : on les écoute en phase de capture.
+            ['load', 'error'].forEach(function (type) {
+                document.addEventListener(type, function (e) {
+                    if (e.target.tagName === 'IMG') passerLaMain(e.target, e.target.currentSrc);
+                }, true);
+            });
+
+            // Une vidéo ne signale pas le chargement de son affiche : on la suit avec une image.
+            document.addEventListener('DOMContentLoaded', function () {
+                document.querySelectorAll('.skeleton > video[poster]').forEach(function (video) {
+                    var affiche = new Image();
+                    var pret = function () { passerLaMain(video, video.poster); };
+                    affiche.onload = affiche.onerror = pret;
+                    video.addEventListener('play', pret);
+                    affiche.src = video.poster;
+                });
+            });
+        })();
+    </script>
     <canvas id="particles-canvas" aria-hidden="true"></canvas>
     <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
     <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
