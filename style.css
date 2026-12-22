@@ -211,6 +211,9 @@ footer { position: relative; z-index: 1; }
 
 .btn svg { width: 16px; height: 16px; stroke-width: 1.5; }
 
+/* Contenu du bouton, ajouté par main.js pour l'effet magnétique */
+.btn-label { display: inline-flex; align-items: center; gap: inherit; }
+
 .text-link {
   color: var(--accent);
   font-weight: 500;

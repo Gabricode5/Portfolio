@@ -139,6 +139,95 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
+    // === BOUTONS MAGNÉTIQUES ===
+    // Le bouton le plus proche du curseur est attiré vers lui, puis revient avec un léger rebond.
+    // Souris uniquement ; désactivé si l'utilisateur a demandé moins d'animations.
+    // On anime `translate` (et non `transform`) pour garder l'effet d'appui de :active.
+    const aimants = [];
+    const ajouterAimant = (el, reglages) => aimants.push({ el, label: null, x: 0, y: 0, vx: 0, vy: 0, cx: 0, cy: 0, ...reglages });
+
+    document.querySelectorAll('.btn, .social-links a').forEach(el => {
+        // Le contenu bouge un peu plus que le bouton, ce qui donne de la profondeur.
+        const label = document.createElement('span');
+        label.className = 'btn-label';
+        label.append(...el.childNodes);
+        el.append(label);
+        ajouterAimant(el, { label, zone: 64, maxX: 10, maxY: 8 });
+    });
+    if (themeToggle) ajouterAimant(themeToggle, { zone: 28, maxX: 5, maxY: 5 });
+
+    if (aimants.length) {
+        const RAIDEUR = 200;
+        const FROTTEMENT = 18;
+        const mouvementReduit = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const borner = (v) => Math.max(-1, Math.min(1, v));
+        let souris = null;          // position du curseur, null quand il est hors de la page
+        let image = 0;              // requestAnimationFrame en cours
+        let precedent = 0;
+
+        const viser = () => {
+            let choisi = null;
+            let distanceMin = Infinity;
+            for (const a of aimants) {
+                a.cx = a.cy = 0;
+                if (!souris) continue;
+                const r = a.el.getBoundingClientRect();
+                if (!r.width) continue;
+                // Position au repos : on retire le décalage en cours pour ne pas poursuivre le bouton.
+                const dx = souris.x - (r.left + r.width / 2 - a.x);
+                const dy = souris.y - (r.top + r.height / 2 - a.y);
+                const distance = Math.hypot(Math.max(0, Math.abs(dx) - r.width / 2), Math.max(0, Math.abs(dy) - r.height / 2));
+                if (distance < a.zone && distance < distanceMin) {
+                    distanceMin = distance;
+                    choisi = { a, nx: borner(dx / (r.width / 2)), ny: borner(dy / (r.height / 2)) };
+                }
+            }
+            if (choisi) {
+                const force = 1 - distanceMin / choisi.a.zone;
+                choisi.a.cx = choisi.nx * choisi.a.maxX * force;
+                choisi.a.cy = choisi.ny * choisi.a.maxY * force;
+            }
+        };
+
+        const animer = (t) => {
+            const dt = Math.min((t - precedent) / 1000, 1 / 30);
+            precedent = t;
+            viser();
+            let actif = false;
+            for (const a of aimants) {
+                a.vx += ((a.cx - a.x) * RAIDEUR - a.vx * FROTTEMENT) * dt;
+                a.vy += ((a.cy - a.y) * RAIDEUR - a.vy * FROTTEMENT) * dt;
+                a.x += a.vx * dt;
+                a.y += a.vy * dt;
+                if (Math.abs(a.cx - a.x) + Math.abs(a.cy - a.y) < 0.05 && Math.abs(a.vx) + Math.abs(a.vy) < 0.5) {
+                    a.x = a.cx; a.y = a.cy; a.vx = a.vy = 0;
+                } else {
+                    actif = true;
+                }
+                const auRepos = a.x === 0 && a.y === 0;
+                a.el.style.translate = auRepos ? '' : `${a.x.toFixed(2)}px ${a.y.toFixed(2)}px`;
+                if (a.label) a.label.style.translate = auRepos ? '' : `${(a.x * 0.35).toFixed(2)}px ${(a.y * 0.35).toFixed(2)}px`;
+            }
+            image = actif ? requestAnimationFrame(animer) : 0;
+        };
+        const reveiller = () => {
+            if (image) return;
+            precedent = performance.now();
+            image = requestAnimationFrame(animer);
+        };
+        const relacher = () => { if (souris) { souris = null; reveiller(); } };
+
+        document.addEventListener('pointermove', (e) => {
+            if (e.pointerType !== 'mouse' || mouvementReduit.matches) { relacher(); return; }
+            souris = { x: e.clientX, y: e.clientY };
+            reveiller();
+        }, { passive: true });
+        document.documentElement.addEventListener('pointerleave', relacher);
+        window.addEventListener('blur', relacher);
+        window.addEventListener('scroll', () => { if (souris) reveiller(); }, { passive: true });
+        mouvementReduit.addEventListener('change', relacher);
+    }
+
     // === LIEN ACTIF DANS LA NAVIGATION ===
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.main-nav a');
