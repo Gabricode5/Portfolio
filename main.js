@@ -151,8 +151,49 @@ document.addEventListener('DOMContentLoaded', function () {
             navLinks.forEach(link => {
                 link.classList.toggle('active-nav', current !== '' && link.getAttribute('href').endsWith('#' + current));
             });
+            document.dispatchEvent(new Event('nav:actif'));
         };
         window.addEventListener('scroll', update, { passive: true });
         update();
+    }
+
+    // === PASTILLE DE NAVIGATION (pill morph) ===
+    // Une seule pastille suit le survol / focus, puis revient sur le lien actif.
+    const nav = document.querySelector('.main-nav');
+    if (nav) {
+        const pill = document.createElement('span');
+        pill.className = 'nav-pill';
+        pill.setAttribute('aria-hidden', 'true');
+        nav.prepend(pill);
+        nav.classList.add('has-pill');
+        const links = [...nav.querySelectorAll('a')];
+        let survole = null;
+
+        const placer = (cible, instantane) => {
+            links.forEach(l => l.classList.toggle('is-pill-target', l === cible));
+            if (!cible) { pill.classList.remove('is-visible'); return; }
+            const etaitCachee = !pill.classList.contains('is-visible');
+            pill.classList.toggle('no-anim', Boolean(instantane || etaitCachee));
+            pill.style.width = cible.offsetWidth + 'px';
+            pill.style.transform = `translate(${cible.offsetLeft}px, ${cible.offsetTop}px)`;
+            void pill.offsetWidth; // fixe la position avant de réactiver la transition
+            pill.classList.remove('no-anim');
+            pill.classList.add('is-visible');
+        };
+        const versActif = (instantane) => placer(survole || nav.querySelector('a.active-nav'), instantane);
+
+        links.forEach(link => {
+            const cibler = () => { survole = link; placer(link); };
+            link.addEventListener('mouseenter', cibler);
+            link.addEventListener('focus', cibler);
+        });
+        nav.addEventListener('mouseleave', () => { survole = null; versActif(); });
+        nav.addEventListener('focusout', (e) => {
+            if (!nav.contains(e.relatedTarget)) { survole = null; versActif(); }
+        });
+        document.addEventListener('nav:actif', () => { if (!survole) versActif(); });
+        window.addEventListener('resize', () => versActif(true));
+        if (document.fonts) document.fonts.ready.then(() => versActif(true));
+        versActif(true);
     }
 });
