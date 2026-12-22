@@ -98,7 +98,7 @@ $iconeLien = '<svg class="doc-icon" viewBox="0 0 24 24" fill="none" stroke="curr
 
         <section class="project-showcase is-narrow" aria-label="Architecture">
             <figure class="project-figure">
-                <a href="img/schema-architecture.png" target="_blank"><img src="img/schema-architecture.png" alt="Schéma d'architecture de l'application" class="project-image" loading="lazy"></a>
+                <a href="img/schema-architecture.png" target="_blank" class="skeleton"><img src="img/schema-architecture.png" alt="Schéma d'architecture de l'application" class="project-image" loading="lazy" width="1131" height="522"></a>
                 <figcaption>Architecture de l'application.</figcaption>
             </figure>
         </section>

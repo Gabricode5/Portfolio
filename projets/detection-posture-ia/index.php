@@ -35,7 +35,7 @@ include __DIR__ . '/../../inc/header.php';
 
         <section class="project-showcase" aria-label="Aperçu">
             <figure class="project-figure">
-                <a href="img/squelettes-33-points.webp" target="_blank"><img src="img/squelettes-33-points.webp" alt="Squelettes détectés : squat, arraché, sprint" class="project-image showcase-image"></a>
+                <a href="img/squelettes-33-points.webp" target="_blank" class="skeleton"><img src="img/squelettes-33-points.webp" alt="Squelettes détectés : squat, arraché, sprint" class="project-image showcase-image" width="1698" height="640"></a>
                 <figcaption>Squelettes détectés par le projet (squat, arraché, sprint) : seuls les points sont affichés, pas les photos.</figcaption>
             </figure>
         </section>
@@ -66,11 +66,11 @@ include __DIR__ . '/../../inc/header.php';
                 <h3 class="block-heading">Architecture et mesures</h3>
                 <div class="project-gallery">
                     <figure class="project-figure">
-                        <a href="img/schema-architecture.webp" target="_blank"><img src="img/schema-architecture.webp" alt="Architecture : Streamlit, FastAPI, Ollama" class="project-image" loading="lazy"></a>
+                        <a href="img/schema-architecture.webp" target="_blank" class="skeleton"><img src="img/schema-architecture.webp" alt="Architecture : Streamlit, FastAPI, Ollama" class="project-image" loading="lazy" width="1526" height="472"></a>
                         <figcaption>Architecture : tout tourne en local.</figcaption>
                     </figure>
                     <figure class="project-figure">
-                        <a href="img/angles-articulaires.webp" target="_blank"><img src="img/angles-articulaires.webp" alt="Angles articulaires transmis à BOB" class="project-image" loading="lazy"></a>
+                        <a href="img/angles-articulaires.webp" target="_blank" class="skeleton"><img src="img/angles-articulaires.webp" alt="Angles articulaires transmis à BOB" class="project-image" loading="lazy" width="1092" height="700"></a>
                         <figcaption>Angles articulaires calculés et transmis à BOB.</figcaption>
                     </figure>
                 </div>

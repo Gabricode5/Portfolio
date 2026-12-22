@@ -518,6 +518,50 @@ section { scroll-margin-top: 80px; }
 
 .timeline-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
+/* ===== SQUELETTES DE CHARGEMENT =====
+   Le squelette est un calque posé sur le média, à ses dimensions exactes (attributs
+   width/height ou ratio du cadre) : quand il s'efface, rien ne bouge dans la page.
+   L'état .is-ready est posé par le script de inc/header.php. */
+.skeleton { display: block; position: relative; border-radius: var(--radius-md); }
+.skeleton > img { display: block; }
+.skeleton.is-round { border-radius: 50%; flex-shrink: 0; }
+
+.card-media.skeleton,
+.browser-frame .skeleton { border-radius: 0; }
+.phone-frame .skeleton { border-radius: 20px; }
+.project-showcase > .skeleton,
+.project-showcase .project-figure .skeleton { border-radius: var(--radius-lg); }
+
+.js .skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(100deg, transparent 35%, var(--line-strong) 50%, transparent 65%) 100% 0 / 300% 100% var(--raised);
+  animation: skeleton-reflet 1.6s linear infinite;
+  transition: opacity 480ms var(--ease), visibility 0s 480ms;
+}
+
+/* Le fond d'une vignette logo dépasserait sous le filet du bas */
+.js .card-media.skeleton:not(.is-ready) { background: var(--raised); }
+
+.js .skeleton.is-ready::after { opacity: 0; visibility: hidden; }
+.js .skeleton.is-instant::after { content: none; }
+
+@keyframes skeleton-reflet {
+  from { background-position: 100% 0; }
+  to   { background-position: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .skeleton::after { animation: none; background-image: none; }
+}
+
+@media print {
+  .js .skeleton::after { content: none; }
+}
+
 /* ===== CARTES PROJETS ===== */
 .card-container {
   display: grid;
@@ -901,11 +945,13 @@ main.project-page {
 .project-image {
   display: block;
   width: 100%;
+  height: auto;
   border-radius: var(--radius-md);
   border: 1px solid var(--line);
   background: #fff;
-  margin-top: 8px;
 }
+
+.project-figure a.skeleton { margin-top: 8px; }
 
 .project-gallery { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
 
@@ -935,6 +981,7 @@ main.project-page {
 .project-video {
   display: block;
   width: 100%;
+  height: auto;
   border-radius: var(--radius-md);
   border: 1px solid var(--line);
   background: #000;
@@ -1200,7 +1247,8 @@ main.project-page {
 /* Vitrine plus étroite pour une capture de petite taille */
 .project-showcase.is-narrow { max-width: 760px; margin-left: auto; margin-right: auto; }
 
-.project-showcase .project-image { margin-top: 0; box-shadow: var(--shadow-float); border-radius: var(--radius-lg); }
+.project-showcase .project-figure a.skeleton { margin-top: 0; }
+.project-showcase .project-image { box-shadow: var(--shadow-float); border-radius: var(--radius-lg); }
 
 /* Hors des cartes, les éléments encadrés prennent la surface pour se détacher du fond */
 .project-section .doc-card,
@@ -1372,7 +1420,7 @@ main.project-page {
 
 @media (max-width: 768px) {
   .project-showcase.is-split { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .project-showcase.is-split .project-video { max-width: 420px; margin: 0 auto; }
+  .project-showcase.is-split > .skeleton { width: 100%; max-width: 420px; margin: 0 auto; }
 }
 
 /* Compétences : 4 catégories côte à côte ; certifications : grille 2 × 2 */

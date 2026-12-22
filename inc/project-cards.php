@@ -9,7 +9,7 @@
 <?php if (isset($currentSlug) && $slug === $currentSlug) continue; ?>
     <a class="project-card" href="<?= $base ?>projets/<?= $slug ?>/index.php">
 <?php if (!empty($projet['image'])): ?>
-        <div class="card-media<?= !empty($projet['cadrage']) ? ' is-' . e($projet['cadrage']) : '' ?>">
+        <div class="card-media skeleton<?= !empty($projet['cadrage']) ? ' is-' . e($projet['cadrage']) : '' ?>">
             <img src="<?= $base ?>projets/<?= $slug ?>/img/<?= e($projet['image']) ?>" alt="" loading="lazy">
         </div>
 <?php endif; ?>
